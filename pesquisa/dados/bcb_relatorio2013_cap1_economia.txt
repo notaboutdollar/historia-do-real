@@ -1,0 +1,1511 @@
+I
+    A Economia Brasileira
+
+
+
+    Nível de atividade
+
+    A retomada da atividade em 2013, evidenciada pelo crescimento anual de 2,3% do
+    PIB (aumento de 1,0% em 2012), foi sustentada, em especial, pelo desempenho da
+    agropecuária, destacando-se as produções de soja, cana-de-açúcar, milho e trigo, e
+    a expansão nos abates de bovinos e aves. É importante ressaltar, adicionalmente, os
+    resultados anuais favoráveis da indústria e do setor de serviços.
+
+    No âmbito dos componentes da demanda, vale enfatizar a recuperação da FBCF,
+    sustentada por elevações nas produções de bens de capital para a construção e de
+    equipamentos de transporte, e a relativa moderação do consumo das famílias, consistente
+    com a evolução recente dos rendimentos, do mercado de crédito e dos indicadores de
+    confiança do consumidor. Ressalte-se que a alteração na composição do crescimento
+    da demanda, com os investimentos se ampliando em ritmo superior ao consumo,
+    constitui condição favorável para a sustentabilidade do crescimento da economia no
+    longo prazo.
+
+    Nesse cenário, a continuidade do processo de retomada da atividade global, iniciada
+    em 2013, deverá exercer contribuição adicional para a consolidação do atual ciclo de
+    crescimento econômico.
+
+
+
+
+    Produto Interno Bruto
+
+    O PIB cresceu 2,3% em 2013, de acordo com as Contas Nacionais Trimestrais do
+    Instituto Brasileiro de Geografia e Estatística (IBGE). Em valores correntes o PIB a
+    preços de mercado atingiu R$4.838 bilhões.
+
+    A análise pela ótica da demanda indica que o componente doméstico contribuiu com
+    3,2 p.p. para a evolução anual do PIB, contrastando com o impacto negativo de 0,9
+    p.p. exercido pelo setor externo. No âmbito da demanda interna, ressalte-se a expansão
+    anual de 6,3% na FBCF, seguindo-se as elevações no consumo das famílias (2,3%) e do
+
+
+
+
+                                                                     I A Economia Brasileira   15
+governo (1,9%). A contribuição negativa do setor externo refletiu as elevações anuais
+nas exportações, 2,5%, e nas importações, 8,4%.
+
+Quadro 1.1 – PIB a preços de mercado
+
+
+Ano           A preços      Variação      Deflator      A preços      População                 PIB per capita
+                                                                 1/
+              de 2013         real        implícito     correntes     (milhões)     A preços     Variação         A preços
+                                                                                                                            1/
+                 (R$          (%)           (%)           (US$                      de 2013         real          correntes
+              milhões)                                   milhões)                     (R$)          (%)             (US$)
+
+2000          3 195 208             4,3           6,2      644 984      173 448        18 422              ---          3 719
+2001          3 237 165             1,3           9,0      553 771      175 885        18 405          -0,1             3 148
+2002          3 323 212             2,7        10,6        504 359      178 276        18 641              1,3          2 829
+2003          3 361 316             1,1        13,7        553 603      180 619        18 610          -0,2             3 065
+2004          3 553 324             5,7           8,0      663 783      182 911        19 426              4,4          3 629
+2005          3 665 598             3,2           7,2      882 439      185 151        19 798              1,9          4 766
+2006          3 810 647             4,0           6,1    1 088 767      187 335        20 341              2,7          5 812
+2007          4 042 769             6,1           5,9    1 366 544      189 463        21 338              4,9          7 213
+2008          4 251 845             5,2           8,3    1 650 897      191 532        22 199              4,0          8 619
+2009          4 237 825           -0,3            7,2    1 625 636      193 544        21 896          -1,4             8 399
+2010          4 557 090             7,5           8,2    2 143 921      195 498        23 310              6,5        10 966
+2011          4 681 626             2,7           7,0    2 475 066      197 397        23 717              1,7        12 539
+2012          4 729 895             1,0           4,9    2 247 285      199 242        23 739              0,1        11 279
+2013          4 837 950             2,3           7,7    2 239 895      201 033        24 065              1,4        11 142
+
+Fonte: IBGE
+1/ Estimativa do Banco Central do Brasil, obtida pela divisão do PIB a preços correntes pela taxa média anual
+  de câmbio de compra.
+
+
+Quadro 1.2 – Taxas reais de variação do PIB – Ótica do produto
+Percentual
+Discriminação                                                                         2011            2012             2013
+
+PIB                                                                                       2,7              1,0              2,3
+
+Setor agropecuário                                                                        3,9              -2,1             7,0
+
+Setor industrial                                                                          1,6              -0,8             1,3
+     Extrativa mineral                                                                    3,2              -1,1          -2,8
+     Transformação                                                                        0,1              -2,4             1,9
+     Construção                                                                           3,6              1,4              1,9
+     Produção e distribuição de eletricidade, gás e água                                  3,8              3,5              2,9
+
+Setor serviços                                                                            2,7              1,9              2,0
+     Comércio                                                                             3,4              0,9              2,5
+     Transporte, armazenagem e correio                                                    2,8              1,9              2,9
+     Serviços de informação                                                               4,9              4,2              5,3
+     Intermediação financeira, seguros, previdência complementar
+     e serviços relativos                                                                 3,9              0,7              1,7
+     Outros serviços                                                                      2,3              2,2              0,6
+     Atividades imobiliárias e aluguel                                                    1,4              2,2              2,3
+     Administração, saúde e educação públicas                                             2,3              2,3              2,1
+
+Fonte: IBGE
+
+
+
+
+16     Boletim do Banco Central do Brasil – Relatório Anual 2013
+No âmbito da oferta, destacou-se o crescimento anual de 7,0% na produção agropecuária,
+favorecido pelo desempenho das lavouras de soja, cana-de-açúcar, milho e trigo, e pela
+expansão nos abates de bovinos e aves. O setor de serviços cresceu 2,0% em 2013,
+impulsionado pelas atividades serviços de informação (5,3%), transporte, armazenagem
+e correio (2,9%) e comércio (2,5%), e a produção da indústria aumentou 1,3% no ano,
+com ênfase nos crescimentos da produção e distribuição de eletricidade, água e gás
+(2,9%), da construção civil (1,9%) e da indústria de transformação (1,9%).
+
+
+Quadro 1.3 – Taxas reais de variação do PIB – Ótica da despesa
+Percentual
+Discriminação                                     2011             2012                 2013
+
+PIB                                                 2,7               1,0                    2,3
+Consumo das famílias                                4,1               3,2                    2,3
+Consumo do governo                                  1,9               3,3                    1,9
+Formação Bruta de Capital Fixo                      4,7              -4,0                    6,3
+Exportações                                         4,5               0,5                    2,5
+Importações                                         9,7               0,2                    8,4
+Fonte: IBGE
+
+
+
+A análise da evolução do PIB na margem, considerados dados dessazonalizados do
+IBGE, indica a retomada da atividade econômica interna no final de 2013. Nesse
+sentido, o agregado cresceu 0,7% no quarto trimestre do ano, após registrar estabilidade
+no primeiro e variações respectivas de 1,8% e -0,5% no segundo e terceiro trimestres
+de 2013.
+
+A estabilidade apresentada pelo PIB no primeiro trimestre de 2013, em relação ao
+quarto trimestre do ano anterior, refletiu, sob a ótica da oferta, expansões de 3,9% na
+agropecuária e de 0,2% no setor de serviços, e recuo de 0,4% na produção da indústria.
+Ressalte-se que o crescimento do setor primário, após retração de 3,7% no quarto trimestre
+de 2012, foi favorecida pelo dinamismo das lavouras de soja, milho e arroz.
+
+Sob a ótica da demanda, destacou-se o aumento de 3,9% na FBCF. Ainda no âmbito do
+componente doméstico, ocorreram recuos de 0,1% no consumo das famílias e de 0,4%
+no consumo governamental. Em relação ao setor externo, as exportações diminuíram
+3,8% e as importações elevaram-se 5,2%, no período.
+
+O PIB cresceu 1,8% no segundo trimestre do ano, em relação ao trimestre anterior, maior
+elevação nessa base de comparação desde o primeiro trimestre de 2010. Ocorreram,
+sob a ótica da produção, variações trimestrais respectivas de 3,2%, 2,0% e 0,8% na
+agropecuária, indústria e nos serviços. O crescimento industrial, o maior desde o segundo
+trimestre de 2010, resultou de expansão generalizada nas atividades do setor.
+
+
+
+
+                                                                   I A Economia Brasileira   17
+No âmbito da demanda, a FBCF aumentou 3,6% no trimestre, seguindo-se as expansões
+no consumo das famílias (0,3%), e do governo (0,7%). O setor externo, evidenciando
+elevações de 6,3% nas exportações e de 0,4% nas importações, contribuiu de forma
+positiva para a evolução do PIB no trimestre.
+
+O recuo, na margem, de 0,5% do PIB no terceiro trimestre de 2013 refletiu, sob a ótica
+da produção, variações trimestrais de -3,8% na agropecuária, 0,1% na indústria e de
+0,2% no setor de serviços.
+
+Quadro 1.4 – PIB – Variação trimestre/trimestre imediatamente anterior
+                    com ajuste sazonal
+Percentual
+Discriminação                                                               2013
+                                                             I               II                III              IV
+
+PIB a preço de mercado                                    0,0               1,8              -0,5             0,7
+
+Ótica do produto
+ Agropecuária                                             3,9               3,2              -3,8            -0,0
+ Indústria                                               -0,4               2,0               0,1            -0,2
+ Serviços                                                 0,2               0,8               0,2             0,7
+
+Ótica da despesa
+ Consumo das famílias                                    -0,1               0,3               1,0             0,7
+ Consumo do governo                                      -0,4               0,7               0,9             0,8
+ Formação Bruta de Capital Fixo                           3,9               3,6              -2,0             0,3
+ Exportações                                             -3,8               6,3              -1,2             4,1
+ Importações                                              5,2               0,4              -0,5            -0,1
+
+Fonte: IBGE
+
+
+Quadro 1.5 – PIB – Valor corrente, por componente
+Em R$ milhões
+Discriminação                                                     2010            2011       2012        2013
+
+Produto Interno Bruto a preços de mercado                        3 770 085 4 143 013        4 392 094   4 837 950
+
+Ótica do produto
+ Setor agropecuário                                               171 177         192 653    198 137     234 623
+ Setor industrial                                                 905 852         972 156    969 234    1021 298
+ Setor serviços                                                  2 150 151 2 366 062        2 557 699   2 847 592
+
+Ótica da despesa
+ Consumo final                                                   3 045 956 3 356 136        3 686 020   4 086 547
+  Consumo das famílias                                           2 248 624 2 499 489        2 750 191   3 022 018
+  Consumo da administração pública                                797 332         856 647    935 829    1064 529
+ Formação Bruta de Capital                                        763 012         817 261    769 606     871 981
+  Formação Bruta de Capital Fixo                                  733 712         798 720    798 142     889 284
+  Variação de estoques                                             29 300          18 540     -28 537     -17 303
+ Exportação de bens e serviços                                    409 868         492 570    552 843     608 210
+ Importação de bens e serviços (-)                                448 752         522 953    616 374     728 787
+
+Fonte: IBGE
+
+
+
+
+18   Boletim do Banco Central do Brasil – Relatório Anual 2013
+Em relação ao componente doméstico da demanda, ocorreram variações de 1,0% no
+consumo das famílias, 0,9% no consumo do governo e -2,0% na FBCF. No âmbito do
+setor externo as exportações e importações variaram -1,2% e -0,5% respectivamente.
+
+O PIB cresceu 0,7% no quarto trimestre do ano, em relação ao terceiro trimestre.
+A retomada da economia no período foi sustentada, sob a ótica da produção, pelo
+crescimento de 0,7% no setor de serviços. As produções da indústria e do setor primário
+apresentaram recuo de 0,2% e estabilidade, respectivamente, no trimestre.
+
+Em relação à demanda doméstica, ocorreram elevações no consumo do governo (0,8%),
+no consumo das famílias (0,7%), e na FBCF (0,3%). O componente externo registrou
+aumento de 4,1% nas exportações e recuo de 0,1% nas importações.
+
+
+
+
+Índice de atividade econômica do Banco Central
+
+O Índice de Atividade Econômica do Banco Central – Brasil (IBC-Br), indicador de
+periodicidade mensal, disponível a partir de janeiro de 2003, incorpora a trajetória de
+variáveis consideradas como proxies para o desempenho da economia1. Seu cálculo
+incorpora a produção estimada para os três setores da economia – agropecuária, indústria
+e serviços – acrescida dos impostos sobre produtos, por sua vez estimados a partir
+da evolução da oferta total (produção mais importações). A aderência do indicador
+ao PIB ratifica a importância de seu acompanhamento para melhor compreensão da
+atividade econômica, contribuindo, portanto, para a elaboração da estratégia de política
+monetária. O IBC-Br cresceu 2,5% em 2013 (0,6% em 2012). A análise na margem,
+considerados dados dessazonalizados, revela elevações respectivas de 1,3% e 0,7% no
+primeiro e segundo trimestres do ano, seguidas de estabilidade e recuo de 0,4% nos
+dois trimestres seguintes.
+
+
+
+
+Investimentos
+
+Os investimentos, excluídas as variações de estoques, aumentaram 6,3% em 2013
+(-4,0% em 2012 e 4,7% em 2011), de acordo com as Contas Nacionais Trimestrais
+do IBGE.
+
+
+
+
+1/		 Para mais detalhes sobre a metodologia do IBC-Br veja o boxe “Índice de Atividade Econômica do
+     Banco Central – Brasil (IBC-Br)” no Relatório de Inflação de março de 2010.
+
+
+
+
+                                                                         I A Economia Brasileira   19
+                                                        Gráfico 1.1
+                                         Formação Bruta de Capital Fixo
+          20                                                                                                       25
+
+          19                                                                                                       20
+
+                                                                                                                   15
+          18
+
+
+
+
+                                                                                                                         Variação real (%)
+                                                                                                                   10
+ % PIB
+
+
+
+
+          17
+                                                                                                                   5
+          16
+                                                                                                                   0
+          15                                                                                                       -5
+
+          14                                                                                                       -10
+               2001   2002   2003       2004   2005   2006   2007    2008     2009    2010    2011   2012   2013
+
+                                  Participação no PIB                        Variação real
+ Fonte: IBGE
+
+
+
+
+Quadro 1.6 – Formação Bruta de Capital (FBC)
+Percentual
+Ano                                              Participação na FBC                                  A preços correntes
+                             Formação Bruta de Capital Fixo (FBCF)                   Variação        FBCF/PIB      FBC/PIB
+                                                                                 de estoques
+                             Construção         Máquinas e          Outros
+                                civil          equipamentos
+
+1996                                    48,2             43,5           7,3                  1,0            16,9          17,0
+1997                                    49,5             43,1           7,0                  0,3            17,4          17,4
+1998                                    51,9             40,8           6,9                  0,3            17,0          17,0
+1999                                    50,6             37,2           7,8                  4,4            15,7          16,4
+2000                                    45,7             39,3           7,1                  7,9            16,8          18,3
+2001                                    43,9             43,3           7,3                  5,5            17,0          18,0
+2002                                    47,8             44,8           8,5                  -1,2           16,4          16,2
+2003                                    42,8             45,3           8,7                  3,1            15,3          15,8
+2004                                    41,1             45,0           7,9                  6,0            16,1          17,1
+2005                                    41,6             49,0           7,7                  1,6            15,9          16,2
+2006                                    39,6             50,6           7,8                  1,9            16,4          16,8
+2007                                    36,5             51,5           7,2                  4,8            17,4          18,3
+2008                                    33,5             52,4           6,5                  7,6            19,1          20,7
+2009                                    42,8             50,8           7,7                  -1,3           18,1          17,8
+2010                                    39,1             50,5           6,6                  3,8            19,5          20,2
+2011                                    40,4             51,2           6,1                  2,3            19,3          19,7
+2012                                    45,4             51,6           6,8                  -3,7           18,2          17,5
+2013                                    42,6             52,8           6,5                  -2,0           18,4          18,0
+
+Fonte: IBGE
+
+
+
+
+A absorção de bens de capital cresceu 10,7% no ano, resultado de variações respectivas
+de 11,3%, -11,3% e 2,8% na produção, exportação e importação desses bens. A expansão
+da produção decorreu de aumentos em todos os segmentos, por finalidade, com destaque
+para as elevações nas produções de peças agrícolas (30,2%), bens de capital para a
+construção (18,5%) e de equipamentos de transporte (14,6%).
+
+
+
+20       Boletim do Banco Central do Brasil – Relatório Anual 2013
+Quadro 1.7 – Produção de bens de capital selecionados
+
+
+Discriminação                                       Participação                       Variação percentual
+                                                                 1/
+                                                    percentual                      2011            2012          2013
+
+Bens de capital                                            100,0                      3,2             -11,8            13,3
+
+Industrial                                                  24,6                      3,8              -0,7             6,8
+ Seriados                                                   16,8                      2,8              -3,9            11,3
+ Não seriados                                                7,9                      8,8             15,8         -13,5
+Agrícolas                                                    9,7                     -4,4              3,5             16,1
+Peças agrícolas                                              1,5                     10,6             -26,4            14,7
+Construção                                                   3,4                      5,6             -23,0            23,4
+Energia elétrica                                             5,5                    -11,1             -11,8             1,5
+Transportes                                                 26,0                     12,4             -13,5            18,0
+Misto                                                       29,2                     -4,5             -11,5             4,4
+
+Fonte: IBGE
+1/ Corresponde à participação estimada para 2003.
+
+
+
+
+A produção de insumos típicos da construção civil cresceu 1,0%em 2013 (1,3% em 2012).
+A manutenção de resultados positivos neste segmento é consistente com a evolução da
+carteira de crédito para financiamento imobiliário nos últimos anos.
+
+Os desembolsos do sistema BNDES – Banco Nacional de Desenvolvimento Econômico
+e Social (BNDES), Agência Especial de Financiamento Industrial (Finame) e BNDES
+Participações S.A. (BNDESpar) – totalizaram R$190,4 bilhões em 2013, aumentando
+22,1% no ano. A análise setorial indica que os desembolsos para a indústria extrativa
+registraram a maior expansão (122,2%) e os destinados ao setor comércio e serviços,
+a menor (17,3%). Vale ressaltar que os recursos direcionados aos segmentos indústria
+extrativa, e comércio e serviços representaram, na ordem, 2,1% e 59,7% dos desembolsos
+anuais totais. Os recursos para os segmentos agropecuária e indústria de transformação
+cresceram 64,2% e 17,7%, respectivamente, no ano, e representaram, na ordem, 9,8%
+e 28,3% dos desembolsos anuais.
+
+                                                                      1/
+Quadro 1.8 – Desembolsos do Sistema BNDES
+Em R$ milhões
+Discriminação                                                              2011              2012                 2013
+
+Total                                                                  138 873              155 992             190 419
+Por setor
+ Indústria de transformação                                                40 270            45 861              53 960
+ Comércio e serviços                                                       85 265            96 944             113 741
+ Agropecuária                                                               9 759            11 362              18 662
+ Indústria extrativa                                                        3 579             1 825               4 056
+
+Fonte: BNDES
+1/ Compreende o BNDES, a Finame e o BNDESpar.
+
+
+
+
+                                                                                             I A Economia Brasileira    21
+A Taxa de Juros de Longo Prazo (TJLP), utilizada como indexador de financiamentos
+contratados junto ao sistema BNDES, permaneceu em 5,0% a.a. durante 2013.
+
+
+
+
+Indicadores da produção industrial
+
+A produção física da indústria cresceu 2,3% em 2013, segundo a Pesquisa Industrial
+Mensal – Produção Física (PIM-PF) do IBGE (recuo de 2,3% em 2012 e expansão de
+0,4% em 2011). O desempenho da indústria, evidenciando recuo de 3,6% da indústria
+extrativa e expansão de 3,0% da indústria de transformação, decorreu de aumentos
+respectivos de 0,4% e 1,7% nos dois primeiros trimestres do ano e de recuos de 0,3%
+e 1,6% nos dois trimestres seguintes, considerados dados dessazonalizados.
+
+Quadro 1.9 – Produção industrial
+
+
+Discriminação                                                                              Variação percentual
+                                                                                   2011                2012              2013
+
+Total                                                                                0,4                  -2,3                 2,3
+
+Por categorias de uso
+ Bens de capital                                                                     5,0                 -11,2             11,3
+ Bens intermediários                                                                 0,0                  -1,6                 0,8
+ Bens de consumo                                                                    -0,4                  -0,5                 2,7
+           Duráveis                                                                 -3,0                  -1,4                 4,5
+           Semi e não duráveis                                                       0,4                  -0,2                 2,1
+
+Fonte: IBGE
+
+
+
+A segmentação por categorias de uso indica que a indústria de bens de capital cresceu
+11,3% em 2013, destacando-se o dinamismo das atividades veículos automotores
+(34,7%) e máquinas e equipamentos (5,0%). A produção de bens intermediários cresceu
+0,8%, com aumentos nas atividades outros produtos químicos (4,8%) e coque, produtos
+
+                                                                    Gráfico 1.2
+                                                             Produção industrial
+                       15
+
+
+                       10
+ Variação percentual
+
+
+
+
+                        5
+
+
+                        0
+
+
+                        -5
+
+
+                       -10
+                             2003      2004     2005     2006      2007     2008      2009      2010    2011     2012   2013
+
+
+                                              Geral             Extrativa             Transformação
+Fonte: IBGE
+
+
+
+
+22                     Boletim do Banco Central do Brasil – Relatório Anual 2013
+derivados do petróleo e biocombustíveis (4,7%), e recuos nas indústrias extrativa (3,6%)
+e de produtos de metal (1,6%).
+
+A indústria de bens de consumo duráveis cresceu 4,5% no ano, ressaltando-se os aumentos
+nas atividades equipamentos de informática, produtos eletrônicos e ópticos (11,2%)
+e veículos automotores (4,2%). A produção de bens de consumo semi e não duráveis
+aumentou 2,1% em 2013, salientando-se os avanços nas atividades coque, produtos
+derivados do petróleo e biocombustíveis (12,3%), perfumaria, sabões, detergentes,
+produtos de limpeza e higiene pessoal (5,6%) e couros, artigos para viagem e calçados
+(5,2%).
+                                                           Gráfico 1.3
+                                                  Produção industrial
+                                                 Dados dessazonalizados
+              106
+
+
+              104
+
+
+              102
+ 2012 = 100
+
+
+
+
+              100
+
+
+               98
+
+
+               96
+                    Jan   Fev    Mar      Abr      Mai        Jun        Jul   Ago     Set        Out     Nov      Dez
+
+                                                2012                                 2013
+Fonte: IBGE
+
+
+                                                         Gráfico 1.4
+                                 Produção industrial – Por categoria de uso
+                                                Dados dessazonalizados
+              120
+
+              115
+
+              110
+ 2012=100
+
+
+
+
+              105
+
+              100
+
+              95
+
+              90
+
+              85
+                 Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+                2012                                            2013
+
+                            Bens de capital            Consumo durável               Consumo semi e não durável
+Fonte: IBGE
+
+
+
+
+Houve crescimento da produção em 17 dos 26 segmentos industriais considerados, com
+ênfase nos relativos a veículos automotores (11,4%) e produtos diversos (7,9%). Em
+sentido inverso, destacaram-se os desempenhos negativos dos segmentos fumo (8,2%)
+e impressão e reprodução de gravações (5%). A produção de alimentos, atividade com
+maior peso na indústria, cresceu 0,6% em 2013.
+
+A produção industrial cresceu em onze das quatorze unidades federativas pesquisadas
+pelo IBGE, com destaque para os aumentos no Ceará (9,6%), Amazonas (8,0%) e Rio
+
+
+
+                                                                                             I A Economia Brasileira   23
+Grande do Sul (7,7%), e para os recuos no Espírito Santo (3,5%), no Rio de Janeiro
+(1,3%) e no Pará (0,2%). A indústria de São Paulo, com maior participação na indústria
+nacional, cresceu 1,8% em 2013.
+
+O Nível de Utilização da Capacidade Instalada (Nuci) da indústria atingiu 84,3% ao
+final do ano (84,0% em dezembro de 2012), dados dessazonalizados. A média anual do
+indicador atingiu 84,4% em 2013, aumentando 0,5 p.p. em relação à média de 2012.
+
+                                                                           1/
+Quadro 1.10 – Utilização da capacidade instalada na indústria
+Percentual
+Discriminação                                                    2011           2012             2013
+
+Indústria de transformação                                        84,0           83,9              84,4
+ Bens de consumo finais                                           83,2           84,4              83,9
+ Bens de capital                                                  84,4           82,2              82,8
+ Materiais de construção                                          89,1           87,5              89,7
+ Bens de consumo intermediários                                   85,5           84,9              85,6
+
+Fonte: FGV
+1/ Média do ano.
+
+
+
+                                                 Gráfico 1.5
+                        Utilização da capacidade instalada na indústria
+     85
+
+
+     84
+
+
+     83
+ %
+
+
+
+
+     82
+
+
+     81
+
+
+     80
+       Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+      2012                                            2013
+                                          CNI                            FGV
+Fontes: CNI e FGV
+
+
+
+O pessoal ocupado assalariado na indústria decresceu 1,1% em 2013, na comparação
+com o ano anterior, movimento mais acentuado a partir de meados do ano.
+
+O Índice de Confiança da Indústria (ICI), da Fundação Getulio Vargas (FGV),
+declinou ao longo do ano de 2013. Após atingir 106,4 pontos em janeiro, o ICI atingiu
+o nível mais baixo do ano em setembro (97,9 pontos) e voltou a se elevar no último
+trimestre, encerrando a ano em 99,9 pontos (105,7 pontos em dezembro de 2012). Os
+componentes Situação Atual e Expectativas encerraram o ano em 99,7 pontos e 100
+pontos, respectivamente (106,1 pontos e 105,3 pontos em dezembro de 2012).
+
+O Índice de Confiança da Construção (ICST), medido pela FGV, recuou 5,1% no ano,
+reflexo de retrações respectivas de 7,5% e 2,9% no Índice de Situação Atual e no Índice
+
+
+
+24   Boletim do Banco Central do Brasil – Relatório Anual 2013
+de Expectativas. Ocorreram recuos nos seis segmentos do indicador, sobressaindo os
+registrados em aluguel de equipamentos de construção e demolição (15,1%), obras
+de infraestrutura para engenharia elétrica e para telecomunicações (10,7%) e obras de
+acabamento (6,7%).
+
+
+
+
+Serviços
+
+A receita nominal do setor de serviços cresceu 8,5% em 2013 (10,0% em 2012), segundo
+a Pesquisa Mensal de Serviços (PMS) divulgada pelo IBGE. Destacaram-se as expansões
+da receita nos segmentos transportes, serviços auxiliares aos transportes e correio (10,8%)
+e serviços prestados a famílias (10,2%).
+
+O Índice de Confiança de Serviços (ICS), da FGV, que reflete a confiança do empresariado
+do setor, recuou 4,8% em 2013, para 118,7 pontos – terceiro decréscimo anual consecutivo.
+O resultado decorreu de reduções respectivas de 6,1% e 3,8% no Índice da Situação
+Atual (ISA-S) e no Índice de Expectativas (IE-S). Ressalte-se que o ICS persistiu acima
+da linha de indiferença de 100 pontos, sinalizando, portanto, expectativas favoráveis
+em relação à confiança das empresas do setor.
+
+O Índice Gerente de Compras (PMI-Serviços)2, relacionado ao quesito atividade de
+negócios, atingiu média de 51,3 pontos em 2013 (52,4 pontos em 2012), sugerindo
+continuidade do dinamismo no setor, mas em ritmo inferior ao de anos anteriores.
+
+
+
+
+Indicadores de comércio
+
+Os indicadores da atividade varejista, em cenário de moderação do crescimento
+da massa salarial e maior rigidez na concessão de crédito, registraram, em 2013,
+crescimento inferior ao observado em anos recentes. Segundo a Pesquisa Mensal do
+Comércio (PMC), divulgada pelo IBGE, as vendas do comércio ampliado aumentaram
+3,6% em 2013 (crescimento anual médio de 8,7% no quinquênio encerrado em 2012),
+enquanto as vendas no conceito restrito, que exclui os segmentos automobilístico e
+de material de construção, aumentaram 4,3% e 8,2%, respectivamente, nos períodos
+mencionados. Ressalte-se que, em 2013, somente as vendas de outros artigos de uso
+pessoal e doméstico aumentaram em ritmo superior ao de 2012.
+
+2/		 O indicador, calculado pela Markit e divulgado pelo HSBC Bank Brasil (HSBC),é construído com base
+     em respostas mensais enviadas por executivos de cerca de 400 empresas privadas do setor de serviços,
+     com painel selecionado de forma a replicar a real estrutura do setor, cobrindo as atividades de transporte e
+     comunicação, intermediação financeira, serviços empresariais, serviços pessoais, informática e tecnologia
+     da informação, e hotéis e restaurantes. Valores acima de 50 representam crescimento da atividade.
+
+
+
+
+                                                                                    I A Economia Brasileira   25
+As vendas do comércio ampliado desaceleraram nas cinco regiões do país, com aumentos
+mais acentuados no Sul (6,3%) e no Centro-Oeste (4,5%). Vale ressaltar que 23 das 27
+unidades da Federação registraram expansão anual das vendas em 2013, destacando-se
+os desempenhos no Acre (11,1%), Rio Grande do Norte (8,8%), Paraíba (8,4%), Mato
+Grosso do Sul (7,7%) e Paraná (7%), e o recuo de 4,3% no Espírito Santo.
+
+
+                                                         Gráfico 1.6
+                            Índice de volume de vendas no comércio – Ampliado
+                                                 Dados dessazonalizados
+             115
+
+
+
+
+             110
+2011 = 100
+
+
+
+
+             105
+
+
+
+
+             100
+                Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+               2012                                            2013
+
+Fonte: IBGE
+
+
+
+
+A receita nominal de vendas do comércio Ampliado aumentou 8,8% em 2013, reflexo
+de crescimentos de 3,6% no volume de vendas e de 5,1% nos preços. Todos os
+segmentos, exceto móveis; veículos e motos, partes e peças; e equipamento e material
+para escritório, informática e comunicação apresentaram taxas de crescimento da
+receita nominal superiores à inflação anual de 5,9% mensurada pelo IPCA, do IBGE.
+Destacaram-se os aumentos nos segmentos outros artigos de uso pessoal e doméstico
+(16,3%), artigos farmacêuticos, médicos, ortopédicos e de perfumaria (15,7%),
+hipermercados, supermercados, produtos alimentícios, bebidas e fumo (12,1%) e
+material de construção (10,9%).
+
+O desempenho das vendas do setor automobilístico em 2013, em ambiente de menor
+dinamismo do crédito e elevação nas taxas de juros, foi inferior ao observado em anos
+recentes. De acordo com a Federação Nacional da Distribuição de Veículos Automotores
+(Fenabrave), as vendas de automóveis e comerciais leves nas concessionárias recuaram
+2,3% em 2013 (crescimento de 5,6% em 2012). Na mesma linha, as vendas de autoveículos
+nacionais no mercado interno, divulgadas pela Associação Nacional dos Fabricantes de
+Veículos Automotores (Anfavea), cresceram 1,5% em 2013 (8,6% em 2012).
+
+As vendas reais do setor supermercadista, segmento com peso aproximado de 30%
+na PMC, aumentaram 5,4% em 2013 (5,3% em 2012), de acordo com a Associação
+Brasileira de Supermercados (Abras).
+
+
+
+
+26           Boletim do Banco Central do Brasil – Relatório Anual 2013
+Os indicadores de inadimplência recuaram em 2013. A inadimplência na Região
+Metropolitana de São Paulo (RMSP), medida pela Associação Comercial de São Paulo
+(ACSP), atingiu, em média, 4,6% em 2013 (5,2% em 2012). A relação entre o número
+de cheques devolvidos por insuficiência de fundos e o total de cheques compensados
+alcançou, em média, 6,3% no país, mesmo patamar de 2012, com as maiores taxas
+ocorrendo no Nordeste (9,9%) e no Norte (9,4%).
+
+Os indicadores de expectativas dos consumidores, após tendência crescente nos últimos
+três anos, recuaram em 2013. Nesse sentido, o Índice Nacional de Confiança (INC),
+elaborado pela Ipsos Public Affairs para a ACSP, decresceu 10,2% em 2013 (aumento
+de 5,3% em 2012), evolução decorrente de retrações no Sul (14,1%), Sudeste (13,6%),
+Nordeste (2,4%) e no Norte/Centro-Oeste (2,3%).
+
+O Índice de Confiança do Consumidor (ICC), da FGV, recuou 7,0% em 2013 (aumento
+de 2,4% em 2012), resultado de reduções de 12,5% no Índice da Situação Atual (ISA)
+e de 3,4% no Índice de Expectativas (IE).
+
+O Índice Nacional de Confiança do Consumidor (Inec) divulgado pela Confederação
+Nacional da Indústria (CNI) recuou 1,9% em 2013 (aumento de 0,7% em 2012),
+sobressaindo o impacto da deterioração da confiança em relação às expectativas de
+emprego e inflação.
+
+                                            Gráfico 1.7
+  Set 2005=100               Índice de Confiança do Consumidor
+155
+
+
+140
+
+
+125
+
+
+110
+
+
+ 95
+
+
+ 80
+       Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+      2012                                            2013
+
+              Geral           Expectativas do consumidor             Condições econômicas atuais
+Fonte: FGV
+
+
+
+
+O Índice de Confiança do Comércio (ICOM), da FGV, que avalia a confiança dos
+empresários do comércio, recuou 3,0% em 2013, resultado de retrações de 2,9% no
+ISA-COM e de 3,1% no IE-COM. Os segmentos veículos, motos e peças, e atacadista
+registraram desempenhos mais favoráveis, contrastando com a retração na confiança
+dos empresários de setor de varejo restrito.
+
+
+
+
+                                                                             I A Economia Brasileira   27
+Indicadores de produção agropecuária
+
+A safra de cereais, leguminosas e oleaginosas atingiu 188,2 milhões de toneladas em
+2013, de acordo com o IBGE. O crescimento anual de 16,2% refletiu elevações de
+8,1% na área colhida e de 7,5% na produtividade média. As culturas de arroz, milho
+e soja representaram 92,5% da safra de grãos de 2013, concentrada em Mato Grosso
+(24,5% do total), Paraná (19,4%) e Rio Grande do Sul (16,1%).
+
+
+Quadro 1.11 – Produção agrícola – Principais culturas
+Milhões de toneladas
+Produtos                                                         2012         2013
+
+Grãos                                                            161,9        188,2
+ Algodão herbáceo (caroço)                                         3,0          2,1
+ Arroz (em casca)                                                 11,4         11,8
+ Feijão                                                            2,8          2,9
+ Milho                                                            71,5         80,5
+ Soja                                                             65,7         81,7
+ Trigo                                                             4,4          5,7
+ Outros                                                            3,1          3,5
+
+Variação da safra de grãos (%)                                     1,1         16,2
+
+Outras culturas
+ Banana                                                            6,8          6,9
+ Batata-inglesa                                                    3,5          3,6
+ Cacau (amêndoas)                                                  0,3          0,3
+ Café (beneficiado)                                                3,1          2,9
+ Cana-de-açúcar                                                  675,0        737,9
+ Fumo (em folhas)                                                  0,8          0,9
+ Laranja                                                          19,0         16,3
+ Mandioca                                                         24,3         21,2
+ Tomate                                                            3,7          4,0
+
+Fonte: IBGE
+
+
+
+
+A produção de soja totalizou o recorde de 81,7 milhões de toneladas em 2013. O
+crescimento anual de 24,3%, refletindo o impacto de condições climáticas favoráveis
+na época do desenvolvimento e da colheita da oleaginosa, principalmente na região
+Sul, decorreu de aumentos respectivos de 11,3% e 11,7% na produtividade média e na
+área colhida. Ressalte-se que a safra de Mato Grosso, mesmo crescendo 7,2% no ano,
+manteve a maior participação (28,7%) na safra nacional.
+
+A safra de arroz atingiu 11,8 milhões de toneladas em 2013. A expansão anual de
+3,2% decorreu de variações de 4,2% na produtividade média e -0,9% na área colhida.
+A produção do Rio Grande do Sul, com participação de 68,9% no total, aumentou
+5,3% no ano.
+
+
+
+
+28   Boletim do Banco Central do Brasil – Relatório Anual 2013
+A safra de milho somou 80,5 milhões de toneladas. O aumento anual de 13,0% resultou
+de expansões de 5,2% na produtividade média e de 7,4% na área colhida. A primeira
+safra atingiu 34,2 milhões de toneladas e a segunda safra, 46,4 milhões de toneladas,
+variações anuais respectivas de 2,9% e 21,7%.
+
+
+Quadro 1.12 – Produção agrícola, área colhida e rendimento médio – Principais culturas
+Variação percentual
+Produtos                                   Produção                Área           Rendimento médio
+                                         2012     2013      2012      2013        2012       2013
+
+Grãos                                       1,1     16,2       0,6          8,0       0,6           7,6
+ Algodão herbáceo (caroço)                 -1,8    -31,4      -1,7        -32,0       -0,3          0,8
+ Arroz (em casca)                         -15,6       3,3    -13,9         -0,9       -2,0          4,3
+ Feijão                                   -17,6       3,7    -24,8          2,4       9,5           0,2
+ Milho                                     28,5     12,7       7,6          7,4      19,4           4,9
+ Soja                                     -12,1     24,3       4,1         11,7     -15,6       11,3
+ Trigo                                    -23,2     30,7     -11,7         17,0     -13,0       11,7
+
+Fonte: IBGE
+
+
+
+
+A produção de feijão atingiu 2,9 milhões de toneladas em 2013, destacando-se que
+o aumento anual de 4,1% decorreu de elevações de 0,2% na produtividade média e
+3,8% na área colhida. A primeira safra, impactada por adversidades climáticas no
+período de plantio, recuou 10,4% no ano, e a produção da segunda safra, sustentada
+pelo desempenho robusto na Bahia e Pernambuco, aumentou 18,5%. A terceira safra
+cresceu 7,4% no ano, destacando-se o aumento de 12,4% em Goiás, segundo maior
+produtor do país (29,6% do total).
+
+A produção de caroço de algodão herbáceo totalizou 3,4 milhões de toneladas no ano.
+O recuo de 31,4% em relação a 2012 refletiu a retração de 31,9% na área colhida e a
+expansão de 0,8% na produtividade.
+
+A produção de trigo atingiu 5,7 milhões de toneladas em 2013. O crescimento anual
+de 30,4%, decorrente de aumentos de 11,6% no rendimento médio e de 16,8% na área
+colhida, foi impulsionado, em parte, pela atratividade das cotações da commodity no
+período da semeadura do grão. Ressalte-se o aumento anual de 79,6% na produção do
+Rio Grande do Sul, impulsionada pela variação de 63,0% na produtividade, tornando
+o estado o principal produtor do grão em 2013 (58,7% da safra nacional).
+
+A safra de cana-de-açúcar somou 737,9 milhões de toneladas. O aumento anual de 10,0%
+decorreu de expansões de 5,3% na produtividade média e de 4,4% na área colhida.
+
+A produção de café, em ciclo bianual de baixa produtividade, atingiu 2,9 milhões de
+toneladas em 2013. O decréscimo anual de 4,7% refletiu recuos de 2,1% na produtividade
+média e de 2,6% na área colhida.
+
+
+
+                                                                          I A Economia Brasileira    29
+Pecuária
+
+De acordo com a pesquisa trimestral de abate de animais, publicada pelo IBGE, as
+produções de carnes de aves, bovinas e de suínos totalizaram 12,3 milhões, 8,2 milhões
+e 3,1 milhões de toneladas em 2013, com variações anuais respectivas de 7,0%, 11,1%
+e -1,0%. As exportações destes itens variaram -0,2%, 25,3% e -11,9%, respectivamente,
+no ano.
+                                                                   Gráfico 1.8
+                       12
+                                                              Produção animal
+
+                       10                                                                            11,1
+
+                        8                   9,5
+ Variação percentual
+
+
+
+
+                                                                      8,4                                          7,0
+                        6                           6,8
+
+                        4
+
+                        2                                                      2,8
+                                                                                     1,0
+                        0                                                                                   -1,0
+                        -2         -2,8
+
+                        -4
+                                          2011                                2012                          2013
+
+                                                   Bovinos                  Suínos         Frangos
+Fonte: IBGE
+
+
+
+
+Política agrícola
+
+O plano agrícola e pecuário 2013/2014, divulgado, em junho, pelo Ministério da
+Agricultura, Pecuária e Abastecimento (Mapa), disponibilizou linhas de crédito de
+R$157 bilhões (elevação anual de 17,9%), dos quais R$136 bilhões (86,6%) à agricultura
+comercial e R$21 bilhões (13,4%) à agricultura familiar.
+
+Em relação à agricultura comercial, R$97,6 bilhões foram destinados a custeio e
+comercialização, dos quais R$82,2 bilhões a taxas de juros controlados (5,5% a.a.) e
+R$15,4 bilhões a taxas de juros livres, representando expansões anuais respectivas de
+9,8%, 13,2% e -6,1%. Os recursos destinados a investimentos aumentaram 46,1%, para
+R$38,4 bilhões, dos quais R$30 bilhões no âmbito do BNDES e do Banco do Brasil.
+
+
+
+
+Produtividade industrial e agrícola
+
+A produtividade do trabalho industrial 3, definida como a razão entre o índice de produção
+física do setor e o indicador do número de horas pagas ao pessoal ocupado assalariado
+
+3/ Por questões metodológicas, o cálculo da produtividade industrial considerou a série antiga da PIM-PF.
+
+
+
+
+30                     Boletim do Banco Central do Brasil – Relatório Anual 2013
+na produção fabril, ambos divulgados pelo IBGE, cresceu 2,5% em 2013 (-0,6% em
+2012 e 0,1% em 2011). Houve recuo de 4,8% na indústria extrativa e aumento de 2,9%
+na de transformação, destacando-se os acréscimos nas atividades calçados e couros
+(14,5%), madeira (10,3%) e coque, refino de petróleo, combustíveis nucleares e álcool
+(10,2%), e os recuos nos segmentos fumo (10,6%) e papel e gráfica (2,6%).
+
+A produtividade do trabalho industrial cresceu em sete das dez unidades federativas
+pesquisadas pelo IBGE, destacando-se os aumentos na Bahia (9,7%), Rio Grande do
+Sul (9,6%), e Pernambuco (8,2%), e os recuos no Espírito Santo (2,3%), Rio de Janeiro
+(1,7%) e Minas Gerais (0,9%).
+
+No setor agrícola, a produtividade média – razão entre a produção de grãos e a área colhida
+– aumentou 7,5% em 2013. De acordo com a Associação Nacional para Difusão de Adubos
+(Anda), a produção nacional de fertilizantes agrícolas recuou 4,3% no ano, enquanto as
+respectivas importações e a demanda total cresceram 10,6% e 5,2%, respectivamente.
+As vendas de máquinas agrícolas no mercado interno aumentaram 18,4% em 2013,
+de acordo com a Anfavea, destacando-se os aumentos nas relativas a colheitadeiras
+(36,1%), cultivadores motorizados (20,0%) e tratores de rodas (16,7%).
+
+
+
+
+Energia
+
+A produção de petróleo, incluindo líquidos de gás natural (LGN), aumentou 0,1%
+no ano (recuo de 2,0% em 2012), segundo a Agência Nacional de Petróleo (ANP). A
+produção média atingiu 2,152 milhões de barris/dia (mbd) em 2013 (2,149 mbd no
+ano anterior), com o maior patamar em fevereiro (2,372 mbd) e o menor em setembro
+(2,005 mbd). A produção de gás natural aumentou 9,4% em 2013, atingindo média de
+0,486 mbd.
+
+O total de óleo processado nas refinarias cresceu 7,1% em 2013 (média de 2,030 mbd).
+As importações de petróleo elevaram-se 29,4% no ano (média de 0,403 mbd) e as
+exportações recuaram 30,4% (média de 0,381 mbd).
+
+O consumo de derivados de petróleo aumentou 3,7% no mercado interno em 2013.
+Ocorreram expansões respectivas de 27,5%, 4,9% e 3,0% nas vendas de óleo combustível,
+óleo diesel e gás liquefeito de petróleo (GLP); estabilidade nas de gasolina; e recuo de
+0,6% nas de demais derivados. O consumo de álcool aumentou 15,5%, com elevações
+de 10,1% nas vendas de álcool hidratado e de 22,2% nas de álcool anidro.
+
+O consumo nacional de energia elétrica aumentou 3,5% em 2013, de acordo com a
+Empresa de Pesquisa Energética (EPE), empresa pública federal vinculada ao Ministério
+de Minas e Energia (MME). Houve elevações nos segmentos residencial (6,1%),
+
+
+
+                                                                   I A Economia Brasileira   31
+Quadro 1.13 – Consumo aparente de derivados de petróleo e álcool carburante
+Média diária (1.000 b/d)
+Discriminação                                                       2011      2012      2013
+
+Petróleo                                                             1 774     1 923     1 994
+ Óleos combustíveis                                                    63        68        86
+ Gasolina                                                             467       546       546
+ Óleo diesel                                                          901       961      1 008
+ Gás liquefeito                                                       222       222       229
+ Demais derivados                                                     121       127       126
+
+Álcool carburante                                                     333       306       353
+ Anidro                                                               145       136       167
+ Hidratado                                                            188       169       186
+
+Fonte: ANP
+
+
+                                                          1/
+Quadro 1.14 – Consumo de energia elétrica
+GWh
+Discriminação                                                       2011      2012      2013
+
+Total                                                           433 034      448 113   463 740
+
+Por setores
+ Comercial                                                          73 482    79 235    83 712
+ Residencial                                                    111 971      117 646   124 858
+ Industrial                                                     183 576      183 475   184 595
+ Outros                                                             64 006    67 758    70 575
+
+Fonte: EPE
+1/ Não inclui autoprodutores.
+
+
+comercial (5,7%), outros, que inclui iluminação pública, serviços e poderes públicos
+e o setor rural (4,2%), e industrial (0,6%).
+
+O consumo de energia elétrica cresceu nas cinco regiões geográficas do país, expandindo-
+se 7,0% no Centro-Oeste; 5,6% no Nordeste; 4,3% no Sul; 3,8% no Norte; e 2,0% no
+Sudeste.
+
+
+
+
+Indicadores de emprego
+
+A trajetória anual dos principais indicadores do mercado de trabalho seguiu consistente
+em 2013. Segundo a Pesquisa Mensal de Emprego (PME) do IBGE, que abrange as
+seis principais regiões metropolitanas brasileiras, a taxa de desemprego média no ano
+atingiu 5,4%, com o recuo anual de 0,1 p.p. refletindo aumentos de 0,7% na ocupação
+e de 0,6% na População Economicamente Ativa (PEA).
+
+A economia brasileira gerou 731 mil empregos formais em 2013 (868 mil em 2012),
+de acordo com o Cadastro Geral de Empregados e Desempregados (Caged) do
+
+
+
+32      Boletim do Banco Central do Brasil – Relatório Anual 2013
+Ministério do Trabalho e Emprego (MTE). Evidenciando a continuidade do processo
+de formalização do mercado de trabalho, o nível do emprego formal cresceu 1,7% em
+2013, destacando-se as elevações nos segmentos serviços (2,6%), comércio (2,5%),
+serviços industriais de utilidade pública (SIUP) e indústria extrativa mineral, as duas
+últimas de 1,9%.
+                                                Gráfico 1.9
+                                      Taxa de desemprego aberto
+         7
+
+
+
+
+         6
+ %
+
+
+
+
+         5
+
+
+
+
+         4
+              Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+             2012                                            2013
+
+Fonte: IBGE
+
+
+
+
+Quadro 1.15 – Emprego formal – Admissões líquidas
+Em mil
+Discriminação                                                     2011                 2012                   2013
+
+Total                                                            1 566,0                   868,2              730,7
+
+Por setores
+ Indústria extrativa mineral                                          17,8                   9,7                  1,7
+ Indústria de transformação                                       174,7                     33,2                 83,6
+ Serviços industriais de utilidade pública                             7,7                   8,3                  5,4
+ Construção civil                                                 149,0                     70,9                 35,1
+ Comércio                                                         368,6                    270,4              208,0
+ Serviços                                                         786,3                    501,5              408,9
+ Administração Pública                                                11,5                  -1,2                 17,3
+ Agropecuária                                                         50,5                 -24,6              -29,3
+
+Fonte: Ministério do Trabalho e Emprego (MTE)
+
+
+
+                                                Gráfico 1.10
+     %                                       Emprego formal
+                              (Média anual, percentual da população ocupada)
+60
+
+
+
+55
+
+
+
+50
+
+
+
+45
+
+
+
+40
+             2004     2005     2006      2007      2008        2009          2010   2011       2012    2013
+
+
+
+
+                                                                                       I A Economia Brasileira    33
+Indicadores de salários e rendimentos
+
+O rendimento médio habitual recebido no trabalho principal nas seis regiões
+metropolitanas da PME apresentou aumento anual de 1,8% em 2013 (4,1% em 2012).
+Os rendimentos reais dos empregados no setor privado, dos trabalhadores autônomos
+e dos empregados no setor público cresceram 2,9%, 1,3% e 0,5%, respectivamente,
+no ano. Dentre os setores de atividade, ressaltem-se as elevações nos rendimentos nos
+segmentos serviços domésticos (6,2%), construção (3,7%) e indústria (2,4%). A massa
+salarial real, produto do pessoal ocupado pelo rendimento médio real, expandiu 2,6%
+no ano.
+
+Quadro 1.16 – Rendimento médio habitual das pessoas ocupadas – 2013
+Variação percentual
+                                                                                                                           1/
+Discriminação                                                                  Nominal                              Real
+
+Ocupação total                                                                       8,0                              1,8
+
+      Empregados                                                                     9,2                              3,0
+             Setor privado                                                           9,1                              2,9
+              Com carteira                                                           8,3                              2,1
+              Sem carteira                                                          12,0                              5,6
+             Setor público                                                           6,6                              0,5
+      Conta própria                                                                  7,5                              1,3
+      Empregadores                                                                   1,7                             - 4,1
+
+Fonte: IBGE
+1/ Deflacionado pelo INPC. Abrange as regiões metropolitanas de Recife, Salvador, Belo Horizonte, Rio de Janeiro,
+       São Paulo e Porto Alegre.
+
+
+                                                          Gráfico 1.11
+                                            Rendimento médio habitual real
+              134
+
+
+              132
+
+
+              130
+2005 = 100
+
+
+
+
+              128
+
+
+              126
+
+
+              124
+                  Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+                 2012                                            2013
+
+Fonte: IBGE
+
+
+
+
+Indicadores de preços
+
+A trajetória dos índices de preços ao consumidor em 2013 refletiu os impactos da maior
+variação dos preços livres, com ênfase nos aumentos de preços dos bens comercializáveis;
+
+
+
+34            Boletim do Banco Central do Brasil – Relatório Anual 2013
+e da desaceleração dos preços monitorados, repercutindo, sobretudo, a redução dos
+preços da energia elétrica e a estabilidade nas tarifas de ônibus urbano. Nesse cenário,
+a variação do IPCA, calculado pelo IBGE, atingiu 5,91% no ano, mantendo-se no
+intervalo estipulado pelo CMN no âmbito do regime de metas para a inflação.
+
+
+
+
+Índices gerais de preços
+
+O Índice Geral de Preços – Disponibilidade Interna (IGP-DI), calculado pela FGV,
+variou 5,52% em 2013 (8,10% em 2012). O indicador agrega o Índice de Preços ao
+Produtor Amplo (IPA), o Índice de Preços ao Consumidor (IPC) e o Índice Nacional
+de Custo da Construção (INCC), com pesos respectivos de 60%, 30% e 10%.
+
+O IPA aumentou 5,07% no ano (9,13% em 2012), resultado de variações anuais respectivas
+de -1,76% e 7,87% nos preços dos produtos agrícolas e dos produtos industriais, que
+haviam aumentado, na ordem, 19,20% e 5,54%, em 2012. O IPC variou 5,63% e o
+INCC, 8,09% (5,74% e 7,12%, respectivamente, em 2012).
+                                                Gráfico 1.12
+                                       Índices gerais de preços
+        IGP-DI e seus componentes                                 IPA segundo a origem
+% em 12 meses                                         % em 12 meses
+15                                                    30
+
+                                                      20
+10
+                                                      10
+ 5
+                                                       0
+
+ 0                                                   -10
+  Fev Abr Jun Ago Out Dez Fev Abr Jun Ago Out Dez       Fev Abr Jun Ago Out Dez Fev Abr Jun Ago Out Dez
+  2012                   2013                           2012                   2013
+              IGP-DI                 IPA
+              IPC-Br                 INCC                      IPA         IPA-OG-PI          IPA-OG-PA
+Fontes: IBGE, Fipe e FGV
+
+
+
+
+Índices de preços ao consumidor
+
+A variação do IPCA, que considera a cesta de consumo de famílias com rendimento
+mensal entre 1 e 40 salários mínimos, atingiu 5,91% em 2013 (5,84% em 2012 e 6,50%
+em 2011), reflexo de elevações de 7,29% nos preços livres e de 1,54% nos preços dos
+monitorados4 (6,56% e 3,65%, respectivamente, em 2012). A aceleração nos preços
+livres evidenciou, em especial, o aumento na variação dos preços comercializáveis,
+
+4/		 Entende-se por preços monitorados aqueles que são direta ou indiretamente determinados pelos governos
+     federal, estadual ou municipal. Em alguns casos, os reajustes são estabelecidos por contratos entre
+     produtores/fornecedores e as agências de regulação correspondentes, como nos casos de energia elétrica
+     e de telefonia fixa.
+
+
+
+
+                                                                               I A Economia Brasileira   35
+Quadro 1.17 – Participação de itens no IPCA em 2013
+Variação percentual
+Itens                                                                            IPCA
+                                                         1/
+                                                 Pesos         Variação       Variação    Contribuição Participação
+                                                                                                                     2/
+                                                              acumulada      acumulada     acumulada     no índice
+                                                               em 2012        em 2013       em 2013
+
+IPCA                                              100,00              5,84         5,91           5,91          5,91
+
+Alimentação fora do domicílio                       8,40              9,51        10,06           0,85         14,31
+Aluguel residencial                                 3,94              8,96        12,02           0,47          8,01
+Empregado doméstico                                 3,84            12,74         11,24           0,43          7,31
+Alimentos in natura                                 2,16            17,43         15,54           0,33          5,67
+Cursos regulares                                    2,92              8,35         8,22           0,24          4,07
+Recreação                                           2,47              7,85         8,07           0,20          3,37
+Cigarro                                             1,03              4,68        17,15           0,18          2,99
+Arroz                                               2,66              4,73         6,59           0,17          2,96
+Mão de obra                                         0,90            11,74         18,97           0,17          2,89
+Panificados                                         1,08            11,64         15,11           0,16          2,76
+TV, som e informática                               1,00            25,48         15,33           0,15          2,58
+Automóvel usado                                     1,64              8,74         8,57           0,14          2,39
+Automóvel novo                                      1,46              4,77         9,23           0,13          2,27
+
+Fonte: IBGE
+1/ Média de 2013.
+2/ Corresponde à divisão da contribuição acumulada no ano pela variação anual.
+
+
+
+Quadro 1.18 – Participação dos grupos no IPCA em 2013
+Variação percentual
+Grupos                                                                           IPCA
+                                                       1/
+                                                 Pesos        Variação       Variação     Contribuição Participação
+                                                                                                                 2/
+                                                              acumulada      acumulada    acumulada      no índice
+                                                              em 2012        em 2013       em 2013
+
+IPCA                                              100,00             5,84          5,91          5,91         100,00
+
+Alimentação e bebidas                              24,50             9,86          8,48          2,08          35,15
+Habitação                                          14,37             6,81          3,41          0,49           8,29
+Artigos de residência                               4,47             0,85          7,12          0,32           5,38
+Vestuário                                           6,59             5,80          5,37          0,35           5,99
+Transportes                                        19,19             0,46          3,30          0,63          10,70
+Saúde e cuidados pessoais                          11,20             5,94          6,95          0,78          13,17
+Despesas pessoais                                  10,48            10,16          8,40          0,88          14,90
+Educação                                            4,59             7,79          7,92          0,36           6,15
+Comunicação                                         4,61             0,76          1,51          0,07           1,17
+
+Fonte: IBGE
+1/ Média de 2013.
+2/ Corresponde à divisão da contribuição acumulada no ano pela variação anual.
+
+
+enquanto a desaceleração dos preços monitorados foi influenciada pela redução nas
+tarifas de energia elétrica, pela estabilidade nas tarifas de ônibus urbano e pela menor
+variação das tarifas de água e esgoto.
+
+
+
+36      Boletim do Banco Central do Brasil – Relatório Anual 2013
+                                                              Gráfico 1.13                                                    1
+                                                                   IPCA
+                 10                                                                                                           2
+                                                                                                                              3
+                 8
+                                                                                                                              4
+
+
+
+ % em 12 meses
+                 6                                                                                                            5
+                                                                                                                              6
+                 4
+                                                                                                                              7
+                 2                                                                                                            8
+                                                                                                                              9
+                 0
+                     Mar    Jun    Set     Dez    Mar       Jun         Set    Dez    Mar       Jun      Set      Dez
+                                                                                                                             10
+                     2011                         2012                                2013                                   11
+                                  IPCA                                           Comercializáveis                            12
+                                  Não comercializáveis                           Monitorados                                 13
+
+                                                         Gráfico 1.14
+                                           Índices de preços ao consumidor
+                 8
+
+
+                 7
+ % em 12 meses
+
+
+
+
+                 6
+
+
+                 5
+
+
+                 4
+
+
+                 3
+                 Mar        Jun    Set     Dez    Mar        Jun         Set    Dez    Mar        Jun       Set     Dez
+                 2011                             2012                                 2013
+
+                                    IPCA                       INPC                           IPC-Fipe
+
+
+O Índice Nacional de Preços ao Consumidor (INPC), calculado pelo IBGE, que considera
+a cesta de consumo de famílias com rendimento mensal de 1 a 6 salários mínimos,
+variou 5,56% no ano (6,20% em 2012). O IPC5, calculado pela Fundação Instituto de
+Pesquisas Econômicas (Fipe), variou 3,88% em 2012 (5,10% em 2012).
+
+
+
+
+Preços monitorados
+
+Os preços monitorados aumentaram 1,54% em 2013 e responderam por 0,35 p.p.
+da variação total do IPCA no ano. As maiores variações ocorreram nos itens barco
+(38,37%), óleo diesel (15,62%), plano de saúde (8,73%), gás encanado (7,00%), gás
+de bujão (6,52%), ônibus interestadual (6,37%), imposto predial e multa (5,94%) e
+tarifa de taxa de água e esgoto (5,34%).
+
+Os valores dos planos de saúde, que são regulados pela Agência Nacional de Saúde
+Suplementar (ANS), aumentaram 8,73% em 2013, determinando impacto de 0,26 p.p.
+
+5/		 Para famílias com rendimento entre um e vinte salários mínimos na cidade de São Paulo.
+
+
+
+
+                                                                                              I A Economia Brasileira   37
+Quadro 1.19 – Principais itens do grupo monitorados na composição do IPCA em 2013
+Variação percentual
+Discriminação                                                                         IPCA
+                                                                     1/
+                                                                 Pesos     Variação     Variação      Contribuição
+                                                                           acumulada acumulada acumulada
+                                                                           em 2012      em 2013        em 2013
+
+Índice (A)                                                        100,00        5,84          5,91           5,91
+
+Preços livres                                                      76,69        6,56          7,29           5,59
+Preços monitorados                                                 23,31        3,65          1,54           0,36
+
+Itens monitorados – Selecionados
+Plano de Saúde                                                      3,14        7,76          8,73           0,27
+Gasolina                                                            3,86       -0,39          6,51           0,25
+Produtos farmacêuticos                                              3,43        4,11          4,70           0,16
+Taxa de água e esgoto                                               1,53        8,84          5,94           0,09
+Gás de botijão                                                      1,09        4,87          6,52           0,07
+Energia elétrica residencial                                        2,76        2,93         -15,65          -0,43
+Ônibus urbano                                                       2,64        5,26          0,04           0,00
+
+Fonte: IBGE
+1/ Média de 2013.
+
+
+
+sobre o IPCA. Os aumentos oscilaram de 8,52%, em Porto Alegre, a 8,80%, em Recife.
+As tarifas de ônibus urbano mantiveram-se estáveis no ano, considerada a média das
+capitais, destacando-se as elevações em Fortaleza (10,00%) e Curitiba (6,74%), e os
+recuos em Salvador (7,14%) e Porto Alegre (1,75%). O aumento de 5,94% na tarifa
+de taxa de água e esgoto, que exerceu impacto de 0,09 p.p. sobre a variação anual do
+IPCA, refletiu, em especial, as elevações observadas em Salvador (9,82%), Brasília
+(9,54%), Fortaleza (7,95%), Curitiba (7,41%) e Porto Alegre (7,30%).
+
+As tarifas de energia elétrica recuaram, em 2013, nas onze regiões metropolitanas
+abrangidas pelo IPCA, destacando-se as reduções em Salvador (28,03%), Goiânia
+(21,24%), São Paulo (17,59%) e Porto Alegre (16,04%). A retração média atingiu
+15,66%, contribuindo com -0,52 p.p. para a variação anual do IPCA. Os preços da
+gasolina aumentaram 6,53% em 2013 (recuo de 0,41% em 2012), com os reajustes
+variando de 3,43%, em Belo Horizonte, a 13,17%, em Goiânia.
+
+
+
+
+Núcleos
+
+O Banco Central calcula cinco índices de núcleos de inflação do IPCA. O núcleo por
+médias aparadas com suavização cresceu 6,05% em 2013 (5,63% no ano anterior), e o
+núcleo por médias aparadas sem suavização variou 5,92% (5,10% em 2012). O núcleo
+
+
+
+
+38   Boletim do Banco Central do Brasil – Relatório Anual 2013
+de dupla ponderação6 cresceu 6,44% em 2013 (5,82% em 2012), enquanto a variação
+do núcleo por exclusão, que exclui as variações dos preços de dez itens7 do subgrupo
+alimentação no domicílio e dos itens combustíveis domésticos e veículos, atingiu 5,79%
+(5,88% em 2012). O núcleo que exclui os preços da alimentação no domicílio e os
+monitorados variou 7,19% em 2013 (5,56% no ano anterior).
+
+A variação do núcleo do IPC, calculado pela FGV pelo método de médias aparadas
+com suavização, passou de 4,81%, em 2012, para 5,06%, em 2013, situando-se em
+patamar inferior à elevação de 5,63% do IPC.
+
+Quadro 1.20 – Preços ao consumidor e seus núcleos em 2013
+Variação percentual
+Discriminação                                                      2012                     2013
+                                                                                1º sem     2º sem     No ano
+
+IPCA (cheio)                                                         5,84           3,15       2,68      5,91
+
+ Exclusão                                                            5,88           2,76       2,94      5,79
+ Exclusão sem alimentos no domicílio e monitorados                   5,56           3,54       3,53      7,19
+ Médias aparadas com suavização                                      5,63           3,18       2,78      6,05
+ Médias aparadas sem suavização                                      5,10           3,07       2,77      5,92
+ Dupla ponderação                                                    5,82           3,16       3,18      6,44
+
+IPC-Br                                                               5,74           3,29       2,27      5,63
+ Núcleo IPC-Br                                                       4,81           2,85       2,15      5,06
+
+Fontes: IBGE e FGV
+
+
+
+
+6/		 Este núcleo é calculado reponderando-se os pesos originais – baseados na importância de cada item para a
+     cesta do IPCA – pelos respectivos graus de volatilidade relativa, resultando em menor representatividade
+     para o comportamento dos componentes mais voláteis.
+7/		 Os dez itens são: Tubérculos, raízes e legumes; Cereais, leguminosas e oleaginosas; Hortaliças e verduras;
+     Frutas; Carnes; Pescados; Açúcares e derivados; Leites e derivados; Aves e ovos; e Óleos e gorduras.
+
+
+
+
+                                                                                  I A Economia Brasileira   39
+

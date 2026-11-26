@@ -1,0 +1,1190 @@
+                                                                                     IV Finanças públicas / 97
+
+
+
+
+ IV
+FINANÇAS PÚBLICAS
+
+
+
+
+      O Orçamento da União para o exercício de 2001 (Lei 10.171, de 5.1.2001), elaborado
+      em consonância com os ditames da Lei de Diretrizes Orçamentárias (LDO), previu
+      superávit primário do Governo Central de R$28,1 bilhões, equivalentes a 2,24% do
+      PIB, para o período. Esse resultado considerou receitas com privatização e concessão
+
+
+      Quadro 4.1 - Resultado primário do governo central
+      R$ milhões
+       Discriminação                                         1999         2000          2001          Variação %
+                                                               (a)         (b)           (c)       (b)/(a)       (c)/(b)
+
+       Receita total                                        210 906      236 533       272 230        12,2          15,1
+
+           Receitas do Tesouro                              161 838      180 816       209 739        11,7          16,0
+             Receita administrada                           144 734      168 636       190 083        16,5          12,7
+             Restituições                                    - 4 709      - 6 704       - 6 091       42,4          - 9,1
+             Diretamente arrecadadas                                 0           0             0             -             -
+             Demais receitas                                 22 562       19 879        25 977      - 11,9          30,7
+             Incentivos fiscais                               - 749        - 995         - 230        32,8        - 76,9
+           Receitas da previdência                           49 068       55 717        62 491        13,6          12,2
+
+       Despesa total                                        189 906      214 904       249 161        13,2          15,9
+
+           Despesa do Tesouro                               131 365      149 118       173 832        13,5          16,6
+             Transferências a estados e municípios           34 904       40 283        46 024        15,4          14,3
+             Despesas da administração federal               93 875      105 181       123 341        12,0          17,3
+             Subsídios e subvenções                           2 586        3 654         4 467        41,3          22,2
+           Benefícios previdenciários                        58 541       65 786        75 329        12,4          14,5
+
+       Resultado do governo federal                          21 000       21 629        23 069         3,0           6,7
+           Tesouro Nacional                                  30 473       31 698        35 907         4,0          13,3
+           Previdência Social                                - 9 473     - 10 069      - 12 838        6,3          27,5
+
+       Resultado do Banco Central                             - 742        - 477         - 690      - 35,7          44,7
+                                              1/
+       Resultado primário (acima da linha)                   20 258       21 152        22 379         4,4           5,8
+
+       Resultado primário/PIB (%)                                2,1         2,0           1,9               -             -
+
+       Fonte: Ministério da Fazenda/Secretaria do Tesouro Nacional
+
+       1/ (+) = superávit (-) = déficit.
+98 / Boletim do Banco Central do Brasil - Relatório Anual 2001
+
+
+
+de serviços públicos de R$15,2 bilhões, superávit na conta petróleo de R$6,5 bilhões e
+arrecadação com a contribuição dos inativos e pensionistas da ordem de R$1,4 bilhão.
+
+Encerrado o exercício, as receitas com privatização e concessão situaram-se em
+R$6,4 bilhões, a conta petróleo apresentou superávit de R$1,9 bilhão e a cobrança
+da contribuição para os inativos e pensionistas não chegou a ser aprovada pelo
+Congresso Nacional. Adicionalmente, restrições determinadas pelos cenários interno
+e externo refletiram-se na condução da política monetária, registrando-se elevação
+da meta da taxa de juros básica da economia, e no desempenho do PIB.
+
+Nesse contexto, o superávit primário do Governo Central, em 2001, situou-se em
+R$22,4 bilhões, equivalentes a 1,9% do PIB estimado para o exercício. Esse resultado
+revelou superávit das contas do Tesouro, R$35,9 bilhões, e déficits nas contas da
+Previdência Social, R$12,8 bilhões, e do Banco Central, R$690 milhões.
+
+A receita líquida do Governo Central passou de 18,1% do PIB, em 2000, para 19%
+em 2001. Usando a mesma base de comparação para as despesas, constatou-se
+elevação de 16,1% para 17,1% do PIB. Os superávits dos dois exercícios, em
+relação ao PIB, permaneceram no mesmo patamar.
+
+
+Quadro 4.2 - Despesa com pessoal da União
+R$ milhões
+ Discriminação                           1999     2000     2001           Variação %
+                                          (a)      (b)      (c)      (b)/(a)      (c)/(b)
+
+ Por situação funcional - liquidada      49 181   57 969    66 679       17,9           15,0
+
+    Ativos                               26 131   33 104    37 344       26,7           12,8
+    Inativos                             15 526   16 626    19 993        7,1           20,3
+    Pensionistas                          7 524    8 239     9 342        9,5           13,4
+
+ Por poderes - liberada                  50 071   57 322   129 342       14,5          125,6
+
+    Executivo                            42 046   47 371   104 912       12,7          121,5
+    Judiciário                            6 141    7 850    19 264       27,8          145,4
+    Legislativo                           1 884    2 101     5 166       11,5          145,8
+
+ Fonte: Secretaria do Tesouro Nacional
+
+
+
+
+Políticas fiscal e tributária
+
+Em 2001, foram editados diversos dispositivos legais com vistas a promover ajustes
+na legislação tributária. Na esfera do imposto de renda, foi editada a MP 2.222, de
+4.9.2001, que disciplinou o seu recolhimento pelos planos de benefícios de caráter
+previdenciário. Os procedimentos adotados tiveram a finalidade de harmonizar o
+                                                         IV Finanças públicas / 99
+
+
+
+
+tratamento tributário dispensado aos produtos financeiros de caráter previdenciário,
+de forma a corrigir distorções provocadas nesse segmento do mercado. Para tanto,
+ficou estabelecido que, a partir de janeiro de 2002, os rendimentos e ganhos
+auferidos nas aplicações de recursos das provisões, reservas técnicas e fundos de
+entidades abertas de previdência complementar e de sociedades seguradoras que
+operam planos de benefícios de caráter previdenciário ficariam sujeitos à incidência
+do imposto de renda, de acordo com as normas de tributação aplicáveis às pessoas
+físicas e às pessoas jurídicas não-financeiras.
+
+Com a edição da MP 2.202, de 28.6.2001 (posteriormente convertida na Lei 10.276,
+de 10.9.2001) foram adotados procedimentos com vistas ao ressarcimento das
+contribuições para o Programa de Integração Social/Programa de Formação do
+Patrimônio do Servidor Público (PIS/Pasep) e para a Contribuição Social para
+Financiamento da Seguridade Social (Cofins) incidentes sobre insumos utilizados
+na fabricação de produtos destinados à exportação. A medida introduziu forma de
+cálculo do crédito presumido do Imposto sobre Produtos Industrializados (IPI), de
+forma a possibilitar maior precisão do montante a ser ressarcido ao produtor
+exportador, relativamente à incidência das mencionadas contribuições nas fases de
+produção e comercialização anteriores. Ao se aprovar a Lei 10.312, de 27.11.2001,
+foram reduzidas para zero as alíquotas do PIS/Pasep e da Cofins que incidiam sobre
+a receita bruta decorrente da venda de gás natural canalizado, destinado à produção
+de energia elétrica pelas usinas integrantes do Programa Prioritário de
+Termoeletricidade, e de carvão mineral destinado à geração de energia elétrica.
+
+Na área fiscal, cabe também assinalar a criação da Contribuição de Intervenção no
+Domínio Econômico (Cide), pela Emenda Constitucional 33, de 11.12.2001,
+regulamentada pela Lei 10.336, de 19.12.2001, incidente sobre a importação e a
+comercialização de petróleo e derivados, gás natural e derivados e de álcool etílico
+combustível. O produto da arrecadação da Cide será destinado, na forma da lei
+orçamentária: ao pagamento de subsídios a preços ou transporte de álcool
+combustível, de gás natural e seus derivados e de derivados de petróleo; ao
+financiamento de projetos ambientais relacionados com a indústria do petróleo e do
+gás; e ao financiamento de programas de infra-estrutura de transportes.
+
+Em observância ao art. 30 da LRF, em 20.12.2001, o Senado Federal aprovou duas
+resoluções com vistas a imprimir maior eficiência no controle das finanças
+públicas. Estabelece a Resolução 40 que a dívida consolidada líquida dos estados,
+do Distrito Federal e dos municípios, ao final do décimo quinto exercício financeiro
+contado a partir do encerramento do ano de sua publicação (ou seja, ao final de
+2016), não poderá exceder, respectivamente, a:
+I - no caso dos estados e do Distrito Federal: 2 (duas) vezes a receita corrente líquida;
+II - no caso dos municípios: a 1,2 (um inteiro e dois décimos) vez a receita corrente
+     líquida.
+100 / Boletim do Banco Central do Brasil - Relatório Anual 2001
+
+
+
+Eventuais excedentes, em relação aos limites estabelecidos, deverão ser reduzidos,
+no mínimo, à proporção de 1/15 (um quinze avos) a cada exercício financeiro.
+
+Por sua vez, a Resolução 43 dispõe sobre operações de crédito interno e externo dos
+estados, do Distrito Federal e dos municípios, inclusive concessão de garantias,
+seus limites e condições de autorização.
+
+Entre as providências adotadas por essa Resolução, encontra-se o impedimento
+para a realização das seguintes operações por esses dois níveis de governo:
+I - recebimento antecipado de valores de empresa em que o Poder Público detenha,
+      direta ou indiretamente, a maioria do capital social com direito a voto, salvo
+      lucros e dividendos, na forma da legislação;
+II - assunção direta de compromisso, confissão de dívida ou operação assemelhada,
+      com fornecedor de bens, mercadorias ou serviços, mediante emissão, aceite ou
+      aval de títulos de crédito, não se aplicando esta vedação a empresas estatais
+      dependentes;
+III - assunção de obrigação, sem autorização orçamentária, com fornecedores para
+      pagamento a posteriori de bens e serviços;
+IV - realização de operação de crédito que represente violação dos acordos de
+      refinanciamentos firmados com a União;
+V - concessão de qualquer subsídio ou isenção, redução da base de cálculo,
+      concessão de crédito presumido, incentivos, anistias, remissão, reduções de
+      alíquotas e quaisquer outros benefícios tributários, fiscais ou financeiros, que
+      estejam em desacordo com dispositivos da Constituição Federal;
+VI - cessão de direitos relativos a período posterior ao do mandato do chefe do Poder
+      Executivo, em relação a créditos decorrentes de participação governamental
+      obrigatória nas modalidades de royalties, participações especiais e compensações
+      financeiras, no resultado da exploração de petróleo e gás natural, de recursos
+      hídricos para fins de energia elétrica e de outros recursos minerais.
+
+
+
+Outras medidas de política econômica
+
+Em 29 de maio, o Congresso Nacional promulgou duas leis complementares que
+regulamentaram tópicos da reforma previdenciária iniciada com a Emenda
+Constitucional 20, de 15.12.1998. A Lei Complementar 108 disciplinou a relação
+entre a União, estados, municípios e Distrito Federal, e suas respectivas entidades
+fechadas de previdência complementar, enquanto a Lei Complementar 109 dispôs
+sobre o regime de previdência privada de caráter complementar.
+
+As principais providências adotadas pela Lei Complementar 108 foram as seguintes:
+a) os planos de benefícios de prestação programada (exceto benefícios de risco e
+   pensão por morte) terão carência mínima de sessenta contribuições mensais;
+                                                    IV Finanças públicas / 101
+
+
+
+
+b) o vínculo com o patrocinador será cessado;
+c) os reajustes dos benefícios serão efetuados segundo critérios estabelecidos nos
+   regulamentos dos planos;
+d) contribuição do patrocinador não excederá à do participante;
+e) a revisão dos planos, com vistas ao ajuste atuarial, ocorrerá a cada dois anos;
+f) as empresas não poderão repassar aos benefícios ganhos de produtividade,
+   abonos e vantagens de qualquer natureza.
+
+Quanto à Lei Complementar 109, foram adotadas inovações que devem contribuir
+para o crescimento do regime de previdência complementar. As principais
+providências são as seguintes:
+a) criação da figura do instituidor, permitindo que entidades de classe, sindicatos
+   e conselhos profissionais possam formar fundos de pensão para seus associados;
+b) portabilidade, ou seja, a soma das contribuições poderá transitar entre os
+   diversos fundos, a cada mudança de vínculo empregatício;
+c) capitalização dos valores recolhidos para o fundo, mesmo após a perda do
+   vínculo empregatício;
+d) regulamentação da contribuição e do benefício definido.
+
+Em relação à área social, cabe destacar a adoção dos seguintes programas:
+a) Programa Nacional de Renda Mínima vinculado à educação - “Bolsa Escola”, o
+   qual constituiu o instrumento de participação financeira da União em programas
+   municipais de garantia de renda mínima vinculados a ações sócio-educativas.
+   A participação da União compreende o pagamento, diretamente à família
+   beneficiária, do valor mensal de R$15,00 por criança, até o limite de três
+   crianças por família (Lei 10.219, de 11.4.2001);
+b) Programa Nacional de Renda Mínima vinculado à saúde - “Bolsa Alimentação”,
+   destinado à promoção das condições de saúde e nutrição de gestantes, nutrizes
+   e crianças de seis meses a seis anos e onze meses de idade, mediante a
+   complementação da renda familiar para melhoria da alimentação. São beneficiados
+   com o Programa as pessoas mencionadas, em risco nutricional, pertencentes a
+   famílias com renda per capita inferior ao salário fixado nacionalmente em ato do
+   Poder Executivo, para cada exercício financeiro. Crianças filhas de mães
+   soropositivas para o vírus da imunodeficiência humana Human Imunnedeficiency
+   Virus/Síndrome da Imunodeficiência Adquirida (HIV/AIDS) poderão receber o
+   benefício desde o seu nascimento (MP 2.206, de 10.8.2001);
+c) Programa Bolsa-Renda, cujo objetivo foi o de atender a população atingida pelos
+   efeitos da estiagem nos municípios localizados na região Nordeste e no norte do
+   Estado de Minas Gerais (MP 2.213, de 8.8.2001);
+d) PSH, de modo a tornar acessível a moradia para os segmentos populacionais de
+   renda familiar alcançados pelos programas de financiamentos habitacionais de
+   interesse social, operados por instituições financeiras autorizadas a funcionar
+   pelo Banco Central do Brasil (MP 2.212, de 30.8.2001).
+102 / Boletim do Banco Central do Brasil - Relatório Anual 2001
+
+
+
+Finalmente, cabe assinalar a aprovação da Lei Complementar 110, de 29.6.2001, que
+estabeleceu providências para a complementação da correção monetária do FGTS
+(16,6% referentes ao Plano Verão, de janeiro de 1989, e 44,8% referentes ao Plano
+Collor I, de março de 1990). A lei contempla as seguintes providências:
+a) instituição de contribuições sociais devidas pelos empregadores à alíquota de
+   10% sobre o montante dos depósitos devidos durante a vigência do contrato de
+   trabalho, em caso de demissão de empregado sem justa causa, e à alíquota de
+   0,5% sobre a remuneração devida, no mês anterior, a cada trabalhador;
+b) estabelecimento de percentuais de redução de 10% e 15% sobre o total do
+   complemento de atualização monetária devido aos trabalhadores, mediante
+   expressa concordância do titular da conta vinculada;
+c) definição da forma e dos prazos para a efetivação dos créditos de atualização
+   monetária nas contas vinculadas;
+d) determinação da participação solidária da União no pagamento do passivo das
+   contas do FGTS;
+e) estabelecimento de prioridade no pagamento da atualização monetária para
+   aposentados, acidentados e portadores de AIDS e câncer.
+
+A regulamentação da contribuição social devida por despedida de empregado sem justa
+causa e da contribuição social incidente sobre a remuneração mensal do trabalhador se
+deu com a edição do Decreto 3.914, de 11.9.2001, da Presidência da República.
+
+Por último, cabe assinalar as alterações na Lei das Sociedades Anônimas (Lei
+6.404, de 15.12.1976), com o objetivo de fortalecer o mercado de ações e de
+proteger os acionistas minoritários. Assim, a Lei 10.303, de 31.10.2001,
+complementada pela MP 8, de 31.10.2001, dotou a CVM de melhores condições
+para regular e fiscalizar o mercado de capitais. Ao ser enquadrada como entidade
+autárquica em regime especial, a CVM passou a ser dotada de autonomia
+administrativa independente, a ter autonomia financeira orçamentária e a ter
+dirigentes com mandatos fixos.
+
+
+
+Previdência Social
+
+A Previdência Social registrou déficit de R$12,8 bilhões em 2001, o equivalente a
+1,1 % do PIB, representando acréscimo de 27,5% em relação ao registrado no ano
+anterior. O aumento do déficit foi influenciado, entre outros fatores, pelo reajuste
+de 19,2% no salário mínimo, representando impacto da ordem de R$2 bilhões no
+caixa da Previdência, que concede benefícios no valor de um salário mínimo a 13,4
+milhões de pessoas.
+
+Outro fator que influenciou significativamente o déficit da Previdência no último ano
+constituiu-se nos subsídios concedidos a setores que não contribuem pela regra
+                                                                               IV Finanças públicas / 103
+
+
+
+
+geral, como as micro e pequenas empresas associadas ao Sistema Integrado de
+Pagamentos de Impostos e Contribuições das Microempresas e das Empresas de
+Pequeno Porte (Simples), as entidades filantrópicas, os empregadores rurais (pessoas
+físicas e jurídicas), os empregadores domésticos, os clubes de futebol e outros, que
+constituem as chamadas renúncias previdenciárias. Essas foram estimadas em R$8,4
+bilhões em 2001, ante R$7,3 bilhões no ano anterior. Registre-se que, se as renúncias
+fossem excluídas do déficit da Previdência, esse reduzir-se-ia a 0,4% do PIB.
+
+A análise do déficit da Previdência em termos de área urbana e rural evidencia
+equilíbrio no que se refere aos resultados da área urbana. Quanto à área rural,
+apresentou resultado negativo de R$12,8 bilhões, com arrecadação de R$1,8 bilhão
+e despesa com benefícios de R$14,6 bilhões.
+
+
+Quadro 4.3 - Previdência Social - fluxo de caixa
+R$ milhões
+ Discriminação                                             1999         2000        2001             Variação %
+                                                               (a)       (b)          (c)         (b)/(a)       (c)/(b)
+
+ Receitas                                                  68 414       77 181      88 171           12,8          14,2
+    Arrecadação                                            52 423       59 605      66 996           13,7          12,4
+    Outras receitas                                             323        533          635          65,0          19,1
+    Antecipação de receitas - TN                                123      1 760          - 3                 -   - 100,2
+    Transferências da União                                15 545       15 283      20 543           - 1,7         34,4
+
+ Despesas                                                  68 226       76 467      88 034           12,1          15,1
+                 1/                                        60 835       68 506      78 698           12,6          14,9
+    Benefícios
+    Outras despesas                                            4 093     4 072        4 830          - 0,5         18,6
+    Transferências a terceiros                                 3 298     3 889        4 506          17,9          15,9
+
+ Saldo operacional                                              188        714          137             ...           ...
+
+ Saldo previdenciário                                      - 9 412     - 10 069    - 12 840             ...           ...
+
+                                                 2/
+ Relação benefícios/arrecadação bancária                         1,2       1,1           1,2            ...           ...
+
+ Fonte: Ministério da Previdência e Assistência Social
+
+ 1/ Inclui benefícios previdenciários e não-previdenciários.
+ 2/ Corresponde à relação entre os benefícios pagos e a arrecadação bancária líquida de transferências a terceiros.
+
+
+
+
+O crescimento do déficit previdenciário foi parcialmente atenuado pelo resultado da
+arrecadação, que, em 2001, alcançou R$67 bilhões, o equivalente a 5,7% do PIB. Em
+termos nominais, houve acréscimo de 12,4% em relação a 2000. As receitas totais,
+incluindo as transferências da União, que totalizaram R$20,5 bilhões, crescimento
+nominal de 34,4%, registraram crescimento nominal de 14,2%, atingindo R$88,2
+bilhões (7,4% do PIB).
+
+O bom desempenho da arrecadação resultou da combinação de dois fatores: a
+criação de empregos formais, com o conseqüente aumento da base arrecadatória,
+104 / Boletim do Banco Central do Brasil - Relatório Anual 2001
+
+
+
+e a implementação de medidas legais de aprimoramento da arrecadação e de
+recuperação de créditos junto a empresas.
+
+As medidas de recuperação de crédito adotadas pela Previdência desde 1999
+possibilitaram arrecadação de cerca de R$8 bilhões em 2001, crescimento real de
+12,5% em relação a 2000, se considerado como deflator o INPC. Entre as medidas, a
+regularização das dívidas previdenciárias dos municípios, definida na MP 2.187/1999,
+proporcionou uma arrecadação de R$1,6 bilhão, 60% superior à obtida em 2000.
+
+Outra medida que contribuiu para o melhor desempenho da arrecadação foi a
+retenção (sub-rogação), instituída pela MP 1.663-15/1998, convertida na Lei
+9.711/1998, por meio da qual as empresas que contratam serviços de outras ficam
+responsáveis pela retenção de 11% do valor bruto registrado na nota fiscal, para
+compor a previdência dos empregados. Esse mecanismo passou a ser adotado para
+os serviços prestados a partir de fevereiro de 1999 e rendeu, em 2001, R$3,7
+bilhões, com acréscimo de 11,9% em relação ao ano anterior.
+
+O Programa de Recuperação Fiscal (Refis), que tem por objetivo promover a
+regularização de débitos de empresas, relativos a tributos e contribuições
+administrados pela Receita Federal e pelo Instituto Nacional do Seguro Social
+(INSS), também se constituiu em importante medida de recuperação de créditos
+para a Previdência, resultando em arrecadação de R$464 milhões, com incremento
+de 57,1% em relação a 2000.
+
+A mudança na sistemática financeira referente à concessão do salário-
+maternidade vem gerando, igualmente, impactos positivos na arrecadação.
+Após a Lei 9.876/1999, todos os benefícios de salário-maternidade passaram
+a ser concedidos e pagos pelo INSS, o que eliminou a possibilidade de as
+empresas pagarem o benefício e descontarem o valor pago de sua contribuição
+patronal. Assim, em 2001, houve uma elevação da contribuição das empresas
+de R$662,6 milhões, representando acréscimo de 12,8% em relação ao ano
+anterior. Cabe ressaltar, no entanto, que o efeito financeiro total da medida é
+nulo, uma vez que ocorre também o aumento dos gastos com o benefício por
+parte da Previdência.
+
+A Justiça do Trabalho, ao dispor de competência para executar, de ofício, as
+contribuições sociais decorrentes de sentenças que proferir ou acordos que homologar,
+concedida por meio da Emenda Constitucional 20/1998, possibilitou à Previdência
+arrecadar R$736,5 milhões em 2001, 11,4% acima do valor obtido em 2000.
+
+Os recolhimentos provenientes de depósitos judiciais e o resgate de Certificados da
+Dívida Pública (CDP) também têm se constituído em importantes medidas de
+recuperação de créditos previdenciários. Em 2001, embora tenham registrado
+                                                     IV Finanças públicas / 105
+
+
+
+
+decréscimos respectivos de 29,9% e 59,3%, contribuíram para aumentar a arrecadação
+em R$701,9 milhões (depósitos judiciais) e R$90,6 milhões (CDP).
+
+No que se refere às despesas, o impacto do reajuste do salário mínimo foi o
+principal responsável pelo crescimento de 14,9% nos gastos com benefícios, que
+alcançaram R$78,7 bilhões em 2001, o equivalente a 6,6% do PIB. A despesa total
+atingiu R$88 bilhões, ou 7,4% do PIB, com acréscimo de 15,1% em relação a 2000.
+
+O valor médio mensal dos benefícios pagos teve acréscimo real de 3,7% em 2001,
+alcançando R$335,34, como resultado da política de reajustes adotada pelo
+governo, o que contribuiu para o crescimento das despesas.
+
+O pagamento de benefícios por meio de precatórios, ou seja, pagamentos aos
+segurados que entraram na justiça e ganharam ações referentes à revisão de
+benefícios, também gerou impacto negativo nas despesas, em 2001, com desembolso
+da ordem de R$514,7 milhões, embora em menor intensidade comparativamente a
+2000, quando foram gastos R$676,3 milhões.
+
+Em 2001, a Previdência concedeu 2,86 milhões de novos benefícios, 3,1% menos
+do que em 2000. Com exceção do auxílio-doença e salário-maternidade, que
+cresceram 3,5% e 8,1%, respectivamente, em relação a 2000, os demais benefícios
+apresentaram decréscimo.
+
+
+
+Privatizações
+
+O cronograma de venda das empresas estatais para 2001 foi afetado negativamente
+pelo clima de incerteza que atingiu a economia mundial, com desdobramentos
+sobre a postura dos investidores estrangeiros. Internamente, a depreciação cambial
+e a crise energética contribuíram para frustrar vendas programadas.
+
+Assim, a receita total das privatizações realizadas em 2001 alcançou US$2,9 bilhões
+(R$6,4 bilhões), o que representa decréscimo de 72,5% em relação a 2000. Desse total,
+US$29 milhões correspondem à privatização do Paraiban, única venda efetuada no
+âmbito dos programas estaduais. Em 2000, as privatizações estaduais renderam US$3
+bilhões, com a venda de três empresas do setor elétrico (Cia. Energética de Pernambuco
+- Celpe, Cia. Energética do Maranhão - Cemar e S.A. de Eletrificação da Paraíba -
+Saelpa), a distribuidora paulista de gás Gás Sul, o Banco do Estado do Paraná
+(Banestado) e a empresa de saneamento do Amazonas, a Manaus Saneamento.
+
+Do total arrecadado com a venda de empresas federais, US$1,8 bilhão correspondeu
+à concessão dos serviços de telefonia móvel das Bandas “D” (áreas I, II e III) e “E”
+(área I). As demais vendas incluem o BEG, US$269,5 milhões, ações da Petrobras
+106 / Boletim do Banco Central do Brasil - Relatório Anual 2001
+
+
+
+excedentes ao controle acionário, US$808,3 milhões, e participações minoritárias,
+segundo o Decreto 1.068/1994, US$11,2 milhões.
+
+
+
+Quadro 4.4 - Programa Nacional de Desestatização
+
+
+ Discriminação                                      1996        1997        1998       1999        2000       2001
+
+ Empresas privatizadas                                 11           4           7          2           1              1
+    Setor siderúrgico                                    0          0           0          0           0              0
+    Sistema Petroquisa                                   5          0           0          0           0              0
+    Fertilizantes                                        0          0           0          0           0              0
+    Setor elétrico                                       1          0           1          0           0              0
+    Setor ferroviário                                    5          1           1          0           0              0
+    Outros                                               0          3           5          2           1              1
+
+ Receitas (US$ milhões)                             4 231      3 995       1 656         554       7 671      2 904
+    Setor siderúrgico                                    0          0           0          0           0              0
+    Sistema Petroquisa                                212           0           0          0           0              0
+    Fertilizantes                                        0          0           0          0           0              0
+    Setor elétrico                                  2 509           0        880           0           0              0
+    Setor ferroviário                               1 477          15        206           0           0              0
+    Participações minoritárias (Dec. 1.068)            33         190        421          62          34         11
+           1/
+    Outros                                               0     3 790         149         492       7 637      2 893
+
+ Passivos transferidos aos
+ compradores (US$ milhões)                            670      3 559       1 082           0           0              0
+    Setor siderúrgico                                    0          0           0          0           0              0
+    Sistema Petroquisa                                 84           0           0          0           0              0
+    Fertilizantes                                        0          0           0          0           0              0
+    Setor elétrico                                    586           0      1 082           0           0              0
+    Setor ferroviário                                    0          0           0          0           0              0
+    Outros                                               0     3 559            0          0           0              0
+
+ Fonte: BNDES
+
+ 1/ Inclui, em 1999, concessões de empresas-espelho de telecomunicações e ofertas aos empregados
+   de ações do Sistema Telebrás. Inclui, em 2000, ações excedentes ao controle da Petrobras e privatização Banespa.
+   Inclui, em 2001, ações excedentes ao controle da Petrobras, privatização do BEG e concessão das Bandas Móveis D e E.
+
+
+
+
+O Programa Nacional de Desestatização (PND), desde sua criação, em 1991, até 2001,
+rendeu US$68,6 bilhões, dos quais US$57,3 bilhões correspondem à venda de empresas
+federais, incluído o setor de telecomunicações, com receita de US$30,9 bilhões. Os
+restantes US$11,3 bilhões referem-se à transferência de dívidas aos compradores.
+
+As privatizações estaduais tiveram início em 1996, acumulando, até 2001, receita de
+US$34,7 bilhões, sendo US$27,9 bilhões da venda de empresas e US$6,8 bilhões de
+dívidas transferidas.
+                                                               IV Finanças públicas / 107
+
+
+
+
+Quadro 4.5 - Programas estaduais de desestatização
+                Empresas privatizadas 1996-2001
+US$ milhões
+ Empresa                                 Setor       Estado    Data do        Preço de     Dívida
+                                                                leilão         venda     transferida
+
+ Cerj                                     Elétrico       RJ   20-nov-1996          587         364
+ Ferroeste                            Ferroviário        PR   10-dez-1996           25                 -
+ Participações minoritárias                                                        794
+ Banerj                                Financeiro        RJ   26-jun-1997          289                 -
+ Riogás                                      Gás         RJ    14-jul-1997         146                 -
+ Ceg                                         Gás         RJ    14-jul-1997         430                 -
+ Coelba                                   Elétrico       BA    31-jul-1997       1 598         213
+ Credireal                             Financeiro        MG    7-ago-1997          112                 -
+ Cachoeira Dourada                        Elétrico       GO     5-set-1997         714         140
+ CEEE - N/NE                              Elétrico       RS   21-out-1997        1 486         149
+ CEEE - CO                                Elétrico       RS   21-out-1997        1 372          64
+ CPFL                                     Elétrico       SP    5-nov-1997        2 731         102
+ Enersul                                  Elétrico       MS   19-nov-1997          565         218
+ Cia. União de Seguros Gerais            Seguros         RS   20-nov-1997           45                 -
+ Cemat                                    Elétrico       MT   27-nov-1997          353         461
+ Energipe                                 Elétrico       SE    3-dez-1997          520          40
+ Cosern                                   Elétrico       RN   12-dez-1997          606         112
+ Metrô do Rio de Janeiro              Transporte         RJ   19-dez-1997          262                 -
+ Participações minoritárias                                                      2 388
+ Conerj                               Transporte         RJ     5-fev-1998          29                 -
+ Coelce                                   Elétrico       CE     2-abr-1998         868         378
+ Eletropaulo Metropolitana                Elétrico       SP   15-abr-1998        1 777       1 241
+ CRT                                Telecomunic.         RS   19-jun-1998        1 018         822
+ Celpa                                    Elétrico       PA      9-jul-1998        388         116
+ Flumitrens                           Transporte         RJ     15-jul-1998        240                 -
+ Elektro                                  Elétrico       SP     16-jul-1998      1 273         428
+ Bemge                                 Financeiro        MG    14-set-1998         494                 -
+ EBE - Empr. Bandeirante de Energia       Elétrico       SP    17-set-1998         860         375
+ Terminal Garagem M. Côrtes           Transporte         RJ   28-out-1998           67                 -
+ Bandepe                               Financeiro        PE   17-nov-1998          153                 -
+ Participações minoritárias                                                        330
+ Comgás                                      Gás         SP   14-abr-1999          988           88
+ Baneb                                 Financeiro        BA   22-jun-1999          147                 -
+ Cesp - Paranapanema                      Elétrico       SP    28-jul-1999         682         482
+ Cesp - Tietê                             Elétrico       SP   27-out-1999          472         668
+ Gás Noroeste                                Gás         SP    9-nov-1999          143                 -
+ Participações minoritárias                                                        216
+ Celpe                                    Elétrico       PE    17-fev-2000       1 004         131
+ Gás Sul                                     Gás         SP   26-abr-2000          298                 -
+ Cemar                                    Elétrico       MA    15-jun-2000         289         158
+ Manaus Saneamento                  Saneamento           AM   29-jun-2000          106                 -
+ Banestado                             Financeiro        PR   17-out-2000          869                 -
+ Saelpa                                   Elétrico       PB   30-nov-2000          185                 -
+ Banco do Estado da Paraíba            Financeiro        PB     8-nov-2001          29                 -
+
+ Total                                                                          27 948       6 750
+
+ Fonte: BNDES
+108 / Boletim do Banco Central do Brasil - Relatório Anual 2001
+
+
+
+
+Quadro 4.6 - Programa Nacional de Desestatização
+                  Empresas privatizadas 1991-2001
+  Setor/Empresas                           Preço         Preço de       Ágio            Data do
+                                           mínimo         venda         (%)          leilão principal
+                                         US$ milhões    US$ milhões
+
+  Sistema Petroquisa
+   Petroflex                                    179            216        20,7           10-abr-1992
+   Copesul                                      617            797        29,2          15-mai-1992
+   Álcalis                                         79             79       0,0            15-jul-1992
+   Nitriflex                                       26             26       0,0           6-ago-1992
+   Polisul                                         57             57       0,0           11-set-1992
+   PPH                                             44             59      34,1           29-set-1992
+   CBE                                             11             11       0,0            3-dez-1992
+   Poliolefinas                                    87             87       0,0          19-mar-1993
+   Oxiteno                                         54             54       0,0           15-set-1993
+   PQU                                          270            270         0,0           24-jan-1994
+   Politeno                                        45             45       0,0          18-ago-1994
+   Coperbo                                         26             26       0,0          16-ago-1994
+   Ciquine                                         24             24       0,0          17-ago-1994
+   Polialden                                       17             17       0,0          17-ago-1994
+   Acrinor                                         12             12       0,0          12-ago-1994
+   Copene                                       254            254         0,0          15-ago-1995
+   CPC                                             90          100        11,1           29-set-1995
+   Salgema                                         87          139        59,8            5-out-1995
+   CQR                                              0               2          ...        5-out-1995
+   Pronor                                          63             64       1,6            5-dez-1995
+   Nitrocarbono                                    30             30       0,0            5-dez-1995
+   CBP                                              0               0      0,0            5-dez-1995
+   Polipropileno                                   81             81       0,0            1-fev-1996
+   Koppol                                           3               3      0,0            1-fev-1996
+   Deten                                           12             12       0,0          22-mai-1996
+   Polibrasil                                      99             99       0,0          27-ago-1996
+   EDN                                             17             17       0,0           26-set-1996
+  Elétrico
+   Escelsa                                      444            505        13,7            11-jul-1995
+   Light                                      2 271           2 271        0,0          21-mai-1996
+   Gerasul                                      880            880         0,0           15-set-1998
+  Siderúrgico
+   Usiminas                                   1 238           1 377       11,2           24-out-1991
+   Cosinor                                         12             14      16,7          14-nov-1991
+   Aços Finos Piratini                             42          105       150,0           14-fev-1992
+   CST                                          339            339         0,0            16-jul-1992
+   Acesita                                      348            450        29,3           22-out-1992
+   CSN                                        1 267           1 267        0,0            2-abr-1993
+   Cosipa                                       174            340        95,4          20-ago-1993
+   Açominas                                     285            554        94,4           10-set-1993
+
+                                                                                             (continua)
+                                                             IV Finanças públicas / 109
+
+
+
+
+Quadro 4.6 - Programa Nacional de Desestatização (continuação)
+                 Empresas privatizadas 1991-2001
+ Setor/Empresas                           Preço         Preço de       Ágio        Data do
+                                          mínimo         venda         (%)      leilão principal
+                                        US$ milhões    US$ milhões
+
+ Fertilizantes
+   Indag                                           7               7      0,0       23-jan-1992
+   Fosfértil                                   139            177        27,3      12-ago-1992
+   Goiasfértil                                    13             13       0,0        8-out-1992
+   Ultrafértil                                 199            199         0,0       24-jun-1993
+   Arafértil                                      11             11       0,0       15-abr-1994
+ Ferroviário
+   Malha Oeste                                    61             63       3,3       5-mar-1996
+   Malha Centro-Leste                          316            316         0,0       14-jun-1996
+   Malha Sul                                   152            209        37,5       20-set-1996
+   Malha Sudeste                               871            871         0,0      22-nov-1996
+   Malha Tereza Cristina                          16             18      12,5      13-dez-1996
+   Malha Nordeste                                 11             15      36,4        18-jul-1997
+   Malha Paulista                              196            206         5,1      10-nov-1998
+ Outros
+   Celma                                          73             91      24,7        1-nov-1991
+   Mafersa                                        19             48     152,6      11-nov-1991
+   SNBP                                            8             12      50,0       14-jan-1992
+   Caraíba                                         5               5      0,0        28-jul-1994
+   Embraer                                     182            183         0,5        7-dez-1994
+   CVRD                                      2 610           3 132       20,0        6-mai-1997
+   Tecon 1 (Porto de Santos)                      93          251       169,9       17-set-1997
+   Meridional                                  155            240        54,8        4-dez-1997
+   Codesa - Cais de Capuaba                       26             26       0,0        6-mai-1998
+   Codesa - Cais de Paul                           9               9      0,0      13-mai-1998
+   Tecon 1 - Porto de Sepetiba                    79             79       0,0        3-set-1998
+   CDRJ - Term. Roll-on Roll-off                  16             27      68,8        3-nov-1998
+   Porto de Angra dos Reis                         8               8      0,0        5-nov-1998
+   Datamec                                        50             50       0,0       23-jun-1999
+   Porto de Salvador                              21             21       0,0      21-dez-1999
+   Banespa                                     945           3 604      281,0      20-nov-2000
+   Oferta pública - ações Petrobras                          4 032                          2000
+   Oferta pública - ações Petrobras                           808                           2001
+   Banco do Estado de Goiás                    122            269       121,1        4-dez-2001
+
+ Participações minoritárias                                  1 145
+
+ Fonte: BNDES
+110 / Boletim do Banco Central do Brasil - Relatório Anual 2001
+
+
+
+Arrecadação de impostos e contribuições federais
+
+O total de impostos e contribuições administrados pela Secretaria da Receita Federal
+(SRF) e das demais receitas (taxas e contribuições controladas por outros órgãos,
+exclusive as contribuições previdenciárias) atingiu R$196,8 bilhões. Esse montante
+representou crescimento nominal de 11,3% e real, considerado o IGP-DI como
+deflator, de 0,9%, em relação ao arrecadado em 2000. Assinale-se que o crescimento
+foi restringido pelo desempenho desfavorável das “demais receitas”, em virtude do
+menor fluxo de receitas com concessão e privatizações.
+
+As receitas administradas, constituídas por impostos e contribuições federais,
+totalizaram R$188,8 bilhões, crescimento real de 2,4% e nominal de 13%, no ano. A
+expansão poderia ter sido mais intensa não fossem as arrecadações atípicas
+ocorridas em 2000, no valor de R$4,8 bilhões, resultantes de ações judiciais,
+pagamento de débitos em atraso, dívida ativa e depósitos judiciais. Em 2001, a
+arrecadação correspondente somou R$881 milhões.
+
+A arrecadação recorde de tributos assinalada em 2001 pode ser atribuída à solidez dos
+fundamentos da economia brasileira e à eficiência da administração tributária, apesar
+da crise de oferta de energia, da desaceleração da atividade e dos choques externos.
+
+
+Quadro 4.7 - Arrecadação bruta de receitas federais
+R$ milhões
+ Discriminação                                     1999      2000      2001        Variação %
+                                                    (a)       (b)       (c)     (b)/(a)   (c)/(b)
+
+ Imposto de Renda (IR)                             51 520    56 397    64 909       9,5     15,1
+ Imposto sobre Produtos Industrializados (IPI)     16 503    18 841    19 457     14,2          3,3
+ Imposto de Importação (II)                         7 919     8 509     9 090       7,5         6,8
+ Imposto sobre Operações Financeiras (IOF)          4 879     3 126     3 584    - 35,9     14,7
+ Cofins                                            32 187    39 905    46 364     24,0      16,2
+ Contribuição Social sobre Lucro Líquido (CSLL)     7 304     9 279     9 367     27,0          0,9
+ PIS/Pasep                                          9 836    10 043    11 396       2,1     13,5
+ CPMF                                               7 948    14 545    17 197     83,0      18,2
+ Outros tributos                                   13 420    16 169    15 394     20,5      - 4,8
+
+ Total                                            151 516   176 814   196 758     16,7      11,3
+
+ Fonte: Secretaria da Receita Federal
+
+
+
+
+As contribuições federais repetiram, em 2001, o comportamento favorável de anos
+anteriores. Registre-se a arrecadação vinculada à CPMF, que apresentou crescimento
+de 18,2%, reflexo, em parte, da elevação da alíquota, de 0,30% para 0,38%, em março
+do ano passado. A mudança na sistemática de cobrança da Cofins e da contribuição
+                                                       IV Finanças públicas / 111
+
+
+
+
+para o PIS/Pasep incidentes nos setores de combustíveis e automotivo foi responsável
+pelos crescimentos de 16,2% e 13,5% em suas respectivas arrecadações. As duas
+contribuições são agora cobradas unicamente nas refinarias e nas montadoras em
+substituição à antiga cobrança em todas as fases dessas cadeias produtivas. A
+arrecadação da Contribuição Social sobre o Lucro Líquido (CSLL), porém, registrou
+crescimento de apenas de 0,9%, resultante da entrada de administrativos/judiciais
+e débitos em atraso no ano de 2000, sem correspondência em 2001. No total, as cinco
+contribuições sociais (CPMF, Cofins, PIS/Pasep, CSLL e Contribuição para Plano
+de Seguridade Social dos Servidores Públicos) arrecadaram R$88,1 bilhões, o
+equivalente a 46,7% do total apurado com tributos.
+
+Em 2001, a arrecadação do Imposto de Renda (IR) atingiu R$64,9 bilhões, o que
+representou participação de 33% em toda a arrecadação tributária federal. Desse
+montante, R$43,9 bilhões foram provenientes do imposto retido na fonte,
+correspondente a 67,6% de todo o Imposto de Renda. O recolhimento na fonte
+sobre rendimentos de capital elevou-se 28,3%, atingindo R$15,2 bilhões,
+evidenciando o nervosismo no mercado financeiro, que levou as empresas a
+procurarem proteção cambial em operações de swap e em aplicações financeiras de
+renda fixa. O IR sobre as remessas ao exterior apresentou crescimento real de
+24,9%, em função, principalmente, da elevação do dólar.
+
+Em sintonia com o menor ritmo de crescimento da economia, alguns tributos
+apresentaram crescimento menos representativo. Assim, a arrecadação vinculada
+ao Imposto de Importação expandiu 6,8%, em função da redução para zero da
+alíquota relativa à importação de petróleo, a partir de janeiro de 2001, e a associada
+ao IPI, 3,3%, reflexo da contração na rubrica IPI – vinculado à importação,
+decorrente da redução do valor, em dólar, das importações tributadas.
+
+
+
+Resultado primário do setor público
+
+O setor público consolidado apresentou superávit primário de R$43,7 bilhões,
+3,8% do PIB, comparativamente a R$38,2 bilhões, 3,6% do PIB, registrados em
+2000. O governo federal e o Banco Central foram responsáveis por superávit de
+R$22 bilhões, 1,9% do PIB, os governos estaduais, por R$7,2 bilhões, 0,6% do
+PIB, os governos municipais, por R$3,3 bilhões, 0,3% do PIB, e as empresas
+estatais, por R$11,2 bilhões, 0,9% do PIB.
+
+Esses resultados demonstram a continuidade do esforço fiscal de anos anteriores. O
+governo central foi responsável por 50,3% do resultado primário global do setor público,
+as empresas estatais, por 25,7%, e os governos regionais, por 24%. Cabe destacar o
+aumento da participação dos governos regionais no resultado primário global, que, em
+2000, totalizara 15,8%, explicado, basicamente, pela observância da LRF.
+112 / Boletim do Banco Central do Brasil - Relatório Anual 2001
+
+
+
+Juros nominais
+
+A apropriação de juros nominais, em 2001, alcançou R$86,4 bilhões, 7,3% do PIB,
+comparativamente a R$78 bilhões, 7,2% do PIB, no ano anterior. Do resultado de
+2001, o Governo Central foi responsável por 54,7% dos juros apropriados, ante
+58,3% em 2000, os governos estaduais, por 35%, ante 31,5%, e os governos
+municipais e as empresas estatais das três esferas do governo responderam por,
+respectivamente, 5,1% e 5,2%, representando contrações de 0,5 p.p. e 0,6 p.p.
+
+Ao ser incorporado o impacto da desvalorização cambial incidente sobre a dívida
+mobiliária interna indexada ao câmbio no cálculo das necessidades de financiamento
+do setor público, a apropriação de juros nominais, em 2001, totalizou R$105,6
+bilhões, 9% do PIB, ante R$87,4 bilhões, 8% do PIB, no ano anterior.
+
+
+
+Resultado nominal
+
+As necessidades de financiamento do setor público (NFSP) em 2001, no conceito
+nominal, totalizaram R$42,8 bilhões, 3,5% do PIB, comparativamente a R$39,8
+bilhões, 3,6% do PIB, em 2000. O governo federal e o Banco Central foram
+responsáveis por R$25,3 bilhões, 2,1% do PIB; os governos estaduais, por R$23,1
+bilhões, 1,9% do PIB; os governos municipais, por R$1,2 bilhão, 0,1% do PIB, e
+as empresas estatais, por -R$6,7 bilhões, -0,6% do PIB.
+
+Quando se incorpora o impacto da desvalorização cambial sobre a dívida mobiliária
+interna indexada ao câmbio, as necessidades de financiamento do setor público
+atingem R$62 bilhões, 5,3% do PIB, em 2001, comparativamente a R$49,3 bilhões,
+4,5% do PIB, em 2000.
+
+
+
+Dívida líquida do setor público
+
+A dívida líquida do setor público atingiu R$660,9 bilhões em dezembro de 2001,
+53,4% do PIB, comparativamente a R$563,2 bilhões, 49,4% do PIB, em 2000.
+Dentre os fatores que contribuíram para essa variação, destacam-se o impacto
+da desvalorização cambial registrada no período, que respondeu por crescimento
+de R$37,4 bilhões na dívida, comparativamente a R$18,3 bilhões no ano anterior;
+aumento do reconhecimento líquido de dívidas, que, em 2000, totalizou R$9,7
+bilhões, ante R$18,5 bilhões em 2001; aumento no volume de juros nominais
+apropriados, de R$78 bilhões em 2000 para R$86,4 bilhões em 2001; e diminuição
+do volume de privatizações, que, em 2000, totalizaram R$20,2 bilhões e, em 2001,
+R$0,9 bilhão.
+                                                                            IV Finanças públicas / 113
+
+
+
+
+Quadro 4.8 - Necessidades de financiamento do setor público
+
+
+ Discriminação                                                     1998                              1999
+                                                                                      1/                              1/
+                                                          R$ milhões       % do PIB        R$ milhões       % do PIB
+
+ Nominal                                                     68 229              7,5         56 284               5,8
+  Governo federal e Banco Central do Brasil                  45 100              4,9         26 336               2,7
+  Governos estaduais                                         16 402              1,8         26 098               2,7
+  Governos municipais                                          2 014             0,2           4 490              0,5
+  Empresas estatais                                            4 713             0,5           - 640             - 0,1
+
+ Primário                                                      - 106             0,0        - 31 087             - 3,3
+  Governo federal e Banco Central do Brasil                  - 5 042           - 0,6        - 22 672             - 2,4
+  Governos estaduais                                           3 726             0,4         - 1 574             - 0,2
+  Governos municipais                                        - 1 995           - 0,2           - 531             - 0,1
+  Empresas estatais                                            3 204             0,3         - 6 310             - 0,6
+
+ Juros nominais                                              68 335              7,5         87 372               9,1
+  Governo federal e Banco Central do Brasil                  50 141              5,5         49 008               5,1
+  Governos estaduais                                         12 676              1,4         27 673               2,9
+  Governos municipais                                          4 009             0,4           5 021              0,5
+  Empresas estatais                                            1 508             0,2           5 670              0,6
+
+                                                                                                             (continua)
+
+
+
+
+Quadro 4.8 - Necessidades de financiamento do setor público (continuação)
+
+
+ Discriminação                                                      2000                             2001
+                                                                                      1/                               1/
+                                                          R$ milhões       % do PIB        R$ milhões       % do PIB
+
+ Nominal                                                     39 806              3,6          42 788              3,5
+  Governo federal e Banco Central do Brasil                  25 016              2,3          25 273              2,1
+  Governos estaduais                                         19 955              1,8          23 079              1,9
+  Governos municipais                                          2 966             0,3           1 178              0,1
+  Empresas estatais                                          - 8 132            - 0,7        - 6 742             - 0,6
+
+ Primário                                                   - 38 157            - 3,6       - 43 655             - 3,8
+  Governo federal e Banco Central do Brasil                 - 20 431            - 1,9       - 21 980             - 1,9
+  Governos estaduais                                         - 4 579            - 0,4        - 7 211             - 0,6
+  Governos municipais                                        - 1 447            - 0,1        - 3 260             - 0,3
+  Empresas estatais                                         - 11 700            - 1,1       - 11 205             - 0,9
+
+ Juros nominais                                              77 963              7,2          86 444              7,3
+  Governo federal e Banco Central do Brasil                  45 447              4,2          47 253              4,0
+  Governos estaduais                                         24 534              2,3          30 291              2,6
+  Governos municipais                                          4 413             0,4           4 437              0,4
+  Empresas estatais                                            3 569             0,3           4 463              0,4
+
+
+ 1/ Valorizados a preços do último mês do ano ajustado pelo deflator IGP-DI, com base na série publicada pelo IBGE.
+114 / Boletim do Banco Central do Brasil - Relatório Anual 2001
+
+
+
+
+Quadro 4.9 - Dívida líquida do setor público
+
+
+ Discriminação                                           1998                        1999
+                                                R$ milhões      % do PIB    R$ milhões      % do PIB
+
+ Dívida fiscal líquida (F=D-E)                    375 661           40,6      431 950           41,1
+ Ajuste metodológico s/dívida interna (E)           4 256            0,5       44 124            4,2
+ Dívida fiscal líquida com câmbio (D=A-B-C)       379 917           41,1      476 075           45,3
+ Ajuste patrimonial (C)                            36 603            4,0       80 127            7,6
+ Ajuste de privatização (B)                       - 30 650          - 3,3     - 39 623          - 3,8
+
+ Dívida líquida total (A)                         385 870           41,7      516 579           49,2
+    Governo federal e Banco Central do Brasil     231 268           25,0      316 222           30,1
+    Governos estaduais                            113 160           12,2      147 935           14,1
+    Governos municipais                            17 745            1,9       22 851             2,2
+    Empresas estatais                              23 697            2,6       29 571             2,8
+
+ Dívida interna                                   328 693           35,5      407 810           38,8
+    Governo federal e Banco Central do Brasil     192 455           20,8      233 058           22,2
+    Governos estaduais                            107 673           11,6      139 400           13,3
+    Governos municipais                            17 084            1,8       21 984             2,1
+    Empresas estatais                              11 481            1,2       13 369             1,3
+
+ Dívida externa                                    57 177            6,2      108 769           10,4
+    Governo federal e Banco Central do Brasil      38 812            4,2       83 164             7,9
+    Governos estaduais                              5 487            0,6        8 535            0,8
+    Governos municipais                               661            0,1          867             0,1
+    Empresas estatais                              12 216            1,3       16 203            1,5
+
+ Memorando:
+
+                      1/
+ PIB em R$ milhões                                925 086                   1 050 353
+
+                                                                                             (continua)
+
+
+
+
+A dívida bruta do governo geral, que engloba o governo federal e os governos
+regionais, situou-se em R$885,3 bilhões, 71,5% do PIB, em dezembro de 2001,
+comparativamente a R$744,6 bilhões, 65,4% do PIB, em dezembro de 2000. Os
+principais fatores que provocaram o crescimento da dívida bruta do governo geral
+foram a desvalorização cambial e as emissões, pelo Tesouro Nacional, de títulos
+indexados ao dólar (NTN-D), em substituição aos títulos vencidos, de emissão do
+Banco Central (NBCE).
+
+
+
+Dívida mobiliária federal
+
+Em dezembro de 2001, o saldo da dívida mobiliária federal fora do Banco Central,
+avaliada pela posição de custódia, apesar de resgates líquidos totais de R$42 bilhões
+                                                                               IV Finanças públicas / 115
+
+
+
+
+Quadro 4.9 - Dívida líquida do setor público (continuação)
+
+
+ Discriminação                                                         2000                             2001
+                                                             R$ milhões       % do PIB      R$ milhões         % do PIB
+
+ Dívida fiscal líquida (F=D-E)                                 471 746            41,4           514 534             41,5
+ Ajuste metodológico s/dívida interna (E)                       53 614             4,7            72 796              5,9
+ Dívida fiscal líquida com câmbio (D=A-B-C)                    525 360            46,1           587 330             47,4
+ Ajuste patrimonial (C)                                         97 664             8,6           134 379             10,8
+ Ajuste de privatização (B)                                    - 59 862           - 5,3          - 60 843            - 4,9
+
+ Dívida líquida total (A)                                      563 163            49,4           660 867             53,4
+  Governo federal e Banco Central do Brasil                    352 967            31,0           411 772             33,2
+  Governos estaduais                                           161 184            14,1           203 409             16,4
+  Governos municipais                                           24 139             2,1            26 156              2,1
+  Empresas estatais                                             24 873             2,2            19 530              1,6
+
+ Dívida interna                                                451 841            39,7           530 022             42,8
+  Governo federal e Banco Central do Brasil                    267 573            23,5           308 520             24,9
+  Governos estaduais                                           151 557            13,3           192 154             15,5
+  Governos municipais                                           22 706             2,0            24 374              2,0
+  Empresas estatais                                             10 004             0,9             4 974              0,4
+
+ Dívida externa                                                111 322             9,8           130 845             10,6
+  Governo federal e Banco Central do Brasil                     85 395             7,5           103 252              8,3
+  Governos estaduais                                             9 626             0,8            11 255              0,9
+  Governos municipais                                            1 433             0,1             1 781              0,1
+  Empresas estatais                                             14 869             1,3            14 556              1,2
+
+ Memorando:
+
+                         1/
+ PIB em R$ milhões                                           1 139 274                          1 238 610
+
+
+ 1/ PIB anual a preços do último mês do ano ajustado pelo deflator IGP-DI (c), tendo como base a série publicada
+    pelo IBGE.
+
+
+
+
+                                                       Gráfico 4.1
+                                          Dívida líquida do setor público
+                                                      (% PIB)
+   60
+
+   50
+
+   40
+
+   30
+
+   20
+
+   10
+
+    0
+    Dez Mar        Jun        Set   Dez   Mar    Jun   Set    Dez    Mar    Jun   Set     Dez    Mar    Jun    Set    Dez
+    1997 1998                             1999                       2000                        2001
+
+              Dívida líquida total                 Dívida líquida interna                 Dívida líquida externa
+116 / Boletim do Banco Central do Brasil - Relatório Anual 2001
+
+
+
+
+Quadro 4.10 - Evolução da dívida líquida do setor público
+R$ milhões
+ Discriminação                                           1998              1999              2000              2001
+
+ Saldo ano anterior                                      308 426           385 870          516 579            563 164
+
+ NFSP
+  Primário                                                  - 106          - 31 087         - 38 157           - 43 655
+  Juros nominais                                          68 335            87 372            77 963            86 444
+    Juros reais                                           64 606            41 962            51 044            56 010
+    Atualização monetária                                   3 729           45 410            26 918            30 434
+ Ajuste cambial                                             6 853           69 384            18 344            37 431
+   Dívida mobiliária interna indexada ao câmbio             4 261           39 873             9 479            19 182
+   Dívida externa                                           2 592           29 511             8 864            18 249
+ Reconhecimento de dívidas                                15 215            14 014             8 673            18 466
+ Privatizações                                           - 12 854           - 8 973         - 20 238             - 981
+
+ Saldo final                                             385 870           516 579          563 163            660 867
+
+
+
+
+Quadro 4.11 - Dívida líquida e bruta do governo geral1/
+
+ Discriminação                                                      2000                               2001
+                                                         R$ milhões        % do PIB         R$ milhões        % do PIB
+
+ Dívida líquida do setor público consolidado                563 164             49,4          660 867             53,4
+ Dívida líquida do governo geral                            529 582             46,5          648 685             52,4
+   Dívida bruta do governo geral                            744 579             65,4          885 253             71,5
+   Dívida interna                                           587 664             51,6          703 814             56,8
+   Dívida externa                                           156 915             13,8          181 439             14,6
+        Governo federal                                     145 856             12,8          168 403             13,6
+        Governos estaduais                                    9 626               0,8          11 255               0,9
+        Governos municipais                                   1 433               0,1           1 781               0,1
+
+  Créditos do governo geral                               - 214 997           - 18,9         - 236 568           - 19,1
+   Créditos internos                                      - 212 712           - 18,7         - 232 787           - 18,8
+   Créditos externos                                         - 2 285           - 0,2           - 3 781            - 0,3
+        Governo federal                                      - 2 285           - 0,2           - 3 781            - 0,3
+        Governos estaduais                                             -                -                -                -
+        Governos municipais                                            -                -                -                -
+
+ Dívida líquida do Banco Central                              8 709               0,8          - 7 349            - 0,6
+
+ Dívida líquida das empresas estatais                        24 873               2,2          19 530              1,6
+
+ Memorando:
+
+                       2/
+ PIB em R$ milhões                                        1 139 274                         1 238 610
+
+
+ 1/ Inclui as dívidas do governo federal e dos governos estaduais e municipais com os demais agentes econômicos
+   inclusive com o Bacen.
+ 2/ PIB dos últimos 12 meses, a preços do mês assinalado. Deflator IGP-DI centrado (média geomética das variações
+   do IGP-DI no mês e no mês seguinte).
+                                                      IV Finanças públicas / 117
+
+
+
+
+no ano, atingiu R$615 bilhões, 49,7% do PIB, comparativamente a R$516,1
+bilhões, 45,3% do PIB, no final do ano anterior. Foram destaques, em 2001, as
+seguintes operações: emissões líquidas de R$12,6 bilhões em NTN-C, de R$17,4
+bilhões em NTN-D e de R$9,3 bilhões em NBCE, e resgates líquidos de R$45
+bilhões em LTN, de R$12,8 bilhões em LFT, de R$9,3 bilhões em LFT-A e de
+R$11,4 bilhões em LFT-B.
+
+Os títulos de responsabilidade do Tesouro Nacional atingiram, em dezembro de
+2001, R$687,3 bilhões. Desses, R$194,4 bilhões estavam em poder do Banco Central,
+enquanto os demais R$492,9 bilhões, representando 71,7% do total, encontravam-
+se fora da autoridade monetária. Os títulos emitidos pelo Banco Central somaram
+R$122 bilhões, comparativamente a R$83,9 bilhões no ano anterior, representando
+19,9% do total da dívida mobiliária em poder do mercado. Contribuíram para essa
+elevação as emissões líquidas de R$9,3 bilhões de NBCE e a depreciação cambial.
+
+Quanto à distribuição dos títulos por indexador, destaca-se a redução na participação
+dos títulos prefixados, de 15,3% do total, em dezembro de 2000, para 7,2% em
+dezembro de 2001, devido, principalmente, aos resgates líquidos de LTN. Em
+contrapartida, a participação dos títulos indexados ao over/Selic elevou-se de
+52,4% para 53,8%, apesar de resgates líquidos de LFT, LFT-A e LFT-B. Os títulos
+vinculados ao câmbio elevaram sua participação de 21,7% para 28,1%, como reflexo
+das emissões líquidas de NBCE e da depreciação cambial. Os títulos indexados à TR
+reduziram sua participação de 4,7% para 3,8%, em razão de resgates de dívida
+agrícola. Os títulos atrelados ao IGP-M elevaram sua participação de 1,6% para 4%,
+devido a emissões líquidas de NTN-C. A participação dos títulos indexados ao IGP-
+DI reduziu-se de 4,3% para 3%, em função de resgates de créditos securitizados.
+
+
+
+
+Quadro 4.12 - Títulos públicos federais
+Participação percentual por indexador
+ Índice de correção                       1998      1999         2000         2001
+
+ Total - R$ milhões                     323 860   414 901     516 114       614 983
+
+ Câmbio                                    21,0      24,2        21,7          28,1
+ TR                                         5,4       3,0         4,7           3,8
+ IGP-M                                      0,3       0,3         1,6           4,0
+ Over /Selic                               69,1      61,1        52,4          53,8
+ Prefixado                                  3,5       9,2        15,3           7,2
+ TJLP                                       0,2       0,1         0,0           0,0
+ IGP-DI                                     0,1       2,1         4,3           3,0
+ Outros                                     0,5       0,0         0,0           0,0
+
+ Total                                    100,0     100,0       100,0         100,0
+118 / Boletim do Banco Central do Brasil - Relatório Anual 2001
+
+
+
+
+Quadro 4.13 - Títulos públicos federais
+Saldos em R$ milhões
+ Discriminação                                               1998                  1999          2000                 2001
+
+ Responsabilidade do TN                                   343 820             464 507          555 913          687 329
+
+     Carteira do Bacen                                    124 670              60 871          123 713          194 390
+       LTN                                                 15 311              11 135           33 453           32 418
+       LFT                                                107 763              35 919           87 197          113 839
+       NTN                                                   1 596             13 818            1 817           46 591
+       Créditos securitizados                                           -                  -     1 246            1 543
+
+     Tesouraria MP 1.789                                                -      51 754                    -                   -
+
+     Fora do Bacen                                        219 151             351 881          432 200          492 938
+       LTN                                                   5 438             38 118           79 190           44 343
+       LFT                                                157 171             204 223          265 699          323 301
+       BTN                                                        64                 67            64                   67
+       NTN                                                 52 241              98 182           46 233           85 841
+       CTN/CFT-A/CFT-B/CFT-C/CFT-D/CFT-E                     4 237             11 292           14 280           19 366
+       Créditos securitizados                                           -                  -    21 119           16 044
+       Dívida agrícola                                                  -                  -     3 108            1 689
+       TDA                                                              -                  -     2 495            2 276
+       CDP                                                              -                  -       14                  11
+
+ Responsabilidade do Banco Central                        104 709              63 020           83 914          122 044
+       LBC                                                 22 537                  1 122                 -                   -
+       BBC/BBCA                                            48 372                          -             -                   -
+       NBCE                                                31 025              60 291           81 972          120 554
+       NBCF                                                  2 478                 1 606         1 942            1 490
+       NBCA                                                      297                       -             -                   -
+
+ Total fora do Banco Central                              323 860             414 901          516 114          614 983
+
+ Em % do PIB                                                     35,0               39,5          45,3                49,7
+
+
+
+
+                                                   Gráfico 4.2
+                                     Títulos públicos federais
+                                         Participação por indexador
+      100
+       90
+       80
+       70
+       60
+ %
+
+
+
+
+       50
+       40
+       30
+       20
+       10
+        0
+                     1998                   1999                            2000                     2001
+            Câmbio          Over/Selic         Prefixado                    Índices de preço                 Outros
+

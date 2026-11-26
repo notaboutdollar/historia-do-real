@@ -1,0 +1,1560 @@
+I
+    A Economia Brasileira
+
+
+
+    Nível de atividade
+
+    A economia brasileira moderou a expansão em 2011, após crescimento vigoroso no ano
+    anterior. Essa evolução mostrou-se compatível com as ações de política implementadas
+    desde o final de 2010 e com o cenário de deterioração do ambiente econômico
+    internacional, em especial a partir do segundo semestre do ano. Nesse contexto, o Produto
+    Interno Bruto (PIB) registrou expansão anual de 2,7% em 2011, ante 7,5% em 2010.
+
+    É relevante enfatizar que, em ambiente de retração da demanda externa, a expansão
+    econômica foi sustentada pela demanda doméstica, com ênfase no dinamismo do
+    consumo das famílias, que, refletindo, principalmente, as condições favoráveis do
+    mercado de trabalho e a manutenção dos programas governamentais de distribuição
+    de renda, registrou o oitavo crescimento anual consecutivo.
+
+
+
+
+    Produto Interno Bruto
+
+    O PIB cresceu 2,7% em 2011, segundo as Contas Nacionais Trimestrais do Instituto
+    Brasileiro de Geografia e Estatística (IBGE). Em valores correntes, o PIB a preços de
+    mercado atingiu R$4.143 bilhões no ano.
+
+    A análise pela ótica da demanda revela que a evolução anual do PIB decorreu de
+    contribuições de 3,4 p.p. do componente doméstico e de -0,7 p.p. do setor externo. Os
+    investimentos, evidenciando a evolução favorável da construção civil e a absorção de
+    bens de capital, cresceram 4,7%, seguindo-se as expansões do consumo das famílias,
+    4,1%, e do consumo do governo, 1,9%. A contribuição negativa do setor externo refletiu
+    elevações de 9,7% nas importações e de 4,5% nas exportações.
+
+    No âmbito da oferta, ocorreram elevações de 3,9% na agropecuária, de 2,7% nos
+    serviços e de 1,6% na indústria. O resultado do setor agropecuário traduziu a expansão
+    anual de 7% da safra de grãos e as variações respectivas de -2,8%, 6,6% e 9,4% nos
+    abates de bovinos, aves e suínos. A evolução do setor de serviços foi impulsionada,
+
+
+
+
+                                                                      I A Economia Brasileira   13
+principalmente, pelas atividades serviços de informação, 4,9%; intermediação financeira,
+seguros, previdência e serviços relacionados, 3,9%; comércio, 3,4%; e transportes,
+armazenagem e correios, 2,8%, as duas últimas refletindo, essencialmente, as trajetórias
+dos setores agropecuário e industrial. O desempenho da indústria foi sustentado, em
+especial, pelos segmentos produção e distribuição de eletricidade, gás e água, 3,8%;
+
+
+Quadro 1.1 – PIB a preços de mercado
+
+
+Ano           A preços     Variação       Deflator      A preços         População              PIB per capita
+                                                                    1/
+              de 2011         real        implícito     correntes        (milhões)   A preços    Variação        A preços
+                                                                                                                             1/
+                (R$           (%)           (%)           (US$                       de 2011        real         correntes
+              milhões)                                   milhões)                      (R$)         (%)            (US$)
+
+1980          1 882 456             9,2        92,1        237 772         118 563     15 877              7,0         2 005
+1981          1 802 452           -4,3       100,5         258 553         121 213     14 870          -6,3            2 133
+1982          1 817 412             0,8      101,0         271 252         123 885     14 670          -1,3            2 190
+1983          1 764 162           -2,9       131,5         189 459         126 573     13 938          -5,0            1 497
+1984          1 859 427             5,4      201,7         189 744         129 273     14 384              3,2         1 468
+1985          2 005 373             7,8      248,5         211 092         131 978     15 195              5,6         1 599
+1986          2 155 576             7,5      149,2         257 812         134 653     16 008              5,4         1 915
+1987          2 231 668             3,5      206,2         282 357         137 268     16 258              1,6         2 057
+1988          2 230 329           -0,1       628,0         305 707         139 819     15 952          -1,9            2 186
+1989          2 300 807             3,2    1 304,4         415 916         142 307     16 168              1,4         2 923
+1990          2 200 722           -4,3     2 737,0         469 318         146 593     15 013          -7,1            3 202
+1991          2 223 389             1,0      416,7         405 679         149 094     14 913          -0,7            2 721
+1992          2 211 303           -0,5       969,0         387 295         151 547     14 592          -2,2            2 556
+1993          2 320 205             4,9    1 996,1         429 685         153 986     15 068              3,3         2 790
+1994          2 456 003             5,9    2 240,2         543 087         156 431     15 700              4,2         3 472
+1995          2 559 740             4,2        93,9        770 350         158 875     16 112              2,6         4 849
+1996          2 614 787             2,2        17,1        840 268         161 323     16 208              0,6         5 209
+1997          2 703 044             3,4           7,6      871 274         163 780     16 504              1,8         5 320
+1998          2 703 999             0,0           4,2      843 985         166 252     16 264          -1,5            5 077
+1999          2 710 870             0,3           8,5      586 777         168 754     16 064          -1,2            3 477
+2000          2 827 605             4,3           6,2      644 984         171 280     16 509              2,8         3 766
+2001          2 864 735             1,3           9,0      553 771         173 808     16 482          -0,2            3 186
+2002          2 940 882             2,7        10,6        504 359         176 304     16 681              1,2         2 861
+2003          2 974 603             1,1        13,7        553 603         178 741     16 642          -0,2            3 097
+2004          3 144 521             5,7           8,0      663 783         181 106     17 363              4,3         3 665
+2005          3 243 877             3,2           7,2      882 439         183 383     17 689              1,9         4 812
+2006          3 372 239             4,0           6,1    1 088 767         185 564     18 173              2,7         5 867
+2007          3 577 656             6,1           5,9    1 366 544         187 642     19 066              4,9         7 283
+2008          3 762 678             5,2           8,3    1 650 897         189 613     19 844              4,1         8 707
+2009          3 750 271           -0,3            7,2    1 625 636         191 481     19 586          -1,3            8 490
+2010          4 032 805             7,5           8,2    2 143 921         193 253     20 868              6,5       11 094
+2011          4 143 013             2,7           7,0    2 475 066         194 947     21 252              1,8       12 696
+
+Fonte: IBGE
+1/ Estimativa do Banco Central do Brasil, obtida pela divisão do PIB a preços correntes pela taxa média anual
+  de câmbio de compra.
+
+
+
+
+14     Boletim do Banco Central do Brasil – Relatório Anual 2011
+construção civil, 3,6%; e indústria extrativa mineral, 3,2%, contrastando com o menor
+dinamismo da indústria de transformação, que cresceu 0,1% no ano.
+
+Quadro 1.2 – Taxas reais de variação do PIB – Ótica do produto
+Percentual
+Discriminação                                                          2009     2010    2011
+
+PIB                                                                      -0,3     7,5      2,7
+
+Setor agropecuário                                                       -3,1     6,3      3,9
+
+Setor industrial                                                         -5,6    10,4      1,6
+   Extrativa mineral                                                     -3,2    13,6      3,2
+   Transformação                                                         -8,7    10,1      0,1
+   Construção                                                            -0,7    11,6      3,6
+   Produção e distribuição de eletricidade, gás e água                    0,9     8,1      3,8
+
+Setor serviços                                                            2,1     5,5      2,7
+   Comércio                                                              -1,0    10,9      3,4
+   Transporte, armazenagem e correio                                     -3,6     9,2      2,8
+   Serviços de informação                                                 0,8     3,7      4,9
+   Intermediação financeira, seguros, previdência complementar
+   e serviços relativos                                                   7,8    10,0      3,9
+   Outros serviços                                                        3,2     3,7      2,3
+   Atividades imobiliárias e aluguel                                      2,6     1,7      1,4
+   Administração, saúde e educação públicas                               3,0     2,3      2,3
+
+Fonte: IBGE
+
+
+A análise na margem, considerados dados dessazonalizados, revela que o PIB cresceu
+moderadamente nos dois primeiros trimestres de 2011, apresentou ligeira retração no
+período seguinte, quando a atividade econômica foi impactada pela deterioração do
+cenário internacional, e voltou a crescer no último trimestre do ano.
+
+O PIB cresceu 0,6% no primeiro trimestre do ano, em relação ao quarto trimestre
+de 2010. A análise sob a ótica da oferta revela que o desempenho trimestral do PIB
+decorreu de elevações respectivas de 4,4%, 1,7% e 0,4% no setor primário, na indústria
+
+Quadro 1.3 – Taxas reais de variação do PIB – Ótica da despesa
+Percentual
+Discriminação                                                         2009      2010    2011
+
+PIB                                                                      -0,3     7,5      2,7
+
+Consumo das famílias                                                      4,4     6,9      4,1
+
+Consumo do governo                                                        3,1     4,2      1,9
+
+Formação Bruta de Capital Fixo                                           -6,7    21,3      4,7
+
+Exportações                                                              -9,1    11,5      4,5
+
+Importações                                                              -7,6    35,8      9,7
+
+Fonte: IBGE
+
+
+
+
+                                                                 I A Economia Brasileira   15
+e nos serviços. Ressalte-se que a agropecuária havia experimentado resultado negativo
+no segundo semestre de 2010, enquanto os serviços registravam trajetória crescente
+desde o início de 2009.
+
+Pela ótica da demanda, os crescimentos da Formação Bruta de Capital Fixo (FBCF) e
+do consumo das famílias atingiram 1,2% e 0,5% no primeiro trimestre, respectivamente,
+enquanto o consumo do governou recuou 0,1%. Adicionalmente, ocorreram retrações
+respectivas de 2,6% e 1,3% nas exportações e nas importações.
+
+Quadro 1.4 – PIB – Variação trimestre/trimestre imediatamente anterior
+                   com ajuste sazonal
+Percentual
+Discriminação                                                                   2011
+                                                                 I         II          III     IV
+
+PIB a preço de mercado                                               0,6        0,5     -0,1    0,3
+
+Ótica do produto
+ Agropecuária                                                        4,4    -1,1         2,5    0,9
+
+ Indústria                                                           1,7    -0,3        -1,1   -0,5
+
+ Serviços                                                            0,4        0,6     -0,2    0,6
+
+Ótica da despesa
+ Consumo das famílias                                                0,5        0,5     -0,1    1,1
+
+ Consumo do governo                                              -0,1           2,0     -0,8    0,4
+
+ Formação Bruta de Capital Fixo                                      1,2        1,1     -0,4    0,2
+
+ Exportações                                                     -2,6           2,5      1,9    1,9
+
+ Importações                                                     -1,3           5,4     -0,5    2,6
+
+Fonte: IBGE
+
+
+
+
+O PIB cresceu 0,5% no segundo trimestre de 2011, em relação ao período anterior. A
+análise sob a ótica da produção revela variações trimestrais respectivas de -1,1%, -0,3%
+e 0,6% nos segmentos agropecuária, indústria e serviço. Ressalte-se o dinamismo do
+setor de serviços, que registrou o décimo aumento trimestral consecutivo na margem,
+enquanto a produção industrial experimentou arrefecimento no período.
+
+Sob a ótica da demanda, em que o componente interno sustentou a evolução do PIB,
+ressalte-se o crescimento de 2,0% do consumo do governo, seguindo-se as expansões
+trimestrais respectivas de 1,1% e 0,5% na FBCF e no consumo das famílias. O setor
+externo contribuiu de forma negativa para a evolução do PIB no trimestre, registrando-se
+elevações de 5,4% nas importações e de 2,5% nas exportações.
+
+No terceiro trimestre de 2011, o PIB registrou retração de 0,1% em relação ao período
+anterior. A análise sob a ótica da produção revela crescimento trimestral de 2,5% na
+
+
+
+
+16   Boletim do Banco Central do Brasil – Relatório Anual 2011
+agropecuária, contrastando com os recuos no setor de serviços, 0,2%, e na indústria, 1,1%,
+este o pior resultado trimestral do setor desde a crise internacional de 2008/2009.
+
+Em relação aos componentes domésticos da demanda, ocorreram retrações no consumo
+das famílias, 0,1%; na FBCF, 0,4%; e no consumo do governo, 0,8%, enquanto no âmbito
+do setor externo as exportações cresceram 1,9%, e as importações recuaram 0,5%.
+
+O PIB registrou expansão de 0,3% no último trimestre do ano em relação ao trimestre
+imediatamente anterior. A análise sob a ótica da produção evidencia o crescimento
+trimestral de 0,9% na agropecuária e de 0,6% no setor de serviços, contrastando com
+o recuo de 0,5% na indústria, terceiro resultado negativo do setor em sequência, nessa
+base de comparação.
+
+Em relação à demanda, o componente doméstico registrou elevações no consumo das
+famílias, 1,1%; no consumo do governo, 0,4%; e na FBCF, 0,2%, enquanto no âmbito do
+setor externo ocorreram aumentos de 1,9% nas exportações e de 2,6% nas importações.
+
+Quadro 1.5 – PIB – Valor corrente, por componente
+Em R$ milhões
+Discriminação                                        2008      2009          2010        2011
+
+Produto Interno Bruto a preços de mercado          3 032 203 3 239 404     3 770 085   4 143 013
+
+Ótica do produto
+ Setor agropecuário                                  152 612   157 232       171 177     192 653
+ Setor industrial                                    719 987   749 699       905 852     972 156
+ Setor serviços                                    1 707 850 1 887 448     2 150 151   2 366 062
+
+Ótica da despesa
+ Consumo final                                     2 398 945 2 666 752     3 045 956   3 356 136
+  Consumo das famílias                             1 786 840 1 979 751     2 248 624   2 499 489
+  Consumo da administração pública                   612 105   687 001       797 332     856 647
+ Formação Bruta de Capital                           627 497   577 846       763 012     817 261
+  Formação Bruta de Capital Fixo                     579 531   585 317       733 712     798 720
+  Variação de estoques                                47 966    -7 471        29 300      18 540
+ Exportação de bens e serviços                       414 295   355 653       409 868     492 570
+ Importação de bens e serviços (-)                   408 534   360 847       448 752     522 953
+
+Fonte: IBGE
+
+
+
+
+Índice de atividade do Banco Central
+
+O Índice de Atividade Econômica do Banco Central – Brasil (IBC-Br) aumentou 2,7%
+em 2011, após elevação de 7,6% no ano anterior. A análise na margem, considerados
+dados dessazonalizados, revela que o indicador registrou crescimento de 1,4% no
+
+
+
+                                                                      I A Economia Brasileira   17
+trimestre encerrado em março, em relação ao finalizado em dezembro de 2010,
+seguindo-se retrações de 0,2% e 0,3% nos dois períodos seguintes e aumento de 0,1%
+no último trimestre do ano.
+
+
+
+
+Investimentos
+
+Os investimentos, excluídas as variações de estoques, aumentaram 4,7% em 2011, de
+acordo com o IBGE, indicando expansão da capacidade produtiva da economia pelo
+segundo ano consecutivo
+
+Quadro 1.6 – Formação Bruta de Capital (FBC)
+Percentual
+Ano                                             Participação na FBC                     A preços correntes
+                           Formação Bruta de Capital Fixo (FBCF)          Variação     FBCF/PIB    FBC/PIB
+                                                                         de estoques
+                            Construção          Máquinas e    Outros
+                                civil          equipamentos
+
+1995                                    44,5           48,9        8,3          -1,6        18,3        18,0
+1996                                    48,2           43,5        7,3           1,0        16,9        17,0
+1997                                    49,5           43,1        7,0           0,3        17,4        17,4
+1998                                    51,9           40,8        6,9           0,3        17,0        17,0
+1999                                    50,6           37,2        7,8           4,4        15,7        16,4
+2000                                    45,7           39,3        7,1           7,9        16,8        18,3
+2001                                    43,9           43,3        7,3           5,5        17,0        18,0
+2002                                    47,8           44,8        8,5          -1,2        16,4        16,2
+2003                                    42,8           45,3        8,7           3,1        15,3        15,8
+2004                                    41,1           45,0        7,9           6,0        16,1        17,1
+2005                                    41,6           49,0        7,7           1,6        15,9        16,2
+2006                                    39,6           50,6        7,8           1,9        16,4        16,8
+2007                                    36,5           51,5        7,2           4,8        17,4        18,3
+2008                                    33,5           52,4        6,5           7,6        19,1        20,7
+2009                                    42,8           50,8        7,7          -1,3        18,1        17,8
+2010                                    39,1           50,5        6,6           3,8        19,5        20,2
+2011                                    40,4           51,2        6,1           2,3        19,3        19,7
+
+Fonte: IBGE
+
+
+
+A absorção de bens de capital aumentou 5,8% no ano, resultado de aumentos respectivos
+de 3,3%, 2,5% e 12,9% na produção, na exportação e na importação desses bens. Vale
+ressaltar que a expansão anual da indústria de bens de capital refletiu, em grande parte,
+o desempenho dos segmentos equipamento de transportes, 12,4%; peças agrícolas,
+10,6%; bens industriais não seriados, 10,3%; e bens destinados à construção 5,6%.
+
+
+
+
+18     Boletim do Banco Central do Brasil – Relatório Anual 2011
+A produção de insumos típicos da construção civil registrou crescimento de 4,1% em
+2011. O resultado, embora expressivo, representou moderação importante em relação
+ao aumento anual de 11,9% registrado no ano anterior, evolução consistente com a
+continuidade da expansão, ainda que em menor intensidade, do mercado de trabalho
+e do crédito habitacional.
+
+                                                 Gráfico 1.1
+                                   Formação Bruta de Capital Fixo
+         20                                                                                           25
+
+                                                                                                      20
+         19
+                                                                                                      15
+         18
+
+
+
+
+                                                                                                             Variação real
+                                                                                                      10
+ % PIB
+
+
+
+
+         17                                                                                           5
+
+                                                                                                      0
+         16
+                                                                                                      -5
+         15
+                                                                                                      -10
+
+         14                                                                                           -15
+              2000   2001   2002   2003   2004   2005   2006   2007   2008   2009   2010      2011
+                               Participação no PIB               Variação real
+Fonte: IBGE
+
+
+
+
+Quadro 1.7 – Produção de bens de capital selecionados
+
+
+Discriminação                                                                         Variação percentual
+                                                                                    2009       2010        2011
+
+Bens de capital                                                                       -17,4      20,9             3,3
+
+Industrial                                                                            -28,1      22,1             4,0
+ Seriados                                                                             -31,6      27,3             2,8
+ Não seriados                                                                          -6,6      -0,5        10,3
+Agrícolas                                                                             -28,5      31,7          -4,4
+Peças agrícolas                                                                       -38,4      13,9        10,6
+Construção                                                                            -48,5      95,8             5,6
+Energia elétrica                                                                      -32,5      -3,8       -11,1
+Transportes                                                                            -8,8      26,0        12,4
+Misto                                                                                 -14,7      13,4          -4,4
+
+Fonte: IBGE
+
+
+
+
+Os desembolsos do sistema BNDES – Banco Nacional de Desenvolvimento Econômico
+e Social (BNDES), Agência Especial de Financiamento Industrial (Finame) e BNDES
+Participações S.A. (BNDESpar) – totalizaram R$138,9 bilhões em 2011, retraindo-se
+17,5% em relação ao ano anterior, quando o crescimento havia atingido 23,5%. A
+análise por setores revela que os recursos destinados à indústria extrativa, embora
+aumentassem 136,5% no ano, corresponderam a 2,6% do total. Os desembolsos
+destinados à indústria de transformação, que representaram 29% do total, recuaram
+47,9%, enquanto os direcionados aos segmentos comércio e serviços e à agropecuária,
+que representaram, na ordem, 61,4% e 7% do total, registraram variações anuais
+
+
+
+                                                                                 I A Economia Brasileira            19
+respectivas de 7,2% e -3,6%. Desconsiderado o desembolso de R$24,8 bilhões relacionado
+à operação de capitalização da Petróleo Brasileiro S.A. (Petrobras), realizado em
+setembro de 2010, os desembolsos totais e os destinados à indústria de transformação
+registram recuos respectivos de 3,3% e 23,3%, no ano.
+
+                                                                                1/
+Quadro 1.8 – Desembolsos do Sistema BNDES
+Em R$ milhões
+Discriminação                                                                                           2009         2010     2011
+
+Total                                                                                                   136 356 168 423 138 873
+
+Por setor
+
+      Indústria de transformação                                                                            60 302   77 255   40 270
+
+      Comércio e serviços                                                                                   65 979   79 528   85 265
+
+      Agropecuária                                                                                           6 856   10 126    9 759
+
+      Indústria extrativa                                                                                    3 219    1 514    3 579
+
+Fonte: BNDES
+1/ Compreende o BNDES, a Finame e o BNDESpar.
+
+
+
+
+A Taxa de Juros de Longo Prazo (TJLP), utilizada como indexador de financiamentos
+contratados junto ao sistema BNDES, permaneceu em 6% a.a. ao longo do ano.
+
+
+
+
+Indicadores da produção industrial
+
+A produção física da indústria registrou crescimento anual de 0,4% em 2011, segundo
+a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE, após expansão
+de 10,5% em 2010 e declínio de 7,4% em 2009. O desempenho da indústria resultou
+dos aumentos de 2,1% da indústria extrativa e de 0,2% da indústria de transformação.
+Ressalte-se que a análise na margem evidencia que o setor industrial, após registrar
+expansão de 1,1% no primeiro trimestre do ano, experimentou recuos respectivos de
+0,7%, 0,8% e 1,4% nos demais trimestres de 2011.
+
+                                                                      Gráfico 1.2
+                                                              Produção industrial
+                       20
+
+                       15
+ Variação percentual
+
+
+
+
+                       10
+
+                        5
+
+                        0
+
+                        -5
+
+                       -10
+                             2000     2001    2002     2003    2004      2005        2006     2007   2008     2009    2010    2011
+
+
+                                             Geral             Extrativa                    Transformação
+Fonte: IBGE
+
+
+
+
+20                     Boletim do Banco Central do Brasil – Relatório Anual 2011
+                                                    Gráfico 1.3
+                                             Produção industrial
+                                             Dados dessazonalizados
+              133
+
+
+              131
+
+
+              129
+
+
+
+ 2002 = 100
+              127
+
+
+              125
+
+
+              123
+                    Jan   Fev   Mar   Abr     Mai      Jun        Jul   Ago   Set        Out      Nov      Dez
+
+
+Fonte: IBGE                                 2010                              2011
+
+
+
+O exame da evolução anual da produção industrial por categorias de uso revela o melhor
+desempenho da indústria de bens de capital, que cresceu 3,3% em 2011, com ênfase no
+desempenho das atividades veículos automotores, 15,4%; material eletrônico, aparelhos
+e equipamentos de comunicações, 6,9%; e outros equipamentos de transporte, 5,6%.
+
+Quadro 1.9 – Produção industrial
+
+
+Discriminação                                                                            Variação percentual
+                                                                                        2009      2010     2011
+
+Total                                                                                      -7,4     10,5      0,4
+
+Por categorias de uso
+ Bens de capital                                                                         -17,4     20,9       3,3
+ Bens intermediários                                                                       -8,8     11,4      0,3
+ Bens de consumo                                                                           -2,7      6,4      -0,5
+     Duráveis                                                                              -6,4    10,3       -2,0
+     Semi e não duráveis                                                                   -1,5      5,3      0,0
+
+Fonte: IBGE
+
+
+
+A produção de bens intermediários cresceu 0,3% no ano, destacando-se os aumentos
+respectivos de 5,5%, 4% e 3,2% nas atividades veículos automotores para esse fim,
+produtos de metal e minerais não metálicos, contrastando com os recuos nas indústrias
+têxtil, 13,4%, e de alimentos, 3,2%.
+
+A indústria de bens de consumo semi e não duráveis registrou retração de 0,2%,
+ressaltando-se os decréscimos nas atividades têxtil, 20%, e calçados e couro, 12,2%, e as
+expansões de 3,3% na atividade farmacêutica e 1,8% em refino de petróleo e produção
+de álcool. A produção de bens de consumo duráveis, impactada pelo decréscimo de
+7,8% na indústria de veículos automotores, recuou 2% no ano.
+
+
+
+
+                                                                                    I A Economia Brasileira   21
+                                                          Gráfico 1.4
+                                    Produção industrial – Por categoria de uso
+                                                  Dados dessazonalizados
+               200
+
+               180
+2002 = 100
+
+
+
+
+               160
+
+               140
+
+               120
+
+               100
+                 Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+                 2010                                            2011
+                           Bens de capital                                    Bens intermediários
+                           Consumo durável                                    Consumo semi e não durável
+Fonte: IBGE
+
+
+
+
+ A análise por principais atividades evidencia que 14 dos 27 segmentos pesquisados
+ pelo IBGE apresentaram crescimento da produção no ano, destacando-se os relativos
+ a fumo, 13,4%; equipamentos de instrumentação médico-hospitalar, ópticos e outros,
+ 11,2%; e a outros equipamentos de transporte, 7,9%. Em sentido inverso, as atividades
+ têxtil, calçados e couro e máquinas para escritório e equipamentos de informática
+ registraram recuo anual de 14,8%, 10,4% e 4,9%, respectivamente. A produção de
+ alimentos, atividade de maior peso na indústria geral, decresceu 0,2% em 2011.
+
+ A produção industrial apresentou crescimento em nove das treze unidades federativas
+ pesquisadas pelo IBGE, sobressaindo os registrados no Paraná, 7%; no Espírito Santo,
+ 6,8%; e em Goiás, 6,7%. Em oposição, ocorreram recuos nas indústrias do Ceará,
+ 11,7%; de Santa Catarina, 4,8%; e da Bahia, 4,4%. A indústria de São Paulo, estado
+ com maior participação na indústria nacional, cresceu 0,6% em 2011.
+
+ O Nível de Utilização da Capacidade Instalada (Nuci) da indústria apresentou trajetória
+ declinante em 2011, atingindo 83,4% em dezembro, ante 84,9% em igual período de
+ 2010. Consideradas as médias anuais, o Nuci recuou 0,8 p.p. em 2011, atingindo 84%.
+ O pessoal ocupado assalariado na indústria registrou crescimento anual de 1% em 2011.
+
+                                                                                    1/
+    Quadro 1.10 – Utilização da capacidade instalada na indústria
+    Percentual
+    Discriminação                                                           2009          2010          2011
+
+    Indústria de transformação                                                     80,2          84,8          84,0
+             Bens de consumo finais                                                82,5          85,4          83,2
+             Bens de capital                                                       75,5          83,4          84,4
+             Materiais de construção                                               85,3          90,1          89,1
+             Bens de consumo intermediários                                        80,8          85,8          85,5
+
+    Fonte: FGV
+    1/ Média do ano.
+
+
+
+
+ 22             Boletim do Banco Central do Brasil – Relatório Anual 2011
+                                             Gráfico 1.5
+                      Utilização da capacidade instalada na indústria
+     86
+
+     85
+
+     84
+
+
+
+
+ %
+     83
+
+     82
+
+     81
+
+     80
+       Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+      2010                                            2011
+                                       CNI                            FGV
+Fontes: CNI e FGV
+
+
+
+O Índice de Confiança da Indústria (ICI), da Fundação Getulio Vargas (FGV), atingiu
+101,8 pontos ao final de 2011, patamar 12,7 pontos inferior ao registrado em dezembro
+de 2010, dados dessazonalizados. O componente que avalia a situação atual atingiu
+102,4 pontos, e o relativo às expectativas, 101,1 pontos, experimentado recuos respectivos
+de 13,8 pontos e 11,7 pontos em relação a dezembro de 2010.
+
+Cabe ressaltar que o fraco desempenho da indústria em 2011 refletiu, por um lado,
+a maior competitividade externa, favorecida, em parte, pela valorização da moeda
+doméstica, e, por outro lado, as elevações dos custos de mão de obra. Nesse sentido,
+ressalte-se que o quantum das importações de bens intermediários e de bens de consumo
+duráveis cresceram 6,5% e 27,1%, respectivamente, em 2011, e o salário médio na
+indústria aumentou 4,3% em termos reais, refletindo o maior dinamismo do mercado de
+trabalho. Com o intuito de estimular a atividade fabril, o governo federal implementou,
+em agosto, conjunto de medidas denominado Plano Brasil Maior, com objetivo de
+favorecer o aumento dos investimentos e do esforço tecnológico1.
+
+
+
+
+Serviços
+
+O crescimento do setor de serviços, ainda que com menor dinamismo em relação a 2010,
+constituiu-se no principal determinante da expansão econômica em 2011. O Índice de
+Confiança de Serviços (ICS), da FGV, que reflete a confiança do empresariado do setor,
+registrou o patamar médio de 131,2 pontos em 2011, acima da linha de indiferença de
+100 pontos, sinalizando expectativas favoráveis em relação à confiança das empresas
+do setor. Ainda assim, o indicador recuou 1% no ano após registrar elevação anual de
+16,2% em 2010. O resultado decorreu de retração de 1,2% no Índice da Situação Atual
+(ISA-S) e de 0,9% no Índice de Expectativas (IE-S).
+
+
+1/ Maior detalhamento do Plano Brasil Maior encontra-se na página 60, do Capítulo IV deste relatório.
+
+
+
+
+                                                                             I A Economia Brasileira   23
+O Índice Gerente de Compras (PMI-Serviços), relacionado ao quesito atividade de
+negócios, atingiu média de 53 pontos em 2011, ante 52,6 pontos em 2010, sugerindo
+a continuidade do dinamismo no setor.
+
+
+
+
+Indicadores de comércio
+
+Os indicadores da atividade varejista em 2011, refletindo a persistência das condições
+favoráveis nos mercados de trabalho e de crédito, evidenciaram a manutenção, embora
+em ritmo mais moderado, do dinamismo registrado pelo setor nos últimos anos. De
+acordo com a Pesquisa Mensal do Comércio (PMC), divulgada pelo IBGE, o Índice de
+Volume de Vendas no Comércio Ampliado aumentou 6,6% em 2011, após crescimento
+de 12,2% em 2010, 6,8% em 2009 e 9,9% em 2008. O conceito restrito, que exclui os
+segmentos automobilístico e de material de construção, apresentou aumento de 6,7%,
+10,9%, 5,9% e 9,1%, respectivamente, nos anos mencionados. Destacou-se, em 2011,
+o aumento nas vendas de equipamentos e material para informática e comunicação,
+19,6%; móveis e eletrodomésticos, 16,6%; artigos farmacêuticos, médicos, ortopédicos,
+perfumaria e cosméticos, 9,7%; e material de construção, 9,1%.
+
+
+                                                         Gráfico 1.6
+                            Índice de Volume de Vendas no Comércio – Ampliado
+                                                  Dados dessazonalizados
+             210
+
+
+             200
+2003 = 100
+
+
+
+
+             190
+
+
+             180
+
+
+             170
+                Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+               2010                                            2011
+
+Fonte: IBGE
+
+
+
+
+A análise regional revela que o comércio ampliado registrou aumento anual de 7,8%
+na região Sul, seguindo-se o aumento no Sudeste, 7,2%; no Centro-Oeste, 6,5%; no
+Nordeste, 6,4%; e no Norte, 6,1%. Consideradas as unidades da Federação, destacaram-se
+as expansões nas vendas em Tocantins, 22,2%; Espírito Santo, 15%; Paraíba, 10%;
+Maranhão, 9,6%; Roraima, 9,5%; e Mato Grosso, 9,2%, e o recuo de 4,6% observado
+no Amapá.
+
+A receita nominal de vendas do comércio ampliado aumentou 9,4% em 2011, resultado
+de elevações de 6,6% no volume de vendas e de 2,6% nos preços. Excetuando-se as
+
+
+
+
+24           Boletim do Banco Central do Brasil – Relatório Anual 2011
+elevações respectivas de 3,4% e 4,6% nos segmentos equipamento e material para
+escritório, informática e comunicação, e veículos, motos, partes e peças, as expansões
+da receita nominal superaram a inflação anual de 6,5%, registrada pelo Índice
+Nacional de Preços ao Consumidor Amplo (IPCA), do IBGE, no período, em todos
+os segmentos pesquisados. Destacaram-se, no ano, o aumento da receita nominal nos
+segmentos artigo farmacêutico, médico, ortopédico e de perfumaria, 14,1%; móveis e
+eletrodomésticos, 13,1%; material de construção, 12,9%; tecidos, vestuário e calçados,
+11,8%; e hipermercados, supermercados, produtos alimentícios, bebidas e fumo, 11,4%.
+
+As vendas do setor automobilístico, refletindo as medidas macroprudenciais adotadas
+em dezembro de 2010, apresentaram desempenho inferior aos observados nos anos
+anteriores. Nesse sentido, as vendas de automóveis e comerciais leves registraram
+aumento anual de 2,9% em 2011, de acordo com a Federação Nacional da Distribuição de
+Veículos Automotores (Fenabrave), menor taxa desde 2004. Na mesma linha, as vendas
+de autoveículos nacionais no mercado interno, divulgadas pela Associação Nacional dos
+Fabricantes de Veículos Automotores (Anfavea), recuaram 2,8% em 2011. Ressalte-se
+a ampliação da participação de veículos importados nas vendas do mercado doméstico,
+de 21,7%, em dezembro de 2010, para 27%, em dezembro de 2011.
+
+As vendas reais do setor supermercadista, segmento com peso aproximado de 32%
+na PMC, registraram elevação anual de 3,7% em 2011, de acordo com a Associação
+Brasileira de Supermercados (Abras), ratificando a continuidade da tendência de
+crescimento iniciada em 2007, mas em ritmo mais moderado que o observado nos três
+anos anteriores. O arrefecimento refletiu, em parte, a elevação nos preços dos produtos
+alimentares, em decorrência do choque de commodities agrícolas no segundo semestre
+de 2010.
+
+Os indicadores de inadimplência no comércio registraram, em 2011, patamares
+superiores aos observados em 2010. A inadimplência na Região Metropolitana de São
+Paulo (RMSP), medida pela Associação Comercial de São Paulo (ACSP) atingiu, em
+média 5,7% em 2011, ante 5,2% no ano anterior, considerando o número de inscrições
+líquido no cadastro do SPC, relativizado pelo volume de consultas ao sistema.
+
+O Índice Nacional de Confiança (INC), elaborado pela Ipsos Public Affairs para a ACSP,
+registrou crescimento anual de 2,5% em 2011, ante 15,6% no ano anterior. Regionalmente,
+observou-se elevação da confiança do consumidor nas regiões Sul, 10,3%, Sudeste,
+3,3%, e Norte/Centro-Oeste, 0,6%, e retração de 3,3% na região Nordeste.
+
+O Índice de Confiança do Consumidor (ICC), da FGV, cresceu 0,6% no ano, resultado
+de elevação de 4,8% no Índice da Situação Atual (ISA) e recuo de 2,1% no Índice de
+Expectativas (IE).
+
+
+
+
+                                                                 I A Economia Brasileira   25
+                                                 Gráfico 1.7
+  Set 2005=100                 Índice de Confiança do Consumidor
+155
+
+140
+
+125
+
+110
+
+ 95
+
+ 80
+       Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+      2010                                            2011
+
+                Geral             Expectativas do consumidor           Condições econômicas atuais
+Fonte: FGV
+
+
+
+
+Indicadores de produção agropecuária
+
+A safra de cereais, leguminosas e oleaginosas registrou aumento anual de 7% em
+2011, atingindo o recorde de 159,9 milhões de toneladas de grãos, de acordo com o
+Levantamento Sistemático da Produção Agrícola (LSPA) do IBGE. Essa trajetória,
+refletindo crescimento de 4,6% na área colhida e de 2,3% no rendimento médio, foi
+favorecida, em parte, pelos aumentos anuais respectivos de 18,9% e 9,4% nas culturas
+de arroz e soja. Em âmbito regional, destacaram-se as participações respectivas de
+19,7%, 19,5% e 18,5% dos estados do Paraná, Mato Grosso e Rio Grande do Sul, na
+produção total de grãos.
+
+A produção de soja totalizou 74,9 milhões de toneladas em 2011. A expansão anual
+de 9,4%, resultante de aumentos de 3,3% na área colhida e de 5,9% na produtividade
+média, refletiu os recordes históricos de produtividade registrados nos principais
+centros produtores, Mato Grosso, Paraná e Rio Grande do Sul. As exportações do grão
+cresceram 13,5% no ano, após elevação de 1,8% em 2010.
+
+A safra de arroz totalizou 13,4 milhões de toneladas, ressaltando-se que o aumento
+anual de 18,9%, decorrente de elevações de 17,2% na produtividade média e de 1,4%
+na área colhida, refletiu, essencialmente, as condições climáticas favoráveis no Rio
+Grande do Sul, principal estado produtor.
+
+A produção de milho atingiu 56,3 milhões de toneladas. O aumento anual de 0,4%, em
+cenário de variações respectivas de 3,4% e -2,9% na área colhida e na produtividade
+média, decorreu de crescimento de 3,2% na primeira safra, favorecido pela ocorrência
+de condições climáticas adequadas, e contração de 3,7% na segunda safra, impactada
+por adversidades climáticas no Paraná.
+
+
+
+
+26    Boletim do Banco Central do Brasil – Relatório Anual 2011
+Quadro 1.11 – Produção agrícola – Principais culturas
+Milhões de toneladas
+Produtos                                                                             2010       2011
+
+Grãos                                                                                 149,6      160,1
+ Caroço de algodão                                                                        1,8        3,1
+ Arroz (em casca)                                                                       11,3        13,4
+ Feijão                                                                                   3,2        3,5
+ Milho                                                                                  56,1        56,3
+ Soja                                                                                   68,5        74,9
+ Trigo                                                                                    6,0        5,7
+ Outros                                                                                   2,7        3,2
+
+Variação da safra de grãos (%)                                                          11,6         7,0
+
+Outras culturas
+ Banana                                                                                   7,0        6,7
+ Batata-inglesa                                                                           3,6        3,9
+ Cacau (amêndoas)                                                                         0,2        0,2
+ Café (beneficiado)                                                                       2,9        2,7
+ Cana-de-açúcar                                                                       719,2      715,1
+ Fumo (em folhas)                                                                         0,8        1,0
+ Laranja                                                                                19,1        19,8
+ Mandioca                                                                               24,4        25,3
+ Tomate                                                                                   3,7        4,1
+
+Fonte: IBGE
+
+
+
+
+A cultura de feijão totalizou 3,5 milhões de toneladas, elevando-se 9,3% no ano, com
+ênfase no desempenho da primeira safra. O crescimento anual resultou de elevação de
+6,4% na área colhida e de 2,8% na produtividade média.
+
+A safra de caroço de algodão herbáceo atingiu 3,1 milhões de toneladas em 2011. O aumento
+anual de 72,7% refletiu, fundamentalmente, o crescimento de 70,2% na área colhida.
+
+Quadro 1.12 – Produção agrícola, área colhida e rendimento médio – Principais culturas
+
+
+Variação percentual
+Produtos                                   Produção                Área           Rendimento médio
+                                         2010     2011      2010      2011         2010         2011
+
+Grãos                                      11,6       7,0     -1,5          4,6       13,4           2,3
+ Algodão (caroço)                           0,0     72,7       1,9         70,2       -1,8           1,4
+ Arroz (em casca)                         -10,3     18,9      -6,2          1,4       -4,4          17,2
+ Feijão                                    -9,1       9,3    -16,6          6,4        9,0           2,8
+ Milho                                      9,4       0,4     -7,1          3,4       17,8          -2,9
+ Soja                                      20,3       9,4      7,1          3,3       12,4           5,9
+ Trigo                                     21,6     -5,6     -10,5         -1,9       35,9          -3,9
+
+Fonte: IBGE
+
+
+
+
+                                                                          I A Economia Brasileira      27
+A produção de trigo recuou 5,6% no ano, totalizando 5,7 milhões de toneladas.
+Verificou-se decréscimo de 3,9% no rendimento médio, impactado por geadas e estiagem
+ocorridas na região Sul, e de 1,9% na área colhida.
+
+A safra de cana-de-açúcar somou 715,1 milhões de toneladas. A retração anual de 0,6%
+refletiu as variações respectivas de -5,3% e 5% na produtividade média e na área colhida.
+
+A produção de café, em ciclo bianual de baixa produtividade, atingiu 2,7 milhões de
+toneladas. O recuo anual de 7,5% decorreu de contrações de 2,3% na área colhida e
+de 5,3% na produtividade média.
+
+
+
+
+Pecuária
+
+De acordo com a Pesquisa Trimestral de Abate de Animais, divulgada pelo IBGE, a
+produção de carnes de aves, bovina e de suínos totalizou, na ordem, 11,4 milhões,
+6,8 milhões e 3,4 milhões de toneladas em 2011, registrando variação anual de 6,6%,
+-2,8% e 9,4%, respectivamente. O quantum das exportações dos itens mencionados
+assinalaram variações anuais respectivas de 3,2%, -13,8% e -5,9%.
+
+                                                                  Gráfico 1.8
+                      16
+                                                             Produção animal
+
+                      12
+Variação percentual
+
+
+
+
+                                          11,2
+                       8                                                                                   9,4
+                                                                                   7,6                           6,6
+                       4                                                     5,1
+                                  0,6                                 4,7
+                       0
+                                                  -2,7                                             -2,8
+                       -4
+
+
+                       -8
+                                         2009                               2010                          2011
+
+                                                  Bovinos               Suínos           Frangos
+Fonte: IBGE
+
+
+
+
+Política agrícola
+
+O plano agrícola e pecuário 2011/2012, divulgado em junho pelo Ministério da
+Agricultura, Pecuária e Abastecimento (Mapa), disponibilizou R$122,2 bilhões, total
+7,2% superior ao do plano anterior. Foram destinados R$107,2 bilhões à agricultura
+empresarial e R$15 bilhões à agricultura familiar.
+
+
+
+
+28                    Boletim do Banco Central do Brasil – Relatório Anual 2011
+No âmbito da agricultura empresarial, R$80,2 bilhões foram destinados para custeio
+e comercialização, representando aumento anual de 6,1%, dos quais R$64,1 bilhões
+a taxas de juros controlados (6,75% a.a.) e R$16,1 bilhões a taxas de juros livres. Os
+recursos direcionados a investimento somaram R$20,5 bilhões, crescimento anual de
+13,9%, dos quais R$10,5 bilhões disponibilizados pelo BNDES e pelo Banco do Brasil.
+
+O Programa de Incentivo à Produção Agropecuária Sustentável (Produsa) e o Programa
+de Plantio Comercial e Recuperação de Florestas (Propflora) foram incorporados ao
+Programa de Redução de Emissão de Gases de Efeito Estufa na Agricultura (Programa
+ABC). As destinações de recursos para o Programa de Baixo Carbono e para Programa
+de Modernização da Agricultura e Conservação de Recursos Naturais (Moderagro)
+atingiram R$3,15 bilhões e R$850 milhões, respectivamente.
+
+
+
+
+Produtividade
+
+A produtividade do trabalho industrial, definida como a razão entre o índice de
+produção física do setor e o indicador do número de horas pagas ao pessoal ocupado
+assalariado na produção fabril, ambos divulgados pelo IBGE, registrou estabilidade
+em 2011, ante variação de 6,1% em 2010 e de -2,2% em 2009. Ocorreu variação
+nula na produtividade da indústria de transformação e de 1,3% na indústria extrativa.
+Dentre os setores pesquisados, ressaltem-se os acréscimos nas atividades fumo, 20,2%;
+papel e gráfica, 10%; e madeira, 10,1%, que contrastaram com a retração assinalada
+nas atividades têxtil, 13,5%; máquinas e aparelhos, exclusive elétricos, eletrônicos,
+de precisão e de comunicações, 6,1%; e calçados e couro, 4,7%.
+
+A produtividade do trabalho industrial recuou em seis das dez unidades federativas
+pesquisadas pelo IBGE, destacando-se a retração observada no Ceará, 9,4%; na
+Bahia, 5,9%; e em Pernambuco, 5,6%, em oposição ao aumento registrado no Espírito
+Santo, 6,4%; no Paraná, 6,2%; e em São Paulo, 2,1%.
+
+A produtividade média do setor agrícola, estimada pela razão entre a produção
+de grãos e a área colhida, aumentou 2,3% no ano, evolução compatível com os
+crescimentos anuais respectivos de 5,6% e 29,8% registrados na produção nacional
+e nas importações de fertilizantes agrícolas. As vendas de máquinas agrícolas no
+mercado interno recuaram 5,1% no ano, de acordo com a Anfavea, resultado de
+retrações respectivas de 27,7% e 6,8% nas vendas de cultivadores motorizados e de
+tratores de rodas, e de aumento de 18% nas relativas a colheitadeiras.
+
+
+
+
+                                                                I A Economia Brasileira   29
+Energia
+
+A produção de petróleo, incluindo líquidos de gás natural (LGN), cresceu 2,6% no
+ano, ante 5,3% em 2010, de acordo com a Agência Nacional do Petróleo, Gás Natural
+e Biocombustíveis (ANP). A produção média atingiu 2,193 milhões de barris/dia
+(mbd), ante 2,137 mbd no ano anterior, registrando-se o maior patamar em dezembro,
+2,301 mbd, e o menor em agosto, 2,140 mbd. A produção de gás natural aumentou
+4,9% em 2011, atingindo média de 0,415 mbd.
+
+O total de óleo processado nas refinarias aumentou 4,3% em 2011, atingindo
+1,831 mbd. As importações de petróleo cresceram 2% no ano, somando 0,355 mbd, e
+as exportações recuaram 4,2%, situando-se em 0,605 mbd.
+
+O consumo de derivados de petróleo cresceu 6,9% no mercado interno em 2011, com
+ênfase no aumento nos itens gasolina automotiva, 18,8%; querosene de aviação, 10,8%;
+óleo diesel, 5,2%; e gasolina de aviação, 0,7%, contrastando com o recuo no consumo
+de óleo combustível, 25,1%, e de querosene iluminante, 7,1%. O consumo de álcool
+recuou 13,6% no ano, resultado de redução de 28,7% nas vendas de álcool hidratado
+e de aumento de 18,5% nas relativas a álcool anidro.
+
+Quadro 1.13 – Consumo aparente de derivados de petróleo e álcool carburante
+Média diária (1.000 b/d)
+Discriminação                                                    2009    2010    2011
+
+Petróleo                                                         1 481   1 651   1 764
+ Óleos combustíveis                                                 86      84      63
+ Gasolina                                                          328     392     466
+ Óleo diesel                                                       763     848     892
+ Gás liquefeito                                                    209     216     222
+ Demais derivados                                                   95     109     121
+
+Álcool carburante                                                  393     381     329
+ Anidro                                                            109     122     144
+ Hidratado                                                         284     259     185
+
+Fonte: ANP
+
+
+
+
+O consumo nacional de energia elétrica aumentou 3,3% em 2011, de acordo com a
+Empresa de Pesquisa Energética (EPE), empresa pública federal vinculada ao Ministério
+de Minas e Energia (MME). Ocorreram aumentos nos segmentos comercial, 6,3%;
+residencial, 4,5%; outros, que inclui iluminação pública, serviços e poderes públicos
+e o setor rural, 2,7%; e industrial, 2,2%.
+
+O consumo de energia elétrica registrou crescimento anual em todas as cinco regiões
+geográficas do país, expandindo-se 8,6% no Centro-Oeste, 5,7% no Norte, 3,8% no
+Sul, 2,7% no Sudeste e 0,9% no Nordeste.
+
+
+
+
+30   Boletim do Banco Central do Brasil – Relatório Anual 2011
+                                                       1/
+Quadro 1.14 – Consumo de energia elétrica
+GWh
+Discriminação                                                                2009         2010         2011
+
+Total                                                                       388 676       416 456      430 188
+
+Por setores
+ Comercial                                                                    65 325       69 141       73 502
+ Residencial                                                                100 751       107 235      112 089
+ Industrial                                                                 166 163       180 779      184 685
+ Outros                                                                       56 440       59 299       60 912
+
+Fonte: EPE
+1/ Não inclui autoprodutores.
+
+
+
+
+Indicadores de emprego
+
+O mercado de trabalho manteve evolução favorável em 2011. A média anual da taxa
+de desemprego, divulgada pela Pesquisa Mensal de Emprego (PME) do IBGE, que
+abrange as seis principais regiões metropolitanas do país, atingiu 6,0% no ano, a
+menor da série iniciada em 2002, recuando 0,7 p.p. em relação a 2010. Essa evolução
+decorreu de aumentos anuais de 2,1% no pessoal ocupado e de 1,2% na População
+Economicamente Ativa (PEA).
+
+A formalização do emprego se intensificou em 2011, registrando-se aumento de 6,2%
+no número de empregados com carteira de trabalho assinada e recuo de 5,3% e 0,6%
+nos contingentes de trabalhadores sem carteira e dos que trabalham por conta própria.
+
+De acordo com o Cadastro Geral de Empregados e Desempregados (Caged) do Ministério
+do Trabalho e Emprego (MTE), foram criados 1,6 milhão de empregos formais em
+2011, terceiro melhor resultado desde o início da série, em 1985, mas 26,7% inferior ao
+
+                                                  Gráfico 1.9
+                                  Taxa média de desemprego aberto
+        8
+
+
+
+        7
+ %
+
+
+
+
+        6
+
+
+
+        5
+
+
+
+        4
+             Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+            2010                                            2011
+
+Fonte: IBGE
+
+
+
+
+                                                                                    I A Economia Brasileira   31
+observado em 2010. Destacaram-se, no ano, as contratações líquidas registradas nos setor
+de serviços, 786 mil; no comércio, 369 mil; e na indústria de transformação, 175 mil.
+
+Quadro 1.15 – Emprego formal – Admissões líquidas
+Em mil
+Discriminação                                                                 2009         2010      2011
+
+Total                                                                           995,1      2 136,9   1 566,0
+
+Por setores
+ Indústria de transformação                                                      10,9        485,0    174,7
+ Comércio                                                                       297,2        519,6    368,6
+ Serviços                                                                       500,2        864,3    786,3
+ Construção civil                                                               177,2        254,2    149,0
+ Agropecuária                                                                   -15,4        -25,9     50,5
+ Serviços industriais de utilidade pública                                           5,0      17,9       7,7
+           1/
+ Outros                                                                          20,1         22,0     29,3
+
+Fonte: Ministério do Trabalho e Emprego (MTE)
+1/ Inclui extrativa mineral, administração pública e outras.
+
+
+
+                                                         Gráfico 1.10
+                                              Nível de emprego formal
+     %                                      Variação percentual em 12 meses
+      7
+
+
+      6
+
+
+      5
+
+
+      4
+
+
+      3
+
+
+      2
+         Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+        2010                                            2011
+     Fonte: MTE
+
+
+
+
+Indicadores de salários e rendimentos
+
+O rendimento médio habitual do trabalho principal nas regiões abrangidas pela PME
+aumentou 2,7% em 2011, registrando-se variações respectivas de 1,4% e 6,1% nos
+segmentos de empregados do setor privado com e sem carteira de trabalho assinada.
+Nos setores de atividade, os maiores ganhos ocorreram na indústria de transformação,
+5,1%; na construção civil, 5%; e no comércio, 1,7%, contrastando com o recuo de 1,8%
+no setor de serviços. A massa salarial real, produto do rendimento médio real habitual
+pelo número de ocupados, cresceu 4,8% no ano.
+
+
+
+
+32       Boletim do Banco Central do Brasil – Relatório Anual 2011
+Quadro 1.16 – Rendimento médio habitual das pessoas ocupadas – 2011
+Variação percentual
+                                                                                                                           1/
+Discriminação                                                                                        Nominal        Real
+
+Total                                                                                                      9,4         2,7
+
+Posição na ocupação no setor privado
+   Com carteira                                                                                            8,0         1,4
+   Sem carteira                                                                                           12,9         6,1
+   Conta própria                                                                                          10,8         4,0
+
+Por setor (empregado)
+   Setor privado                                                                                           9,3         2,6
+   Setor público                                                                                           8,7         2,1
+
+Fonte: IBGE
+1/ Deflacionado pelo INPC. Abrange as regiões metropolitanas de Recife, Salvador, Belo Horizonte, Rio de Janeiro,
+       São Paulo e Porto Alegre.
+
+
+
+
+                                                     Gráfico 1.11
+                                       Rendimento médio habitual real
+             126
+
+             124
+
+             122
+2005 = 100
+
+
+
+
+             120
+
+             118
+
+             116
+
+             114
+                Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+               2010                                            2011
+
+Fonte: IBGE
+
+
+
+
+Indicadores de preços
+
+A aceleração registrada nos índices de preços ao consumidor em 2011 refletiu, em
+especial, o comportamento dos preços monitorados, com ênfase no aumento dos
+itens gasolina, ônibus urbano, passagem aérea e taxa de água e esgoto. Os preços
+livres, evidenciando a desaceleração nos grupos alimentação e artigos de residência,
+registraram menor elevação em 2011. A variação do IPCA, calculado pelo IBGE,
+atingiu 6,50%, situando-se no intervalo estipulado pelo Conselho Monetário Nacional
+(CMN) no âmbito do regime de metas para a inflação.
+
+
+
+
+                                                                                           I A Economia Brasileira         33
+Índices gerais de preços
+
+O Índice Geral de Preços – Disponibilidade Interna (IGP-DI), divulgado pela FGV, que
+agrega o Índice de Preços ao Produtor Amplo (IPA), o Índice de Preços ao Consumidor
+(IPC) e o Índice Nacional de Custo da Construção (INCC), com peso de 60%, 30% e
+10%, respectivamente, registrou variação de 5,00% em 2011, ante 11,30% no ano anterior.
+
+
+                                                              Gráfico 1.12
+                                             Índices de preços ao consumidor
+                 8
+
+
+                 7
+
+
+                 6
+ % em 12 meses
+
+
+
+
+                 5
+
+
+                 4
+
+
+                 3
+                 Mar        Jun       Set     Dez      Mar        Jun          Set    Dez    Mar       Jun       Set     Dez
+                 2009                                  2010                                  2011
+
+                                      IPCA                          INPC                            IPC-Fipe
+
+
+                                                                   IPCA
+                 10
+
+
+                  8
+ % em 12 meses
+
+
+
+
+                  6
+
+
+                  4
+
+
+                  2
+                     Mar     Jun      Set     Dez     Mar        Jun          Set    Dez    Mar      Jun       Set     Dez
+                     2009                             2010                                  2011
+
+
+                                     IPCA                                              Comercializáveis
+                                     Não comercializáveis                              Monitorados
+
+
+                      IGP-DI e seus componentes                                      IPA segundo a origem
+% em 12 meses
+15                                                                      30
+
+
+10                                                                      20
+
+
+     5                                                                  10
+
+
+     0                                                                   0
+
+
+ -5                                                                     -10
+          Fev Abr Jun Ago Out Dez Fev Abr Jun Ago Out Dez                  Fev Abr Jun Ago Out Dez Fev Abr Jun Ago Out Dez
+         2010                    2011                                     2010                    2011
+                            IGP-DI                  IPA                              IPA                        IPA-OG-PI
+                            IPC-Br                  INCC                             IPA-OG-PA
+Fontes: IBGE, Fipe e FGV
+
+
+
+
+34               Boletim do Banco Central do Brasil – Relatório Anual 2011
+O IPA aumentou 4,12% no ano, ante 13,85% em 2010, resultado de variações anuais
+respectivas de 4,46% e 3,15% nos preços dos produtos industriais e dos produtos
+agrícolas, que haviam aumentado, na ordem, 10,13% e 25,61%, em 2010. O IPC cresceu
+6,36%, e o INCC, 7,49%, ante 6,24% e 7,77%, respectivamente, em 2010.
+
+
+Índices de preços ao consumidor
+
+A variação do IPCA, que considera a cesta de consumo de famílias com rendimento
+mensal entre 1 e 40 salários mínimos, atingiu 6,50% em 2011, ante 5,91% no ano
+anterior e 4,31% em 2009. O resultado decorreu de aumento de 6,20% nos preços
+dos bens e serviços monitorados2 e de 6,63% nos preços livres, ante 3,13% e 7,09%,
+respectivamente, no ano anterior.
+
+A aceleração, de 3,13% para 6,20%, nos preços monitorados, evidenciou, em especial, os
+aumentos anuais nos preços dos itens ônibus urbano, gasolina, remédios, passagem aérea,
+e plano de saúde, enquanto a menor elevação nos preços livres, de 7,09% para 6,63%,
+esteve associada, principalmente, à moderação na variação dos preços dos alimentos,
+em especial dos itens bovinos, feijão, acúcares, aves e alimentos in natura.
+
+Quadro 1.17 – Participação de itens no IPCA em 2011
+Variação percentual
+Itens                                                                            IPCA
+                                                         1/
+                                                 Pesos        Variação       Variação      Contribuição Participação
+                                                                                                                      2/
+                                                              acumulada     acumulada      acumulada       no índice
+                                                              em 2010        em 2011         em 2011
+
+IPCA                                              100,00            5,91           6,50            6,50        100,00
+
+Alimentação fora do domicílio                       8,23            9,82          10,47            0,86         13,25
+Empregado doméstico                                 3,61           11,81          11,38            0,41              6,32
+Cursos                                              5,07            6,64           8,09            0,41              6,30
+Aluguel                                             2,88            7,43          11,00            0,32              4,86
+Recreação                                           3,43            5,31           5,89            0,20              3,11
+Leite e derivados                                   2,03           11,42           8,06            0,16              2,52
+Bovinos                                             2,48           29,66           3,62            0,09              1,38
+Açúcares (refinado e cristal)                       0,59           23,38           1,06            0,01              0,10
+Feijões                                             0,33           51,55           -5,57           -0,02               ...
+Automóvel usado                                     1,10            -2,01          -3,71           -0,04               ...
+TV, som e informática                               0,47          -12,25          -11,26           -0,05               ...
+Alimentos in natura                                 1,68            0,32           -3,75           -0,06               ...
+Automóvel novo                                      2,23            -1,04          -2,87           -0,06               ...
+Fonte: IBGE
+1/ Média de 2011.
+2/ Corresponde à divisão da contribuição acumulada no ano pela variação anual.
+
+
+
+
+2/ Entende-se por preços monitorados aqueles que são direta ou indiretamente determinados pelos governos
+   federal, estadual ou municipal. Em alguns casos, os reajustes são estabelecidos por contratos entre os
+   produtores/fornecedores e as agências de regulação correspondentes, como nos casos de energia elétrica
+   e de telefonia fixa.
+
+
+
+
+                                                                                           I A Economia Brasileira    35
+Quadro 1.18 – Participação dos grupos no IPCA em 2011
+Variação percentual
+Grupos                                                                            IPCA
+                                                        1/
+                                                Pesos        Variação          Variação      Contribuição Participação
+                                                                                                                       2/
+                                                             acumulada     acumulada         acumulada        no índice
+                                                             em 2010           em 2011           em 2011
+
+IPCA                                             100,00            5,91             6,50              6,50         100,00
+
+Alimentação e bebidas                              23,36          10,39             7,18              1,68          25,81
+Habitação                                          13,18           4,98             6,75              0,89          13,67
+Artigos de residência                               4,00           3,51             0,00              0,00           0,00
+Vestuário                                           6,83           7,51             8,27              0,57           8,69
+Transportes                                        18,81           2,41             6,05              1,14          17,50
+Saúde e cuidados pessoais                          10,73           5,06             6,32              0,68          10,43
+Despesas pessoais                                  10,44           7,37             8,61              0,90          13,82
+Educação                                            7,28           6,21             8,06              0,59           9,02
+Comunicação                                         5,37           0,86             1,52              0,08           1,25
+
+Fonte: IBGE
+1/ Média de 2011.
+2/ Corresponde à divisão da contribuição acumulada no ano pela variação anual.
+
+
+
+O Índice Nacional de Preços ao Consumidor (INPC), calculado pelo IBGE, cresceu
+6,08%, ante 6,47% em 2010. O IPC3, calculado pela Fundação Instituto de Pesquisas
+Econômicas (Fipe), variou 5,81% em 2011, ante 6,40% no ano anterior.
+
+Quadro 1.19 – Principais itens do grupo monitorados na composição do IPCA em 2011
+Variação percentual
+Discriminação                                                                                IPCA
+                                                                          1/
+                                                                  Pesos          Variação         Variação    Contribuição
+                                                                                acumulada acumulada acumulada
+                                                                                 em 2010          em 2011      em 2011
+
+Índice (A)                                                          100,00                5,91         6,50          6,50
+
+Preços livres                                                        71,04                7,09         6,63          4,70
+Preços monitorados                                                   28,96                3,13         6,20          1,80
+
+Itens monitorados – Selecionados
+Ônibus urbano                                                           3,89              7,53         8,45          0,33
+Plano de saúde                                                          3,48              6,87         7,54          0,26
+Energia elétrica                                                        3,13              3,05         3,97          0,12
+Remédios                                                                2,77              3,36         4,39          0,12
+Gasolina                                                                4,02              1,67         6,93          0,28
+Ônibus intermunicipal                                                   1,19              4,78         5,90          0,07
+Taxa de água e esgoto                                                   1,61              3,38         8,29          0,13
+Passagem aérea                                                          0,40              3,15        52,91          0,21
+
+Fonte: IBGE
+1/ Média de 2011.
+
+
+
+
+3/ Para famílias com rendimento entre 1 e 20 salários mínimos na cidade de São Paulo.
+
+
+
+
+36   Boletim do Banco Central do Brasil – Relatório Anual 2011
+Preços monitorados
+
+Os preços monitorados aumentaram 6,20% em 2011, respondendo por 1,80 p.p. da
+variação total do IPCA no ano. As maiores variações ocorreram nos itens passagem
+aérea, 52,91%; jogos de azar, 10,66%; gás encanado, 9,45%; metrô, 8,76%; ônibus
+urbano, 8,45%; remédios, 8,30%; taxa de água e esgoto, 8%; plano de saúde, 7,54%;
+gasolina, 6,93%; ônibus intermunicipal, 5,90% e energia elétrica, 3,97%.
+
+A variação no item planos de saúde, regulada pela Agência Nacional de Saúde
+Suplementar (ANS), exerceu impacto de 0,26 p.p. sobre a variação anual do IPCA,
+atingindo 6,84% em Porto Alegre e 7,71% em Belo Horizonte. As tarifas de ônibus
+urbano determinaram contribuição de 0,33 p.p., com os maiores reajustes ocorrendo
+em Curitiba, 12,80%; Goiânia, Fortaleza e São Paulo, 11,11%; Porto Alegre, 10,21%;
+Salvador, 8,70%. A variação da taxa de água e esgoto exerceu impacto de 0,13 p.p.,
+registrando-se elevações mais acentuadas em Curitiba, 15,97%, e em Salvador, 13,91%.
+
+A média dos reajustes das tarifas de energia elétrica, determinando contribuição de
+0,12 p.p. para a variação anual do IPCA, resultou de variações distintas nas onze regiões
+abrangidas pelo IPCA, variando de -1,63%, em Goiânia, a 9,80%, em Salvador. Os
+aumentos nos preços da gasolina, que variaram de -0,42%, em Fortaleza, a 14,41%,
+em Belo Horizonte, da passagem aérea e dos remédios exerceram impacto de 0,28 p.p.,
+0,21 p.p. e 0,12 p.p., respectivamente, para a variação anual do IPCA em 2011.
+
+Quadro 1.20 – Preços monitorados em 2011 – Itens selecionados
+Variação percentual anual
+Discriminação                                            Ônibus Água e Energia        Gasolina
+                                                                  esgoto   elétrica
+
+
+Brasil                                                    8,44     8,30     3,97        6,92
+
+
+ Belém                                                    8,11     0,00     -1,03       1,12
+ Belo Horizonte                                           6,52    10,43     4,78       14,41
+ Brasília                                                 0,00     7,16     6,07        2,47
+ Curitiba                                                 12,81   15,97     3,52        6,58
+ Fortaleza                                                11,11   -2,37     0,21       -0,42
+ Goiânia                                                  11,11    5,93     -1,63       7,19
+ Porto Alegre                                             10,20    8,28     7,37        7,86
+ Recife                                                   8,14     6,48     7,87        0,02
+ Rio de Janeiro                                           4,17     8,80     6,36        6,55
+ Salvador                                                 8,70    13,91     9,80        0,45
+ São Paulo                                                11,11    6,79     1,60        8,37
+
+Fontes: IBGE
+
+
+
+
+                                                                   I A Economia Brasileira     37
+Núcleos
+
+Repetindo o comportamento do índice cheio, os cinco índices de núcleos de inflação do
+IPCA calculados pelo Banco Central apresentaram aceleração em 2011, ressaltando-se
+que apenas uma medida registrou variação anual inferior à do IPCA.
+
+O núcleo por médias aparadas com suavização cresceu 6,67% em 2011, ante 5,63% no
+ano anterior, enquanto o núcleo por médias aparadas sem suavização variou 5,67%, ante
+4,88% em 2010. O núcleo de dupla ponderação4 apresentou variações respectivas de
+6,95% e 5,62% nos anos considerados, e a variação do núcleo por exclusão, que exclui
+as variações dos preços de dez itens5 do subgrupo alimentação no domicílio e dos itens
+combustíveis domésticos e veículos, atingiu 6,68% ante 5,45% em 2010. O núcleo que
+exclui os preços da alimentação no domicílio e os monitorados variou 6,96% em 2011,
+ante 6,12% no ano anterior.
+
+A variação do núcleo do IPC, calculado pela FGV pelo método de médias aparadas
+com suavização, passou de 5,18%, em 2010, para 5,51%, em 2011, situando-se em
+patamar inferior à elevação de 6,36% do IPC.
+
+Quadro 1.21 – Preços ao consumidor e seus núcleos em 2011
+Variação percentual
+Discriminação                                                      2010                    2011
+                                                                               1º sem     2º sem     No ano
+
+IPCA (cheio)                                                         5,91          3,87       2,54      6,50
+
+ Exclusão                                                            5,45          4,11       2,48      6,68
+ Exclusão sem alimentos no domicílio e monitorados                   6,12          4,16       2,69      6,96
+ Médias aparadas com suavização                                      5,63          3,25       3,30      6,67
+ Médias aparadas sem suavização                                      4,88          3,16       2,43      5,67
+ Dupla ponderação                                                    5,62          3,95       2,88      6,95
+
+IPC-Br                                                               6,24          3,80       2,47      6,36
+ Núcleo IPC-Br                                                       5,18          2,62       2,82      5,51
+
+Fontes: IBGE e FGV
+
+
+
+
+4/ Esse núcleo é calculado com reponderação dos pesos originais – baseados na importância de cada
+   item para a cesta do IPCA – pelo respectivo grau de volatilidade relativa, resultando em menor
+   representatividade para o comportamento dos componentes mais voláteis.
+5/ Os dez itens são: tubérculos, raízes e legumes; cereais, leguminosas e oleaginosas; hortaliças e verduras;
+   frutas; carnes; pescados; açúcares e derivados; leites e derivados; aves e ovos; e oleos e gorduras.
+
+
+
+
+38   Boletim do Banco Central do Brasil – Relatório Anual 2011
+

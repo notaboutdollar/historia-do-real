@@ -1,0 +1,502 @@
+            BANCO CENTRAL DO BRASIL
+
+Presi-2002/159                                       Brasília, 16 de Janeiro de 2002.
+
+
+
+
+Senhor Ministro:
+
+
+
+                  Como é de conhecimento de Vossa Excelência, o regime monetário de metas
+para a inflação foi formalmente instituído no Brasil por meio do Decreto no 3.088 de 21 de junho
+de 1999. Nesse diploma legal, foi estabelecido que o Conselho Monetário Nacional (CMN)
+fixaria, até o dia 30 de junho daquele ano, as metas de inflação inicialmente para 1999, 2000 e
+2001 e, a cada ano, para o terceiro ano subseqüente. O parágrafo único do artigo 4o do referido
+decreto estabelece, também, que em caso de não cumprimento da meta:
+
+                 “O Presidente do Banco Central do Brasil divulgará publicamente as razões do
+                 descumprimento, por meio de carta aberta ao Ministro de Estado da Fazenda,
+                 que deverá conter:
+
+                 I - descrição detalhada das causas do descumprimento;
+                 II - providências para assegurar o retorno da inflação aos limites
+                       estabelecidos; e
+                 III - o prazo no qual se espera que as providências produzam efeito.”
+
+2.              Em 30/6/1999, o Conselho Monetário Nacional fixou como metas os valores de
+8,0%, 6,0% e 4,0% para a variação do IPCA para os anos de 1999, 2000 e 2001,
+respectivamente, assim como os intervalos de tolerância de 2 pontos percentuais acima e abaixo
+das metas centrais. Nos dois primeiros anos do programa, a meta foi cumprida, com a inflação
+medida pelo IPCA situando-se em 8,9% e 6,0% em 1999 e 2000, respectivamente. Já em 2001 a
+inflação atingiu 7,7%, situando-se, portanto, acima do valor de 6%, que corresponde ao intervalo
+superior da meta inflacionária. Portanto, estou enviando esta carta aberta a Vossa Excelência
+com a descrição das causas que levaram ao não cumprimento da meta, as providências a serem
+tomadas para que a inflação retorne aos limites estabelecidos e o prazo no qual se espera que as
+providências tomadas surtam efeito.
+              BANCO CENTRAL DO BRASIL
+
+Causas do descumprimento da meta
+
+
+3.              A inflação encerrou o ano acima da meta estabelecida em razão dos choques
+externos e internos que atingiram a economia brasileira em 2001. No âmbito externo, a
+desaceleração da economia mundial, o contágio proveniente da crise argentina e os ataques
+terroristas nos Estados Unidos produziram forte pressão de depreciação do real em 2001. Em
+outubro, a cotação do real atingiu o pico de R$ 2,84 por dólar, acumulando uma depreciação de
+42,6% (ver Gráfico 1). A apreciação da taxa de câmbio nos últimos dois meses do ano permitiu
+que a depreciação média acumulada em 12 meses até dezembro fosse de 20,9%. Essa
+depreciação do real pressionou significativamente os preços internos.
+
+
+                                                                   Gráfico 1
+                                                        Taxa de Câmbio (R$/US$) em 2001
+                  2,9
+
+
+                  2,7
+
+
+                  2,5
+
+
+                  2,3
+
+
+                  2,1
+
+
+                  1,9
+
+
+                  1,7
+
+
+                  1,5 01/ 15/ 29/ 12/ 26/ 09/ 23/ 09/ 23/ 06/ 20/ 04/ 18/ 01/ 15/ 29/ 13/ 27/ 10/ 24/ 07/ 21/ 05/ 19/ 02/ 16/ 30/ 14/ 28/
+                        12/   12/   12/   01/   01/   02/   02/   03/   03/   04/   04/   05/   05/   06/   06/   06/   07/   07/   08/   08/   09/   09/   10/   10/   11/   11/   11/   12/   12/
+                        00    00    00    01    01    01    01    01    01    01    01    01    01    01    01    01    01    01    01    01    01    01    01    01    01    01    01    01    01
+
+
+
+
+4.             No âmbito interno, destaca-se o crescimento acentuado dos preços administrados
+por contrato, principalmente das tarifas de energia elétrica. A inflação desses preços atingiu
+10,4%, valor superior ao da inflação dos preços livres de 6,5% e da inflação do IPCA de 7,7%
+(ver Gráfico 2). Entende-se por preços administrados por contrato, aqueles preços cuja
+sensibilidade a fatores de oferta e demanda é menor, mas não necessariamente aqueles preços
+que são diretamente regulados pelo governo.1
+
+1 A definição de preços administrados foi alterada pelo Copom em julho de 2001 para incluir um conjunto ampliado
+de itens com peso de 30,7% no IPCA (referência dezembro de 2001). Esse conjunto de preços inclui itens como –
+pesos no IPCA em parênteses – eletricidade (3,87%), gasolina (4,43%), telefone fixo (3,02%), ônibus urbano
+(4,61%), plano de saúde (2,55%), água e esgoto (1,64%), gás de bujão (1,35%), entre outros.
+            BANCO CENTRAL DO BRASIL
+
+
+                                           Gráfico 2
+                             Depreciação Cambial e Inflação em 2001
+                                                 Percentual no Ano
+
+                 25
+
+                             20,9
+
+                 20
+
+
+
+                 15
+
+
+                                                      10,4
+                 10
+                                                                                       7,7
+                                                                                                             6,5
+
+                  5
+
+
+
+                  0
+                      Depreciação Cambial   Inflação de Administrados         Inflação do IPCA     Inflação de Preços Livres
+                                                   por Contrato
+
+
+
+
+5.             A inflação em 2001 pode ser decomposta de forma a destacar os efeitos da
+depreciação cambial (inclusive indiretamente através de seu efeito sobre certos preços
+administrados por contrato, como combustíveis e energia), da inflação dos preços administrados
+por contrato e da inércia inflacionária proveniente do ano de 2000 (ver Gráfico 3).
+
+
+                                             Gráfico 3
+                                Contribuições para Inflação em 2001
+      Percentual do Total e Variação Percentual no Ano (valores internos ao círculo)
+
+                                            Inércia 2000                                       Inflação Livre
+                                                10%                                          Excluindo Repasse
+                                                                                              Cambial e Inércia
+                                                                                                    2000
+                                                             0,7                                    28%
+
+
+
+                                                                                 2,4
+
+
+                                                   2,9
+                      Repasse Cambial
+                           38%
+                                                                        1,7
+                                                                                               Inflação Adm.
+                                                                                             Excluindo Repasse
+                                                                                              Cambial e Inércia
+                                                                                                    2000
+                                                                                                    24%
+             BANCO CENTRAL DO BRASIL
+
+6.             Estima-se que o efeito da depreciação cambial sobre a inflação em 2001
+representou 2,9 pontos percentuais. Este cálculo foi efetuado com base no modelo estrutural do
+Banco Central, o qual considera que o repasse para a inflação dos preços livres, em percentual da
+depreciação ocorrida, é de 7% no trimestre e 12% no acumulado de um ano. O repasse cambial
+sobre os preços livres contribuiu com 1,7 ponto percentual da inflação e o repasse cambial sobre
+os preços administrados com 1,2 ponto percentual para a inflação em 2001. O repasse cambial
+para os preços administrados por contrato incorpora os aumentos dos derivados do petróleo e dos
+preços cujos contratos são indexados aos IGPs.
+
+
+7.             A contribuição para a inflação do aumento dos preços administrados por contrato
+foi de 1,7 ponto percentual, uma vez deduzidos o efeito do repasse cambial e da inércia da
+inflação em 2000. A inércia inflacionária herdada do ano de 2000 contribuiu com 0,7 ponto
+percentual para o IPCA de 2001.
+
+8.              Na medida em que tanto a depreciação cambial quanto a magnitude do aumento
+de preços administrados por contrato em 2001 podem ser interpretados como eventos não
+recorrentes, é possível avaliar qual teria sido a inflação caso: (i) a depreciação cambial do ano de
+2001 não tivesse ocorrido na magnitude observada e (ii) a inflação dos preços administrados por
+contrato se restringisse a 4%, o centro da meta de inflação para 2001.
+
+
+9.             Caso a taxa de câmbio tivesse se mantido no patamar de R$ 1,96, observado no 4º
+trimestre de 2000 (portanto assumindo-se uma depreciação zero), a inflação teria sido de 4,8%.
+O exercício deixa claro que apenas o efeito da depreciação cambial sobre a inflação em 2001
+explica aproximadamente 2,9 pontos percentuais da inflação.
+
+
+10.            Caso a inflação dos preços administrados por contrato, uma vez deduzido o
+repasse cambial e a inércia sobre estes preços, se restringisse a 4%, o centro da meta de 2001, a
+inflação do IPCA teria sido 0,5 ponto percentual menor. Considera-se este valor como o efeito
+do choque advindo exclusivamente dos preços administrados por contrato. Portanto, na ausência
+deste choque, a inflação em 2001 teria sido de 7,2% (7,7% menos 0,5%).
+
+11.            Excluindo-se da inflação do IPCA tanto as variações do câmbio, quanto o choque
+de preços administrados por contrato, a inflação do IPCA em 2001 seria de 4,3%, valor próximo
+ao centro da meta do ano.
+            BANCO CENTRAL DO BRASIL
+
+Atuação do Banco Central em 2001
+
+
+12.            Em 2001, o Banco Central atuou de maneira preventiva com o objetivo de reduzir
+os potenciais efeitos inflacionários das novas trajetórias da taxa de câmbio e dos preços
+administrados por contrato – em particular, para evitar a propagação dos choques. Caso o Banco
+Central não tivesse agido de forma preventiva a inflação teria sido maior que a ocorrida e o
+ajuste no câmbio real – elemento dominante na melhora nas contas externas – teria ocorrido em
+um ambiente de grande incerteza. Nesse contexto, a reversão das expectativas que permitiu a
+apreciação cambial, a redução do prêmio de risco e a melhora nas perspectivas da economia
+brasileira poderiam não ter ocorrido em 2001.
+
+
+13.             O conjunto de choques sofrido pela economia brasileira em 2001 gerou
+trajetórias da taxa de câmbio e dos preços administrados diferentes das previstas no final de
+2000. No Relatório de Inflação de dezembro de 2000, previa-se um reajuste de preços
+administrados por contrato de 6,2% em 2001 e, com base em uma taxa de câmbio média de R$
+2,02, uma inflação de 3,9% para o ano. As projeções do Banco Central eram então corroboradas
+pelos analistas do setor privado. Segundo as informações coletadas pelo Grupo de Comunicação
+Institucional (GCI) por ocasião da última pesquisa do ano de 2000, a previsão para a taxa de
+câmbio era de R$ 2,00 ao final de 2001 e para a inflação de 4,3% em 2001.
+
+
+14.            A evolução inesperada da trajetória da taxa de câmbio em 2001 – valores médios
+em reais de 2,01, 2,29, 2,54 e 2,56 do 1o ao 4o trimestre e de 2,35 no ano – pode ser atribuída a
+uma percepção de piora no perfil do balanço de pagamentos do Brasil. O agravamento da
+situação na Argentina e a perspectiva de um desaquecimento mundial mais intenso pressionaram
+a taxa de câmbio, dada a necessidade de ajuste maior nas contas externas do Brasil. A crise de
+energia provocou pressão adicional sobre a taxa de câmbio na medida em que aumentou a
+incerteza sobre a evolução futura da economia brasileira. Finalmente, a incerteza na economia
+mundial que se seguiu aos ataques terroristas aos Estados Unidos provocou uma nova rodada de
+depreciação cambial no Brasil.
+
+15.            O aumento dos preços administrados por contrato foi também superior ao
+esperado. Entre as principais surpresas, deve-se registrar os aumentos da eletricidade
+(crescimento de 18% contra uma previsão de 9%) e o da gasolina (aumento de 7,2% ante uma
+previsão de queda de 8%). Esses aumentos acima do previsto decorreram dos reajustes
+contratuais acima da inflação para a eletricidade e, no caso da gasolina, dos elevados preços do
+petróleo em reais em vigor durante a maior parte do ano.
+            BANCO CENTRAL DO BRASIL
+
+
+16.           Agindo de forma preventiva e antecipando os efeitos dos choques, o Copom, em
+março, efetuou a primeira elevação de 50 pontos base na taxa de juros Selic. Nos meses
+subsequentes, o Copom promoveu quatro novas elevações na taxa de juros básica, que passou de
+15,75% em março para 19,00% em julho e manteve inalterada a taxa Selic até o final do ano (ver
+Tabela 1).
+
+17.            O mercado de câmbio exibiu em alguns momentos trajetórias instáveis,
+especialmente após os atentados de setembro. Como resposta, o Banco Central optou por
+complementar a política de juros com uma elevação do percentual do recolhimento compulsório
+sobre depósitos a prazo e com um período de intervenção no mercado cambial, com resultados
+satisfatórios.
+
+
+18.             Em meados de 2001, o Copom julgou que a política monetária encontrava-se
+adequada para evitar a propagação dos choques e assegurar o cumprimento da meta de inflação
+em 2002. Com base nessa avaliação, o Copom manteve a taxa de juros estável em 19% ao longo
+do segundo semestre de 2001. Esse é um ponto importante na aplicação do sistema de metas para
+a inflação: o Banco Central deve procurar administrar a política monetária sempre buscando o
+cumprimento da meta 12 a 18 meses adiante. Dessa forma, evita-se a propagação secundária ou
+inercialização de choques de oferta ou de natureza temporária.
+
+
+19.           Em virtude da intensidade e da abrangência do conjunto de choques que atingiram
+a economia brasileira, o custo - em termos de redução do nível de atividade econômica - de se
+evitar que os impactos diretos aumentassem a inflação em 2001 para acima do intervalo de
+tolerância da meta teria sido significativamente maior. Um esforço da política monetária para
+manter a inflação dentro da meta em 2001 poderia ter levado a inflação a situar-se
+consideravelmente abaixo da meta em 2002, dadas as defasagens existentes no canal de
+transmissão da política monetária.
+            BANCO CENTRAL DO BRASIL
+
+                                         Tabela 1
+                        Decisões do Copom e Meta para a Taxa Selic
+                                    Percentual por Ano
+
+                                     mês/ano          taxa
+                                       dez 00         15,75
+                                       jan 01         15,25
+                                       fev 01         15,25
+                                       mar 01         15,75
+                                       abr 01         16,25
+                                       mai 01         16,75
+                                       jun 01         18,25
+                                       jul 01         19,00
+                                       ago 01         19,00
+                                       set 01         19,00
+                                       out 01         19,00
+                                       nov 01         19,00
+                                       dez 01         19,00
+
+
+
+
+Perspectivas para inflação e Política Monetária
+
+20.             As medidas de política econômica em 2001 foram dimensionadas levando-se em
+consideração a magnitude e abrangência dos choques que atingiram a economia brasileira. Para
+2002, considera-se baixa a probabilidade que esses choques se repitam na mesma magnitude. Ao
+contrário, espera-se uma queda da inflação dos preços administrados por contrato e uma
+trajetória da taxa de câmbio que reflita a combinação de redução do risco Brasil e menores taxas
+de juros internacionais.
+
+21.            Projeta-se um aumento de 5,2% (contribuição direta de 1,6 pontos percentuais
+para a inflação) para os preços administrados por contrato em 2002, influenciados pelos
+aumentos de 19% na eletricidade para o consumidor residencial (Gráfico 4). A inflação
+projetada para os preços administrados em 2002 situa-se acima do centro da meta de inflação de
+3,5% para este ano.
+            BANCO CENTRAL DO BRASIL
+
+                                        Gráfico 4
+               Inflação dos Preços Administrados por Contrato em 1999-2003
+                                    Percentual no Ano
+
+                         14
+                                                               12,7
+
+                         12            11,4
+                                                                                       10,4
+                         10
+
+
+                          8
+
+
+                          6                                                                                 5,2
+
+
+                          4
+                                                                                                                   3,1
+
+
+                          2
+
+
+                          0
+                                       1999*                   2000                    2001                 2002   2003
+                          */Definição e peso do conjunto de preços administrados por contrato diferem dos
+                          utilizados nos anos seguintes
+
+
+
+
+22.            A projeção de inflação menor dos preços administrados por contrato neste ano
+deve-se, parcialmente, ao reajuste dos derivados de petróleo. Estes devem sofrer queda
+importante nos seus preços devido à apreciação do câmbio e à queda do preço do petróleo no
+mercado internacional. Ao contrário da fixação de preços pelo critério da média móvel,
+estabelecida pela fórmula paramétrica em vigor em 2001, os preços a partir deste ano estão
+sendo determinados pelo mercado. Na medida em que seja assegurada a concorrência no
+comércio de varejo dos derivados de petróleo, os preços ao consumidor deverão cair refletindo as
+reduções de preço no mercado atacadista.
+
+23.            Como resultado das trajetórias esperadas do câmbio e dos preços administrados
+por contrato, mais favoráveis do que as verificadas no ano passado, a projeção para inflação em
+2002 é de 3,7%, próximo do centro da meta de 3,5%, supondo juros mantidos em 19% e taxa de
+câmbio estável no valor da data anterior à última reunião do Copom. Para 2003 a projeção é
+2,5%, abaixo do centro da meta de 3,25% (ver Gráfico 5).
+            BANCO CENTRAL DO BRASIL
+
+                                          Gráfico 5
+                            Projeções para Inflação em 2002 e 2003
+
+
+                      6
+                                 5,2
+                      5
+
+
+                      4                                          3,7
+
+                                           3,1
+                                                                                        2,9
+                      3
+                                                                           2,5
+                                                                                                  2,2
+                      2
+                                  2002
+
+
+
+                                            2003
+
+
+
+
+                                                                           2003
+
+
+
+
+                                                                                                   2003
+                                                                  2002
+
+
+
+
+                                                                                         2002
+                      1
+
+
+                      0
+                          Inflação de Administrados por         Inflação do IPCA   Inflação de Preços Livres
+                                     Contrato
+
+
+
+
+24.            Deve-se observar, conforme assinalado nos Relatórios de Inflação, que as
+projeções para inflação não são pontuais e, portanto, são melhor representadas pelos intervalos
+de confiança. Os intervalos de confiança calculados pelo modelo do Banco Central para as
+projeções da inflação do IPCA indicam a dispersão dos valores projetados em torno do valor
+central da projeção. A projeção para o ano de 3,7% que se compara à expectativa do mercado de
+4,7%, está no centro destes intervalos.
+
+
+
+                                         Tabela 2
+           Intervalos de Confiança para as Projeções de Inflação em 2002 e 2003
+
+                                                   Intervalo de Confiança                                       Projeção
+                                                             50%                                                 Central
+                                                             30%
+         Período                                             10%
+
+         2002:1     6,1             6,4                   6,6             6,9       7,2                   7,5     6,8
+         2002:2     5,1             5,5                   6,0             6,3       6,8                   7,2     6,1
+         2002:3     3,4             4,0                   4,6             5,1       5,6                   6,3     4,8
+         2002:4     2,0             2,7                   3,3             4,0       4,6                   5,4     3,7
+         2003:1     1,4             2,2                   3,0             3,7       4,4                   5,2     3,3
+         2003:2     0,9             1,7                   2,5             3,3       4,0                   4,9     2,9
+         2003:3     0,5             1,4                   2,2             3,0       3,8                   4,7     2,6
+         2003:4     0,3             1,3                   2,1             2,9       3,7                   4,7     2,5
+               BANCO CENTRAL DO BRASIL
+
+
+25.              A projeção de inflação do IPCA para 2002 incorpora dois efeitos sobre a inflação:
+
+        i)       uma inflação dos preços administrados por contrato projetada para 2002 de 5,2%
+                 (contribuição de 1,6 pontos percentuais para o IPCA), valor correspondente a 1,7
+                 ponto percentual acima do centro da meta inflacionária de 3,5% para 2002. Essa
+                 parte da inflação que excede a meta representa um choque de preços
+                 administrados por contrato que, quando se exclui o efeito do câmbio e da inércia
+                 inflacionária sobre estes preços, representa um impacto de 0,2 ponto percentual.
+
+        ii)      Em face de a inflação em 2001 ter se situado 3,7 pontos percentuais acima do
+                 centro da meta, a inflação em 2002 tende a ser maior. Essa parte da inércia da
+                 inflação de 2001 – relativa à parte da inflação do IPCA que excedeu a meta em
+                 2001 – está estimada em 0,7 ponto percentual.2
+
+        A ausência desses choques corresponderia a uma situação em que: i) a inflação dos
+preços administrados seria igual ao centro da meta de 3,5% em 2002; ii) a inflação em 2001
+tivesse sido igual ao centro da meta de 4%.
+
+26.             O aumento dos preços administrados por contrato, uma vez excluídos os efeitos
+do câmbio e inércia, deve ser considerado um novo choque para a inflação em 2002. A inércia
+inflacionária herdada do ano de 2001 é a propagação dos choques sofridos pela economia em
+2001, constituindo-se tipicamente um efeito secundário dos choques.
+
+
+27.             A política monetária deve ser orientada no sentido de eliminar o efeito
+secundário dos choques sobre a inflação, combatendo os possíveis movimentos de propagação
+das elevações iniciais desses preços e, ao mesmo tempo, preservando o realinhamento inicial dos
+preços relativos. A política monetária deve também buscar o período adequado para que a
+inflação volte à trajetória de suas metas, o que depende da magnitude e do grau de persistência
+dos choques, podendo ir além do ano calendário. Desta forma evita-se uma volatilidade
+excessiva do nível de atividade.
+
+
+28.            Em suma, choques de oferta ou de natureza temporária determinaram a elevação
+da inflação para acima do intervalo superior da meta. O custo em termos de nível de atividade de
+
+
+2 É importante ressaltar que o Brasil encontra-se num processo de desinflação, onde as metas para inflação, tal como
+definidas pelo Conselho Monetário Nacional (CMN) até 2003, são decrescentes. Como resultado, a cada ano é
+necessário atuar sobre a inércia inflacionária, mesmo que no ano anterior a meta tenha sido alcançada.
+            BANCO CENTRAL DO BRASIL
+
+se evitar que os impactos diretos aumentassem a inflação para acima do limite superior da meta
+no ano calendário de 2001 teria sido elevado. Na medida em que não se vislumbra a repetição
+dos choques na magnitude observada no ano passado, a tendência da inflação é declinante. As
+projeções geradas pelas várias especificações do modelo estrutural apontam para a convergência
+da inflação à trajetória de suas metas. Como sempre, o Banco Central estará atento a
+desdobramentos inesperados da conjuntura internacional e nacional. O regime macroeconômico
+de metas para inflação, câmbio flutuante e responsabilidade fiscal demonstrou ser capaz de lidar
+com uma perversa seqüência de fortes choques sobre a economia, mantendo a inflação e as
+expectativas sob controle e preservando uma taxa de crescimento econômico próxima da média
+mundial.
+
+
+
+              Respeitosamente,
+
+
+              Arminio Fraga Neto
+              Presidente
+
+
+
+A Sua Excelência o Senhor
+Pedro Sampaio Malan
+Ministro de Estado da Fazenda
+Brasília – DF
+

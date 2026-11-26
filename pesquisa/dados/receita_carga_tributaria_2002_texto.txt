@@ -1,0 +1,1023 @@
+          RECEITA FEDERAL
+          Coordenação-Geral de Política Tributária
+
+
+
+
+         ESTUDOS TRIBUTÁRIOS 11
+
+
+
+
+Carga Tributária no Brasil - 2002
+
+
+
+
+            BRASÍLIA – ABRIL 2003
+SECRETÁRIO DA RECEITA FEDERAL
+Jorge Antônio Deher Rachid
+COORDENADOR-GERAL DE POLÍTICA TRIBUTÁRIA
+Márcio Ferreira Verdi
+COORDENADOR DE ESTUDOS ECONÔMICOS
+Jefferson Rodrigues
+CHEFE DA DIVISÃO DE ESTUDOS TRIBUTÁRIOS
+Luis Fernando Wasilewski
+
+
+
+
+Estudos Tributários 11
+Carga Tributária no Brasil - 2002
+
+
+
+
+Equipe Técnica
+
+André Rogério Vasconcelos
+Irailson Calado Santana
+Nelson Leitão Paes
+Roberto Name Ribeiro
+Wilson Massatoshi Kitazawa
+
+
+
+
+ É autorizada a reprodução total ou parcial do conteúdo desta publicação
+                        desde que citada a fonte.
+
+
+
+
+Esplanada dos Ministérios
+Edifício Sede do Ministério da Fazenda, 7º andar, sala 705
+Brasília – DF CEP - 70.048-900
+Brasil
+Tel.: Voz : (061) 412.2750/2751       Fax : (061) 412.1728
+Home Page : http://www.receita.fazenda.gov.br
+RESUMO
+
+O presente texto apresenta o cálculo e avaliação da carga tributária
+brasileira para o ano de 2002. O conceito de carga tributária utilizado é
+amplo e inclui contribuições sociais, de intervenção no domínio
+econômico e de interesse de categorias profissionais e econômicas,
+além dos impostos, taxas e contribuições de melhoria abrangidos pelo
+conceito de tributo nos termos do art. 145 da Constituição Federal.
+Também estão incluídas no cálculo da carga tributária as contribuições
+para o Fundo de Garantia do Tempo de Serviço (FGTS). Como a
+estimativa considera os tributos e contribuições relativos às três esferas
+de governo, o resultado apurado constitui um indicador do esforço da
+sociedade para o financiamento das atividades do Estado.
+                                                  SUMÁRIO
+
+
+
+
+1. Considerações Iniciais ....................................................................................     1
+
+2. Fatores Condicionantes da CTB ....................................................................              1
+
+3. Arrecadação Tributária ...................................................................................      3
+
+4. Contribuição de Intervenção no Domínio Econômico - Cide...........................                              6
+
+5. Notas Explicativas...........................................................................................   9
+
+6. Siglas e Abreviaturas Utilizadas......................................................................          10
+
+7. Anexos
+
+          Tabela 1           Carga Tributária Bruta 2001 e 2002............................................        11
+
+          Tabela 2           Carga Tributária Bruta 1998 a 2002............................................        12
+
+          Tabela 3           Carga Tributária em Dólares ......................................................    13
+
+          Gráfico I          Carga Tributária por Esfera de Governo ......................................         14
+
+          Tabela 4           Participação Relativa das Receitas na CTB 1998 a 2002............                     15
+
+          Tabela 5           Distribuição da CTB por Nível de Governo ..................................           16
+
+          Tabela 6           Receita Tributária Disponível (após Transf. Constitucionais) ......                   16
+
+          Gráfico II         Distribuição da CTB por Nível de Governo ..................................           17
+
+          Gráfico III        Receita Tributária Disponível (após Transf. Constitucionais) ......                   17
+
+          Tabela 7           Detalhamento da CTB por Tributo – 2002 ...................................            18
+
+          Gráfico IV         Variação Real de Arrecadação 2002/2001 .................................              19
+                                                                                                     1
+
+
+
+                                CARGA TRIBUTÁRIA NO BRASIL - 2002
+
+1. CONSIDERAÇÕES INICIAIS
+
+Nos últimos 5 anos, a Carga Tributária Bruta (CTB) brasileira aumentou 6,13 pontos
+percentuais, passando de 29,74% (1998) para 35,86% (2002). Essa variação
+corresponde a um crescimento acumulado de 20,6%, ou crescimento anual médio de
+3,8%. Em 2002, foi registrado o oitavo recorde consecutivo de pressão fiscal. As
+receitas tributárias nas três esferas de governo cresceram, em termos reais, 7,57%
+contra um crescimento do Produto Interno Bruto (PIB) de 1,52%1. Como resultado, a
+CTB calculada atingiu 35,86% do PIB, com acréscimo de 2,02 p.p., em relação a 2001.
+                                                      QUADRO 01
+                                  Carga Tributária Bruta – 2001 e 2002
+                                                                              R$ MILHÕES CORRENTES
+
+                  Componentes                                       2001               2002
+
+                  Produto Interno Bruto                            1.200,06          1.321,49
+                  Arrecadação Tributária Bruta                     406,12             473,84
+                  Carga Tributária Bruta                           33,84%             35,86%
+                  Fontes: SRF, Confaz, INSS e IBGE.
+
+
+O ano de 2002, marcado por eleições parlamentares e presidenciais, foi difícil para a
+economia brasileira. A incerteza na esfera política repercutiu no cenário econômico,
+com elevação do risco associado ao País e concomitante redução dos investimentos
+externos, desvalorização cambial e alta das taxas de juros. Como conseqüência, a
+economia cresceu pouco e a inflação ultrapassou as metas estabelecidas, causando
+apreensão nos mercados e na sociedade.
+
+
+Esse conjunto de fatores, conjugados com alterações na legislação tributária, afetou o
+fluxo de receita tributária da forma a seguir descrita.
+
+2. FATORES CONDICIONANTES DA CTB
+
+A partir do segundo trimestre, a incerteza quanto à sucessão presidencial contaminou
+negativamente as expectativas quanto ao futuro da economia nacional, fazendo com
+
+1
+    Valores corrigidos pelo deflator implícito do PIB, de 8,47%.
+                                                                                    2
+
+
+que o financiamento externo - avesso a riscos - recuasse significativamente. O
+resultado foi uma forte alta do câmbio, com efeitos negativos sobre a trajetória da
+inflação e da dívida pública.
+
+
+Esse quadro não se reverteu nem mesmo após uma negociação com o FMI em agosto,
+que garantiu recursos para o fechamento das contas externas para 2002 e 2003. O
+ambiente de incertezas só se desfez após as eleições, com o anúncio de novas
+diretrizes de política econômica por parte do novo governo.
+
+
+Entretanto, os efeitos danosos à economia já haviam se cristalizado, com a elevação
+do custo do capital e a geração de um ambiente de incerteza, que desestimularam os
+investimentos privados. Por seu turno, a estagnação do mercado de trabalho e da
+massa salarial impediu o crescimento do consumo das famílias. O baixo crescimento
+da economia teve impacto negativo no mercado de trabalho. A taxa de desemprego
+nos grandes centros urbanos passou de 6,2% em 2001 para 8,2% em 2002.
+
+
+A balança comercial respondeu positivamente à desvalorização cambial apresentando
+superávit de US$ 13,1 bilhões, contra US$ 2,6 bilhões em 2001. Esse saldo positivo
+resultou também de aumento nas exportações e não apenas da queda das
+importações. O déficit em conta-corrente caiu de US$ 23,2 bilhões em 2001 para cerca
+de US$ 7,8 bilhões em 2002.
+
+
+O investimento direto estrangeiro reduziu-se, mas manteve o nível significativo de
+US$ 16,6 bilhões em 2002. Já as linhas de financiamento externas sofreram uma
+retração. As empresas e o governo tiveram dificuldades para rolar suas dívidas, o que
+provocou pressões sobre o câmbio, que levaram à expressiva desvalorização
+verificada ao longo do ano. A taxa de câmbio real/dólar se desvalorizou em mais de
+50%, em termos nominais, ao longo de 2002. Esta desvalorização pressionou os
+custos e a inflação aumentou nos últimos meses do ano.
+
+
+O Índice de Preços ao Consumidor – Ampliado (IPCA), que serve de referência para a
+política de metas de inflação, alcançou 12,53% em 2002, significativamente superior à
+meta estabelecida de 3,5% (com teto de 5,5%). O Índice Geral de Preços –
+                                                                                      3
+
+
+Disponibilidade Interna (IGP-DI) registrou aumento de preços de 26,41%, a maior
+variação desde a implementação do plano de estabilização macroeconômica em 1994.
+
+
+Ainda assim, a política fiscal superou as expectativas em 2002. O superávit primário do
+governo central atingiu cerca de 2,25% do PIB, valor superior à meta acertada com o
+FMI. Entretanto, a desvalorização acentuada e as altas taxas dos juros acarretaram
+forte aumento da dívida pública. A razão dívida/PIB subiu em relação a 2001, atingindo
+59,9%.
+
+Nesse cenário conturbado, o PIB apresentou modesto crescimento real de 1,52%,
+atingindo o valor de R$ 1,32 trilhão. Os três setores que compõem o PIB apresentaram
+taxa positiva de crescimento (Quadro 02) sendo que o setor agropecuário, que tem
+baixo potencial tributário, foi, mais uma vez, responsável pela maior taxa de
+crescimento.
+
+                                                .QUADRO 02
+                           Taxas de Crescimento do PIB - 2002
+
+                   Setor Econômico                                     Variação %
+                   Agropecuária ..............................            5,79
+                   Serviços ......................................        1,49
+                   Indústria ......................................       1,52
+                   PIB..............................................      1,52
+                   Fonte:IBGE
+
+
+
+3. ARRECADAÇÃO TRIBUTÁRIA
+
+A arrecadação agregada de tributos e contribuições no Brasil, em 2002, foi de
+R$ 473,84 bilhões, representando acréscimo nominal de R$ 67,73 bilhões (16,7%) em
+relação ao ano anterior. Em termos reais, e utilizando o deflator implícito do PIB
+(8,47%), verifica-se que o crescimento real das receitas tributárias foi de 7,57%.
+
+O quadro 03 apresenta a desagregação das receitas tributárias por esfera de governo e
+unidade administrativa. Pode-se observar que a União, que administra cerca de 70%
+da CTB, expandiu suas receitas tributárias, em termos reais, em 9,36%. As unidades
+federadas, em conjunto, apresentaram aumento real de 3,09% em sua receita de
+                                                                                                            4
+
+
+impostos, com o ICMS crescendo 2,03%. Por fim, as receitas tributárias dos municípios
+aumentaram, em termos reais, 6,45%.
+
+
+                                                   QUADRO 03
+                                Administração da Receita Tributária
+                                                                                                     (%)
+
+     ADMINISTRAÇÃO                               PART. NA CTB         VAR. NOMINAL       VAR. REAL
+
+     União                                            70,15                18,63            9,36
+           Administrada pela SRF                      48,95                20,98            11,54
+           Administrada pelo INSS                     15,70                15,68            6,64
+           CEF (FGTS)                                  4,73                6,40            (1,91)
+           MEC (Salário-Educação)                      0,77                17,21            8,06
+     Estados                                          25,50                11,82            3,09
+           ICMS                                       22,02                10,67            2,03
+           Demais                                      3,49                19,69            10,35
+     Municípios                                        4,35                15,47            6,45
+     Total                                           100,00                16,68            7,57
+     Obs. Variação real calculada com base no deflator implícito do PIB.
+
+A elevação da CTB deveu-se, basicamente, ao comportamento da arrecadação de dois
+tributos: do Imposto de Renda das Pessoas Jurídicas (IRPJ)2, que cresceu R$ 14,28
+bilhões (1,06% do PIB), e das Contribuições Econômicas, que registraram aumento
+real de R$ 7,68 bilhões (0,58% do PIB). Entretanto, praticamente todos os tributos
+apresentaram variação real positiva ou mantiveram-se relativamente estáveis. As
+retrações mais significativas foram dos Impostos sobre o Comércio Exterior (-R$ 1,91
+bilhões) e do IPI (-R$ 1,33 bilhões). O Gráfico IV do anexo apresenta as variações reais
+entre 2001 e 2002 para cada tributo.
+
+Com relação ao IRPJ, merece destaque o pagamento efetuado pelas entidades de
+previdência complementar (fundos de pensão) relativo às receitas financeiras. A
+questão controversa da tributação do resultado das aplicações financeiras dos fundos
+pôde ser contornada em virtude da edição da Medida Provisória 2.222, de 04/09/2001,
+que criou o Regime Especial de Tributação para a entidade aberta ou fechada de
+
+
+2
+  Os valores referem-se somente à parcela do imposto de renda recolhido pelas próprias empresas. A parcela do
+imposto de renda das pessoas jurídicas retido na fonte encontra-se, juntamente com o imposto de mesma natureza
+devido pelas pessoas físicas, sob a rubrica Imposto de Renda Retido na Fonte.
+                                                                                      5
+
+
+previdência complementar, para a sociedade seguradora e para o administrador do
+Fundo de Aposentadoria Programada Individual (FAPI). A nova legislação, que passou
+a vigorar a partir de janeiro de 2002, foi um dos principais responsáveis pelo aumento
+da arrecadação do IRPJ, que apresentou variação real de 81%. O gráfico 01 mostra a
+participação da arrecadação proveniente dos fundos de pensão na arrecadação total
+do IRPJ, para o ano de 2002.
+                                                 GRÁFICO 01
+
+                     Principais Componentes da Arrecadação do IRPJ
+                                 DEMAIS PJ
+                                    15%                           PJ EM GERAL
+                                                                      34%
+
+
+
+
+    FUNDOS DE PENSÃO
+           27%
+                                            PJ LUCRO PRESUMIDO   PJ FINANCEIRAS
+                                                   13%                11%
+
+
+    Fonte: Secretaria da Receita Federal.
+
+Já entre as contribuições econômicas, destaca-se a Contribuição de Intervenção no
+Domínio Econômico incidente sobre os combustíveis (CIDE Combustíveis), que passou
+a ser cobrada a partir de 2002. A Cide Combustíveis é figura nova no sistema tributário
+nacional e foi responsável pelo ingresso de R$ 7,6 bilhões (0,57% do PIB) nos cofres
+públicos. No item 4 deste trabalho são apresentadas considerações relativas à
+instituição da Cide e ao impacto sobre a carga tributária.
+
+Quanto ao IPI Vinculado e aos Impostos sobre o Comércio Exterior, a queda da
+arrecadação decorreu da conjugação dos seguintes fatores: redução de 6,77% no valor
+em dólar das importações tributadas, redução de 18,22% e 4,14%, respectivamente, na
+alíquota média efetiva do I. Importação e IPI-Vinculado e elevação de 24,29% na taxa
+média de câmbio. A redução no volume das vendas de automóveis no mercado interno,
+a redução das alíquotas dos veículos médios e populares e alterações na forma de
+ressarcimento do PIS/COFINS, como crédito presumido do IPI, incidentes sobre
+insumos utilizados na fabricação de produtos destinados à exportação (lei no
+10.276/2001), também contribuíram para a queda na arrecadação do IPI.
+                                                                                       6
+
+
+insumos utilizados na fabricação de produtos destinados à exportação (lei no
+10.276/2001), também contribuíram para a queda na arrecadação do IPI.
+
+Apesar do decréscimo de 1,3% na massa salarial3, importante base imponível das
+contribuições para a seguridade social, a arrecadação do INSS cresceu 6,6% em
+termos reais. As duas rubricas que mais contribuíram para este aumento foram
+"Órgãos do Poder Público - Retenção FPM/FPE" e "Arrecadação de Pessoa Física". A
+arrecadação das empresas, que responde por 70% das receitas totais do INSS
+decresceu em 2002. A queda na massa salarial pode ter ocasionado este decréscimo.
+
+O ICMS, principal tributo estadual, apresentou crescimento moderado de 2,03%, em
+termos reais. Destaque-se que cerca de 40% da arrecadação do ICMS concentra-se
+em três bases de incidência: combustíveis, telecomunicações e energia elétrica.
+Desses três setores, apenas o de energia elétrica obteve aumento real (4,2%). Os
+outros dois apresentaram queda de 4,0% (Comunicação) e 0,8% (Combustíveis).
+
+          Ao contrário do que ocorreu em 2001, o aumento da carga tributária em 2002 foi
+determinado basicamente por fatores internos e não por choques externos. Grande
+parte deste aumento deve-se a um aumento na base tributável, como é o caso da
+tributação dos fundos de pensão e da criação da CIDE.
+
+4. CONTRIBUIÇÃO DE INTERVENÇÃO NO DOMÍNIO ECONÔMICO
+
+A contribuição de intervenção no domínio econômico (Cide) é uma figura jurídica, de
+competência exclusiva da União, prevista no artigo 148 do Capítulo do Sistema
+Tributário Nacional da Constituição Federal e, como tal, considerada um tributo. Nos
+últimos anos a Cide tem ganhado destaque, sendo utilizada na tributação de
+combustíveis e royalties.
+
+Em especial a Cide passou a desempenhar importante papel na tributação do setor de
+combustíveis. A sua utilização nesse segmento econômico foi motivada pela nova
+regulamentação do segmento de derivados de petróleo com direcionamento para o fim
+do monopólio estatal.
+
+
+
+
+3
+    Pesquisa Mensal de Emprego Janeiro a Outubro 2002.
+                                                                                                               7
+
+
+Até o ano de 2001, um dos componentes do custo do combustível era a Parcela de
+Preço Específico (PPE). O objetivo básico da PPE era atuar como estabilizador de
+preços, evitando que as oscilações cambiais afetassem os preços internos dos
+derivados do petróleo. Ademais, servia para subsidiar outros derivados do petróleo
+considerados essenciais à população, como o gás liquefeito de petróleo. Logo, para
+cada litro de gasolina comercializado, uma fração do preço (a PPE) era destinada ao
+subsídio do gás de cozinha. Em suma, a PPE tinha a natureza de instrumento de
+política econômica, mais que um imposto com finalidade arrecadatória.
+
+A PPE era cobrada dos poucos agentes atuantes no mercado de produção e
+distribuição e, por formalmente não apresentar caráter tributário, não entrava no
+cômputo da carga tributária. Porém, com a abertura do mercado e a pulverização dos
+agentes atuantes no segmento urgia a criação de mecanismo que, ao mesmo tempo
+em que reduzissem as possibilidades de sonegação, atuasse como um equalizador
+automático de preços entre as operações internas e externas.
+
+Para tal mister, foi sancionada a Lei 10.336, em 19/12/2001. criando a Contribuição de
+Intervenção no Domínio Econômico incidente sobre a importação e a comercialização
+de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível
+ou, simplesmente, Cide Combustíveis. Entretanto, a Cide-Combustíveis fez mais que
+apenas substituir a PPE. Na verdade permitiu a cobrança simultânea da PPE, do PIS e
+da Cofins, sem que houvesse impacto nos preços.4
+
+O produto da arrecadação da Cide é destinado, na forma da lei orçamentária, ao
+pagamento de subsídios a preços ou transporte de álcool combustível, de gás natural e
+seus derivados e de derivados de petróleo; ao financiamento de projetos ambientais
+relacionados com a indústria do petróleo e do gás e ao financiamento de programas de
+infra-estrutura de transportes.
+
+É importante frisar que a criação da Cide não significou a efetiva inclusão de novo
+ônus no sistema econômico nacional. A mudança foi mais formal que substancial. A
+vigência da Cide pressupunha a extinção da PPE. O resultado final foi a reestruturação
+
+
+
+4
+  Embora o PIS e a Cofins estejam embutidos no valor bruto da Cide Combustíveis, as parcelas relativas a esses
+tributos são realocadas nas rubricas orçamentárias específicas. Para fins do cômputo da carga tributária, o valor
+informado a título de Cide Combustíveis está líquido do PIS e da Cofins.
+                                                                                       8
+
+
+do modelo de tributação do setor de derivados de petróleo, tornando-o mais eficiente e
+adequado às diretrizes da política de abertura do mercado.
+
+Além de suas qualidades operacionais, a Cide Combustíveis teve o mérito de dar maior
+transparência à questão orçamentária. A cobrança da PPE, que apresentava todas as
+características econômicas de um tributo, ganhou revestimento jurídico adequado e
+necessário para incorporar-se ao sistema tributário nacional. Entretanto, ao analisar a
+variação intertemporal da carga tributária deve-se ter em mente que a Cide
+Combustíveis somente foi considerada a partir de 2002 e que, nos estudos
+anteriormente divulgados, não consta o valor relativo à arrecadação da PPE.
+
+Portanto, para correta interpretação da oscilação da carga tributaria é necessário fazer
+ajustes de modo que os valores em análise reflitam o mesmo conjunto de tributos e
+evitar a superestimação da variação da carga tributária. Desse modo, considerando
+que a arrecadação da PPE em 2001 foi da ordem de 0,34% do PIB, pode-se dizer que
+o aumento de 2,02 ponto percentual na carga tributária bruta de 2002 em relação ao
+ano de 2001 se reduziria a 1,68 p.p., caso se procedesse ao ajuste dos dados.
+                                                                                       9
+
+
+
+5. NOTAS EXPLICATIVAS
+
+   1. As receitas tributárias administradas pela SRF não incluem os valores relativos a
+         acréscimos legais (multas, juros e correção monetária) e, portanto, diferem dos
+         valores divulgados mensalmente por esta Secretaria.
+
+   2. Os valores do Imposto de Renda Retido na Fonte (IRRF) pelos Estados,
+         incidente sobre os rendimentos pagos por eles, suas fundações e autarquias,
+         nos anos de 1998 a 2001, foram obtidos junto à Secretaria do Tesouro Nacional.
+         Para o ano de 2002, estimou-se que tal receita, apresenta a mesma taxa de
+         crescimento do IRRF-Trabalho.
+
+   3. Os valores do Imposto de Renda Retido na Fonte pelos Municípios foi estimado,
+         para os anos de 1998 a 2002 como tendo a mesma taxa de crescimento do
+         IRRF-Trabalho.
+
+   4. Os valores da contribuição para as previdências estaduais e municipais,
+         relativos aos anos de 1995 a 2001, foram obtidos através do IBGE (Sistema de
+         Contas Nacionais). Para o ano de 2002, considerou-se que essas contribuições
+         cresceram proporcionalmente ao PIB.
+
+   5. A arrecadação total dos municípios para os anos de 1997 a 2001 foi revista com
+         base nas estimativas do IBGE (Sistema de Contas Nacionais). Para o ano de
+         2002, foram feitas as seguintes considerações:
+
+            IPTU       : Crescimento proporcional ao IPVA;
+
+            ISS        : Crescimento proporcional ao ICMS;
+
+            ITBI       : Crescimento proporcional ao ITCD;
+
+            Taxas Municipais : Crescimento proporcional às Taxas Estaduais;
+
+            Outros Tributos Municipais : Média do crescimento do IPTU, ISS, ITBI e
+Taxas.
+
+   6. Ao calcular o fluxo de receita entre as esferas de governo (Tabelas 5 e 6 do
+         Anexo), consideraram-se como transferências aos Estados os recursos
+         destinados aos Fundos (FNE, FNO e FCO).
+                                                                          10
+
+
+
+6. SIGLAS E ABREVIATURAS UTILIZADAS
+
+  Sigla       Significado
+  BACEN       Banco Central do Brasil
+  CEF         Caixa Econômica Federal
+  CIDE        Contribuição de Intervenção no Domínio Econômico
+  COFINS      Contribuição para o Financiamento da Seguridade Social
+  CTB         Carga Tributária Bruta
+  CPMF        Contribuição Provisória sobre Movimentação Financeira
+  CSLL        Contribuição Social sobre o Lucro Líquido
+  DPC         Diretoria de Portos e Costas do Ministério da Marinha
+  FCO         Fundo de Financiamento do Centro-Oeste
+  FGTS        Fundo de Garantia do Tempo de Serviço
+  FMI         Fundo Monetário Internacional
+  FNDE        Fundo Nacional para o Desenvolvimento da Educação
+  FNE         Fundo de Financiamento do Nordeste
+  FNO         Fundo de Financiamento do Norte
+  FPE         Fundo de Participação dos Estados
+  FPM         Fundo de Participação dos Municípios
+  IBGE        Instituto Brasileiro de Geografia e Estatística
+  ICMS        Imposto sobre a Circulação de Mercadorias e Serviços
+  INCRA       Instituto Nacional de Colonização e Reforma Agrária
+  IPI         Imposto sobre Produtos Industrializados
+  IPTU        Imposto sobre Propriedade Predial e Territorial Urbana
+  IPVA        Imposto sobre Propriedade de Veículos Automotores
+  ITBI        Imposto sobre a Transmissão inter Vivos de Bens Imóveis
+  ITCD        Imposto sobre a Transmissão Causa Mortis e Doações
+  ISS         Imposto sobre Serviços
+  MEC         Ministério da Educação e Cultura
+  PASEP       Programa de Formação do Patrimônio do Servidor Público
+  PIB         Produto Interno Bruto
+  SEBRAE      Serviço Brasileiro de Apoio às Pequenas e Médias Empresas
+  SENAC       Serviço Nacional de Aprendizagem Comercial
+  SENAI       Serviço Nacional de Aprendizagem Industrial
+  SENAR       Serviço Nacional de Aprendizagem Rural
+  SENAT       Serviço Nacional de Aprendizagem do Transporte
+  SESC        Serviço Social do Comércio
+  SESI        Serviço Social da Indústria
+  SEST        Serviço Social do Transporte
+  SRF         Secretaria da Receita Federal
+  STN         Secretaria do Tesouro Nacional
+                                                                                                                     11
+
+                                                 TABELA - 1
+
+                                  CARGA TRIBUTÁRIA BRUTA
+
+                                                                                        R$ MILHÕES CORRENTES
+
+                     ANO                                        2001                           2002
+                          (PIB)                               (1.200.060)                   (1.321.490)
+                                                       VALOR (R$)         % PIB       VALOR (R$)       % PIB
+
+                      UNIÃO                               280.197            23,35      332.387           25,15
+                Orçamento Fiscal                          101.931             8,49      120.659             9,13
+   - IMPOSTO DE RENDA                                       69.418            5,78        88.531            6,70
+      Pessoas Físicas                                         3.724           0,31          4.075           0,31
+      Pessoas Jurídicas                                      16.232           1,35         31.883           2,41
+      Retido na Fonte                                        49.463           4,12         52.573           3,98
+   - IMP. S. PRODUTOS INDUSTR.                               19.317           1,61         19.622           1,48
+   - IMP. S. OPERAÇÕES FINANC.                                3.559           0,30          3.996           0,30
+   - IMP. S. COMÉRCIO EXTERIOR                                9.104           0,76          7.966           0,60
+   - IMP. TERRITORIAL RURAL                                     191           0,02            189           0,01
+   - IMP. PROV. MOV. FINANC. (IPMF)                                 0         0,00               1          0,00
+   - TAXAS FEDERAIS                                             342           0,03            354           0,03
+              Orçamento Seguridade                        149.657            12,47      173.341           13,12
+   - CONTR. P/ PREVIDÊNCIA SOCIAL                           61.060            5,09        71.028            5,37
+   - COFINS                                                 45.436            3,79        50.754            3,84
+   - CONTR.. PROV. MOV. FINANC. (CPMF)                      17.157            1,43        20.264            1,53
+   - CONTR. S. LUCRO LÍQUIDO                                 8.985            0,75        12.432            0,94
+   - PIS, PASEP                                             11.148            0,93        12.511            0,95
+   - CONTR. SEG. SERV. PÚBLICO                               3.813            0,32         4.424            0,33
+   - OUTRAS CONTRIBUIÇÕES SOCIAIS (1)                        2.058            0,17         1.927            0,15
+                      Demais                                28.609            2,38        38.387            2,90
+   - FGTS                                                   21.074            1,76        22.422            1,70
+   - CONTRIBUIÇÕES ECONÔMICAS                                1.176            0,10         8.959            0,68
+   - SALÁRIO EDUCAÇÃO                                        3.123            0,26         3.661            0,28
+   - SISTEMA "S" (2)                                         3.235            0,27         3.346            0,25
+                    ESTADOS                               108.066             9,01      120.841             9,14
+   - ICMS                                                   94.267            7,86      104.325             7,89
+   - IPVA                                                    6.287            0,52        7.004             0,53
+   - ITCD                                                      339            0,03          517             0,04
+   - TAXAS                                                   1.659            0,14        1.953             0,15
+   - PREVID. ESTADUAL                                        5.139            0,43        6.232             0,47
+   - OUTROS (AIR, ICM, ETC.)                                   375            0,03          811             0,06
+                  MUNICÍPIOS                                17.855            1,49        20.616            1,56
+   - ISS                                                     6.573            0,55         7.275            0,55
+   - IPTU                                                    5.062            0,42         5.639            0,43
+   - ITBI                                                    1.064            0,09         1.621            0,12
+   - TAXAS                                                   3.629            0,30         4.272            0,32
+   - PREVID. MUNICIPAL                                       1.123            0,09         1.362            0,10
+   - OUTROS TRIBUTOS (3)                                       404            0,03           448            0,03
+                    TOTAL                                 406.118            33,84      473.844           35,86
+
+(1) INCLUI : CONT. S/ A RECEITA DOS CONCURSOS DE PROGNÓSTICOS, CONT. P/ CUSTEIO DE PENS. MILITARES, CONT. FUNDESP,
+CONT. FUNPEN E OUTRAS. (2) CONTRIBUIÇÃO AOS SEGUINTES ÓRGÃOS: SENAR, SENAI, SESI, SENAC, SESC, INCRA, SDR, SEST,
+SENAT, SEBRAE, Fundo Aeroviário e Ensino Prof. Marítimo (DPC); (3) INCLUI: IVVC E CONTRIBUIÇÕES DE MELHORIA.
+                                                                                                                                                                       12
+
+                                                                              TABELA - 2
+
+                                            CARGA TRIBUTÁRIA BRUTA - 1998 a 2002
+
+                                                                                                                                                  R$ MILHÕES CORRENTES
+
+
+                       ANO                                      1998                  1999                   2000                  2001                     2002
+                           (PIB)                               (914.188)              (973.846)             (1.101.255)           (1.200.060)              (1.321.490)
+                                                             (R$)         % PIB     (R$)         % PIB     (R$)         % PIB    (R$)         % PIB       (R$)         % PIB
+
+                       UNIÃO                                 186.561       20,41   215.915        22,17    247.420       22,47   280.197       23,35   332.387          25,15
+
+                 Orçamento Fiscal                             74.542        8,15     84.787        8,71     90.592        8,23   101.931        8,49   120.659           9,13
+   - IMPOSTO DE RENDA                                         47.724        5,22     55.215        5,67     59.840        5,43    69.418        5,78       88.531        6,70
+       Pessoas Físicas                                         2.826        0,31      3.048        0,31      3.383        0,31     3.724        0,31        4.075        0,31
+       Pessoas Jurídicas                                      12.058        1,32     12.842        1,32     16.634        1,51    16.232        1,35       31.883        2,41
+       Retido na Fonte                                        32.840        3,59     39.325        4,04     39.823        3,62    49.463        4,12       52.573        3,98
+   - IMP. S. PRODUTOS INDUSTR.                                16.097        1,76     16.275        1,67     18.689        1,70    19.317        1,61       19.622        1,48
+   - IMP. S. OPERAÇÕES FINANC.                                 3.521        0,39      4.844        0,50      3.096        0,28     3.559        0,30        3.996        0,30
+   - IMP. S. COMÉRCIO EXTERIOR                                 6.504        0,71      7.860        0,81      8.443        0,77     9.104        0,76        7.966        0,60
+   - IMP. TERRITORIAL RURAL                                         206     0,02           243     0,02           231     0,02          191     0,02             189     0,01
+   - IMP. PROV. MOV. FINANC. (IPMF)                                  0      0,00            0      0,00             1     0,00          0,1     0,00             1,2     0,00
+   - TAXAS FEDERAIS                                                 490     0,05           350     0,04           292     0,03          342     0,03             354     0,03
+
+              Orçamento Seguridade                            89.395        9,78   106.821        10,97    131.744       11,96   149.657       12,47   173.341          13,12
+   - CONTR. P/ PREVIDÊNCIA SOCIAL                             46.641        5,10     47.425        4,87     55.715        5,06    61.060        5,09       71.028        5,37
+   - COFINS                                                   17.664        1,93     30.875        3,17     38.494        3,50    45.436        3,79       50.754        3,84
+   - CONTR.. PROV. MOV. FINANC. (CPMF)                         8.113        0,89      7.949        0,82     14.395        1,31    17.157        1,43       20.264        1,53
+   - CONTR. S. LUCRO LÍQUIDO                                   6.542        0,72      6.767        0,69      8.716        0,79     8.985        0,75       12.432        0,94
+   - PIS, PASEP                                                7.122        0,78      9.491        0,97      9.531        0,87    11.148        0,93       12.511        0,95
+   - CONTR. SEG. SERV. PÚBLICO                                 2.483        0,27      3.151        0,32      3.619        0,33     3.813        0,32        4.424        0,33
+   - OUTRAS CONTRIBUIÇÕES SOCIAIS (1)                               830     0,09      1.163        0,12      1.273        0,12     2.058        0,17        1.927        0,15
+
+                       Demais                                 22.624        2,47     24.308        2,50     25.084        2,28    28.609        2,38       38.387        2,90
+   - FGTS                                                     16.782        1,84     17.408        1,79     18.709        1,70    21.074        1,76       22.422        1,70
+   - CONTRIBUIÇÕES ECONÔMICAS                                       935     0,10      1.250        0,13           939     0,09     1.176        0,10        8.959        0,68
+   - SALÁRIO EDUCAÇÃO                                          2.460        0,27      2.353        0,24      2.791        0,25     3.123        0,26        3.661        0,28
+   - SISTEMA "S" (2)                                           2.448        0,27      3.297        0,34      2.646        0,24     3.235        0,27        3.346        0,25
+
+                     ESTADOS                                  71.142        7,78     78.516        8,06     94.216        8,56   108.066        9,01   120.841           9,14
+
+   - ICMS                                                     60.886        6,66     67.885        6,97     82.279        7,47    94.267        7,86   104.325           7,89
+   - IPVA                                                      4.451        0,49      4.481        0,46      5.294        0,48     6.287        0,52        7.004        0,53
+   - ITCD                                                           318     0,03           301     0,03           329     0,03          339     0,03             517     0,04
+   - TAXAS                                                     1.398        0,15      1.353        0,14      1.569        0,14     1.659        0,14        1.953        0,15
+   - PREVID. ESTADUAL                                          3.780        0,41      4.025        0,41      4.423        0,40     5.139        0,43        6.232        0,47
+   - OUTROS (AIR, ICM, ETC.)                                        309     0,03           471     0,05           322     0,03          375     0,03             811     0,06
+
+                   MUNICÍPIOS                                 14.153        1,55     14.989        1,54     16.011        1,45    17.855        1,49       20.616        1,56
+
+   - ISS                                                       5.305        0,58      5.881        0,60      5.923        0,54     6.573        0,55        7.275        0,55
+   - IPTU                                                      4.162        0,46      4.171        0,43      4.519        0,41     5.062        0,42        5.639        0,43
+   - ITBI                                                           930     0,10           932     0,10           950     0,09     1.064        0,09        1.621        0,12
+   - TAXAS                                                     2.643        0,29      2.820        0,29      3.239        0,29     3.629        0,30        4.272        0,32
+   - PREVID. MUNICIPAL                                              774     0,08           825     0,08      1.003        0,09     1.123        0,09        1.362        0,10
+   - OUTROS TRIBUTOS (3)                                            339     0,04           360     0,04           377     0,03          404     0,03             448     0,03
+
+                      TOTAL                                  271.856       29,74   309.420        31,77   357.646        32,48   406.118       33,84   473.844          35,86
+(1) INCLUI : CONT. S/ A RECEITA DOS CONCURSOS DE PROGNÓSTICOS, CONT. P/ CUSTEIO DE PENS. MILITARES, CONT. FUNDESP, CONT. FUNPEN E OUTRAS.
+(2) CONTRIBUIÇÃO AOS SEGUINTES ÓRGÃOS: SENAR, SENAI, SESI, SENAC, SESC, INCRA, SDR, SEST, SENAT, SEBRAE, Fundo Aeroviário e Ensino Prof. Marítimo (DPC)
+(3) INCLUI: IVVC E CONTRIBUIÇÕES DE MELHORIA.
+                                                                                                                                                                  13
+
+                                                                           TABELA - 3
+
+                                       CARGA TRIBUTÁRIA BRUTA - EM DÓLARES
+
+                                                                                                                                                            US$ MILHÕES
+
+
+                       ANO                                     1998                  1999                   2000                  2001                    2002
+                           (PIB)                               (787.499)             (529.398)             (594.247)             (510.664)                (452.395)
+                                                           VALOR       % PIB      VALOR       % PIB     VALOR       % PIB     VALOR       % PIB     VALOR         % PIB
+
+                       UNIÃO                                160.707     20,41     117.375     22,17     133.510     22,47      119.233    23,35         113.788   25,15
+
+                 Orçamento Fiscal                            64.212        8,15    46.091        8,71     48.884       8,23     43.375       8,49        41.306       9,13
+    - IMPOSTO DE RENDA                                       41.110        5,22    30.016        5,67     32.290       5,43     29.540       5,78        30.307       6,70
+       Pessoas Físicas                                        2.434        0,31     1.657        0,31      1.825       0,31      1.585       0,31         1.395       0,31
+       Pessoas Jurídicas                                     10.387        1,32     6.981        1,32      8.976       1,51      6.907       1,35        10.915       2,41
+       Retido na Fonte                                       28.289        3,59    21.378        4,04     21.489       3,62     21.048       4,12        17.998       3,98
+    - IMP. S. PRODUTOS INDUSTR.                              13.866        1,76      8.848       1,67     10.085       1,70      8.220       1,61         6.717       1,48
+    - IMP. S. OPERAÇÕES FINANC.                                3.033       0,39      2.633       0,50      1.671       0,28      1.515       0,30         1.368       0,30
+    - IMP. S. COMÉRCIO EXTERIOR                                5.602       0,71      4.273       0,81      4.556       0,77      3.874       0,76         2.727       0,60
+    - IMP. TERRITORIAL RURAL                                    178        0,02        132       0,02        125       0,02          81      0,02            65       0,01
+    - IMP. PROV. MOV. FINANC. (IPMF)                               0       0,00           0      0,00           0      0,00           0      0,00             0       0,00
+    - TAXAS FEDERAIS                                            422        0,05        190       0,04        158       0,03        146       0,03          121        0,03
+              Orçamento Seguridade                           77.007        9,78    58.069     10,97       71.090    11,96       63.684    12,47          59.341   13,12
+    - CONTR. P/ PREVIDÊNCIA SOCIAL                           40.177        5,10    25.781        4,87     30.064       5,06     25.983       5,09        24.315       5,37
+    - COFINS                                                 15.216        1,93    16.784        3,17     20.772       3,50     19.334       3,79        17.375       3,84
+    - CONTR.. PROV. MOV. FINANC. (CPMF)                        6.989       0,89      4.321       0,82      7.768       1,31      7.301       1,43         6.937       1,53
+    - CONTR. S. LUCRO LÍQUIDO                                  5.635       0,72      3.679       0,69      4.703       0,79      3.823       0,75         4.256       0,94
+    - PIS, PASEP                                               6.135       0,78      5.159       0,97      5.143       0,87      4.744       0,93         4.283       0,95
+    - CONTR. SEG. SERV. PÚBLICO                                2.139       0,27      1.713       0,32      1.953       0,33      1.623       0,32         1.515       0,33
+    - OUTRAS CONTRIBUIÇÕES SOCIAIS (1)                          715        0,09        632       0,12        687       0,12        876       0,17          660        0,15
+                       Demais                                19.489        2,47    13.214        2,50     13.535       2,28     12.174       2,38        13.141       2,90
+    - FGTS                                                   14.456        1,84      9.463       1,79     10.095       1,70      8.968       1,76         7.676       1,70
+    - CONTRIBUIÇÕES ECONÔMICAS                                  805        0,10        679       0,13        506       0,09        501       0,10         3.067       0,68
+    - SALÁRIO EDUCAÇÃO                                         2.119       0,27      1.279       0,24      1.506       0,25      1.329       0,26         1.253       0,28
+    - SISTEMA "S" (2)                                          2.108       0,27      1.792       0,34      1.428       0,24      1.377       0,27         1.145       0,25
+
+                     ESTADOS                                 61.283        7,78    42.683        8,06     50.840       8,56     45.986       9,01        41.368       9,14
+
+    - ICMS                                                   52.448        9,91    36.903        6,97     44.399       7,47     40.114       7,86        35.714       7,89
+    - IPVA                                                     3.834       0,72      2.436       0,46      2.857       0,48      2.675       0,52         2.398       0,53
+    - ITCD                                                      274        0,05        164       0,03        177       0,03        144       0,03          177        0,04
+    - TAXAS                                                    1.204       0,23        736       0,14        846       0,14        706       0,14          669        0,15
+    - PREVID. ESTADUAL                                         3.256       0,62      2.188       0,41      2.387       0,40      2.187       0,41         2.133       0,40
+    - OUTROS (AIR, ICM, ETC.)                                   267        0,05        256       0,05        174       0,03        160       0,03          278        0,06
+
+                   MUNICÍPIOS                                12.192        1,55      8.148       1,54      8.640       1,45      7.598       1,49         7.058       1,56
+
+    - ISS                                                      4.570       0,86      3.197       0,60      3.196       0,54      2.797       0,55         2.490       0,55
+    - IPTU                                                     3.585       0,68      2.267       0,43      2.438       0,41      2.154       0,42         1.930       0,43
+    - ITBI                                                      801        0,15        507       0,10        513       0,09        453       0,09          555        0,12
+    - TAXAS                                                    2.277       0,43      1.533       0,29      1.748       0,29      1.544       0,30         1.462       0,32
+    - PREVID. MUNICIPAL                                         667        0,13        448       0,08        541       0,09        478       0,09          466        0,10
+    - OUTROS TRIBUTOS (3)                                       292        0,06        196       0,04        203       0,03        172       0,03          154        0,03
+
+                      TOTAL                                 234.182     29,74     168.206     31,77     192.989     32,48      172.816    33,84         162.214   35,86
+(1) INCLUI : CONT. S/ A RECEITA DOS CONCURSOS DE PROGNÓSTICOS, CONT. P/ CUSTEIO DE PENS. MILITARES, CONT. FUNDESP, CONT. FUNPEN E OUTRAS.
+(2)CONTRIBUIÇÃO AOS SEGUINTES ÓRGÃOS: SENAR, SENAI, SESI, SENAC, SESC, INCRA, SDR, SEST, SENAT, SEBRAE, Fundo Aeroviário e Ensino Prof. Marítimo(DPC)
+(3) INCLUI: IVVC E CONTRIBUIÇÕES DE MELHORIA.
+                                                                                                                                                                 14
+
+
+
+
+                                                                         GRÁFICO - I
+
+
+
+                                                                    CARGA TRIBUTÁRIA BRUTA
+                                                                                                                                                         35,86
+           35
+                                                                                                                               33,84
+                                                                31,77                           32,48
+                                      29,74
+           30
+                                                                                                                                       25,15
+                                                                                                         23,35
+           25                                                             22,47
+                20,41                         22,17
+% do PIB
+
+
+
+
+           20
+
+
+           15
+
+
+                                                                                  8,56                           9,01                          9,14
+           10           7,78                          8,06
+
+
+           5
+                               1,55                          1,54                        1,45                           1,49                          1,56
+
+           0
+
+                        1998                          1999                        2000                           2001                          2002
+
+                                              UNIÃO                  ESTADOS                    MUNICÍPIOS               TOTAL
+                                                                                               15
+
+                                      TABELA - 4
+
+                       PARTICIPAÇÃO RELATIVA NA CTB
+
+                                                                                           %
+
+
+                  ANO                    1998        1999       2000      2001      2002
+                  UNIÃO                   68,62      69,78        69,18     68,99     70,15
+            Orçamento Fiscal                27,42      27,40      25,33     25,10     25,46
+- IMPOSTO DE RENDA                          17,55      17,84      16,73     17,09     18,68
+   Pessoas Físicas                           1,04       0,99       0,95      0,92      0,86
+   Pessoas Jurídicas                         4,44       4,15       4,65      4,00      6,73
+   Retido na Fonte                          12,08      12,71      11,13     12,18     11,10
+- IMP. S. PRODUTOS INDUSTR.                   5,92       5,26      5,23      4,76      4,14
+- IMP. S. OPERAÇÕES FINANC.                   1,30       1,57      0,87      0,88      0,84
+- IMP. S. COMÉRCIO EXTERIOR                   2,39       2,54      2,36      2,24      1,68
+- IMP. TERRITORIAL RURAL                      0,08       0,08      0,06      0,05      0,04
+- IMP. PROV. MOV. FINANC. (IPMF)              0,00       0,00      0,00      0,00      0,00
+- TAXAS FEDERAIS                              0,18       0,11      0,08      0,08      0,07
+          Orçamento Seguridade              32,88      34,52      36,84     36,85     36,58
+- CONTR. P/ PREVIDÊNCIA SOCIAL              17,16      15,33      15,58     15,03     14,99
+- COFINS                                      6,50       9,98     10,76     11,19     10,71
+- CONTR.. PROV. MOV. FINANC. (CPMF)           2,98       2,57      4,02      4,22      4,28
+- CONTR. S. LUCRO LÍQUIDO                     2,41       2,19      2,44      2,21      2,62
+- PIS, PASEP                                  2,62       3,07      2,66      2,74      2,64
+- CONTR. SEG. SERV. PÚBLICO                   0,91       1,02      1,01      0,94      0,93
+- OUTRAS CONTRIBUIÇÕES SOCIAIS                0,31       0,38      0,36      0,51      0,41
+                  Demais                      8,32       7,86      7,01      7,04      8,10
+- FGTS                                        6,17       5,63      5,23      5,19      4,73
+- CONTRIBUIÇÕES ECONÔMICAS                    0,34       0,40      0,26      0,29      1,89
+- SALÁRIO EDUCAÇÃO                            0,90       0,76      0,78      0,77      0,77
+- SISTEMA "S"                                 0,90       1,07      0,74      0,80      0,71
+
+                ESTADOS                     26,17      25,38      26,34     26,61     25,50
+
+- ICMS                                      22,40      21,94      23,01     23,21     22,02
+- IPVA                                        1,64       1,45      1,48      1,55      1,48
+- ITCD                                        0,12       0,10      0,09      0,08      0,11
+- TAXAS                                       0,51       0,44      0,44      0,41      0,41
+- PREVID. ESTADUAL                            1,39       1,30      1,24      1,27      1,32
+- OUTROS (AIR, ICM, ETC.)                     0,11       0,15      0,09      0,09      0,17
+
+               MUNICÍPIOS                     5,21       4,84      4,48      4,40      4,35
+
+- ISS                                         1,95       1,90      1,66      1,62      1,54
+- IPTU                                        1,53       1,35      1,26      1,25      1,19
+- ITBI                                        0,34       0,30      0,27      0,26      0,34
+- TAXAS                                       0,97       0,91      0,91      0,89      0,90
+- PREVID. MUNICIPAL                           0,28       0,27      0,28      0,28      0,29
+- OUTROS TRIBUTOS                             0,12       0,12      0,11      0,10      0,09
+
+                TOTAL                      100,00     100,00     100,00    100,00    100,00
+                                                                                                                                                   16
+
+                                                                        TABELA - 5
+
+
+                                            DISTRIBUIÇÃO DA CARGA TRIBUTÁRIA 1
+
+                                                                                                                                              R$ MILHÕES
+
+                                                   1998                 1999                 2000                 2001                   2002
+                                              VALOR          %       VALOR        %       VALOR        %       VALOR        %         VALOR        %
+
+                ARREC. PRÓPRIA TOTAL           186.561      68,62    215.915      69,78   247.420      69,18   280.197      68,99     332.387      70,15
+ UNIÃO
+
+
+
+
+              - TRANSF. P/ ESTADOS             (14.288)       5,26   (17.010)      5,50   (19.397)      5,42   (22.593)      5,56     (26.032)      5,49
+              - TRANSF. P/ MUNICÍPIOS          (11.393)       4,19   (13.223)      4,27   (14.387)      4,02   (16.165)      3,98     (20.181)      4,26
+              = RECEITA DISPONÍVEL             160.880      59,18    185.682      60,01   213.635      59,73   241.439      59,45     286.175      60,39
+                ARREC. PRÓPRIA TOTAL            71.142      26,17     78.516      25,38    94.216      26,34   108.066      26,61     120.841      25,50
+ ESTADOS
+
+
+
+
+              - TRANSF. P/ MUNICÍPIOS          (17.447)       6,42   (19.212)      6,21   (23.217)      6,49   (26.710)      6,58     (29.583)      6,24
+              + TRANSF. DA UNIÃO                14.288        5,26    17.010       5,50    19.397       5,42    22.593       5,56      26.032       5,49
+              = RECEITA DISPONÍVEL              67.983      25,01     76.314      24,66    90.396      25,28   103.949      25,60     117.290      24,75
+                ARREC. PRÓPRIA TOTAL
+ MUNICÍPIOS
+
+
+
+
+                                                14.153        5,21    14.989       4,84    16.011       4,48    17.855       4,40      20.616       4,35
+              + TRANSF. DA UNIÃO                11.393        4,19    13.223       4,27    14.387       4,02    16.165       3,98      20.181       4,26
+              + TRANSF. DOS ESTADOS             17.447        6,42    19.212       6,21    23.217       6,49    26.710       6,58      29.583       6,24
+              = RECEITA DISPONÍVEL              42.993      15,81     47.424      15,33    53.615      14,99    60.730      14,95      70.380      14,85
+                        TOTAL                  271.856     100,00    309.420     100,00   357.646     100,00   406.118     100,00     473.844     100,00
+1. Foram consideradas apenas as transferências constitucionais.
+
+
+
+
+                                                                       TABELA - 6
+
+                                                 RECEITA TRIBUTÁRIA DISPONÍVEL
+
+                                                                                                                                              R$ MILHÕES
+
+                                                   1998                 1999                 2000                 2001                   2002
+                                              VALOR          %       VALOR        %       VALOR        %       VALOR        %         VALOR        %
+
+                 RECEITA DISPONÍVEL            160.880 100,00        185.682 100,00       213.635 100,00       241.439 100,00         286.175 100,00
+ UNIÃO
+
+
+
+
+                ARRECADAÇÃO PRÓPRIA            160.880 100,00        185.682 100,00       213.635 100,00       241.439 100,00         286.175 100,00
+                TRANSF. DE ESTADOS                     0      0,00           0     0,00           0     0,00           0        0,0           0        0,0
+                TRANSF. DE MUNICÍPIOS                  0      0,00           0     0,00           0     0,00           0        0,0           0        0,0
+                 RECEITA DISPONÍVEL              67.983 100,00        76.314 100,00        90.396 100,00       103.949 100,00         117.290 100,00
+ ESTADOS
+
+
+
+
+                ARRECADAÇÃO PRÓPRIA              53.695     78,98     59.305      77,71    70.999      78,54    81.356      78,27      91.258      77,81
+                TRANSF. DA UNIÃO                 14.288     21,02     17.010      22,29    19.397      21,46    22.593      21,73      26.032      22,19
+                TRANSF. DE MUNICÍPIOS                  0      0,00           0     0,00           0     0,00           0     0,00             0     0,00
+                 RECEITA DISPONÍVEL
+ MUNICÍPIOS
+
+
+
+
+                                                 42.993 100,00        47.424 100,00        53.615 100,00        60.730 100,00          70.380 100,00
+                ARRECADAÇÃO PRÓPRIA              14.153     32,92     14.989      31,61    16.011      29,86    17.855      29,40      20.616      29,29
+                TRANSF. DA UNIÃO                 11.393     26,50     13.223      27,88    14.387      26,83    16.165      26,62      20.181      28,67
+                TRANSF. DE ESTADOS               17.447     40,58     19.212      40,51    23.217      43,30    26.710      43,98      29.583      42,03
+                      TOTAL                    271.856      ---      309.420      ---     357.646      ---     406.118      ---       473.844      ---
+                                                                                 17
+
+                                   GRÁFICO - II
+
+
+               ADMINISTRAÇÃO DA CARGA TRIBUTÁRIA BRUTA
+                                 (%)
+
+       5,21         4,84           4,48            4,40     4,35
+100%
+       26,17        25,38          26,34           26,61    25,50
+80%
+
+
+60%                                                                 MUNICÍPIOS
+
+                                                                    ESTADOS
+40%
+       68,62        69,78          69,18           68,99    70,15   UNIÃO
+20%
+
+
+ 0%
+       1998         1999           2000            2001     2002
+
+
+
+                                   GRÁFICO - III
+
+
+                            RECEITA TRIBUTÁRIA DISPONÍVEL
+                                         (%)
+
+100%   15,81        15,33         14,99            14,95    14,85
+ 90%
+ 80%
+ 70%   25,01        24,66          25,28           25,60    24,75   MUNICÍPIOS
+ 60%
+                                                                    ESTADOS
+ 50%
+ 40%                                                                UNIÃO
+ 30%   59,18        60,01          59,73           59,45    60,39
+ 20%
+ 10%
+  0%
+       1998         1999           2000            2001     2002
+                                                                                                                18
+
+                                              TABELA - 7
+
+
+             CARGA TRIBUTÁRIA 2002 - DETALHAMENTO POR TRIBUTOS
+
+
+                                               CLASSIFICAÇÃO                   ARRECADAÇÃO BRUTA
+POS.                TRIBUTO
+                                           NAT. JURÍDICA   COMPET.        R$ MIL         % TOT    % ACUM.   % PIB
+
+ 1     ICMS                                  IMPOSTO       ESTADUAL    104.324.510,00     22,02      22%     7,89
+ 2     IMPOSTO DE RENDA                      IMPOSTO       FEDERAL      88.530.730,27     18,68      41%     6,70
+ 3     CONTR. P/ PREV. SOCIAL              CONTRIBUIÇÃO    FEDERAL      71.027.680,00     14,99      56%     5,37
+ 4     COFINS                              CONTRIBUIÇÃO    FEDERAL      50.754.292,65     10,71      66%     3,84
+ 5     FGTS                                CONTRIBUIÇÃO    FEDERAL      22.421.996,70      4,73      71%     1,70
+ 6     CPMF                                CONTRIBUIÇÃO    FEDERAL      20.264.465,76      4,28      75%     1,53
+ 7     IPI                                   IMPOSTO       FEDERAL      19.622.219,27      4,14      80%     1,48
+ 8     PIS/PASEP                           CONTRIBUIÇÃO    FEDERAL      12.511.328,43      2,64      82%     0,95
+ 9     CSLL                                CONTRIBUIÇÃO    FEDERAL      12.431.745,97      2,62      85%     0,94
+10     IMP. COMÉRCIO EXTERIOR                IMPOSTO       FEDERAL       7.966.351,58      1,68      86%     0,60
+11     CIDE COMBUSTÍVEIS                   CONTRIBUIÇÃO    FEDERAL       7.583.253,50      1,60      88%     0,57
+12     ISS                                   IMPOSTO       MUNICIPAL     7.274.640,18      1,54      90%     0,55
+13     IPVA                                  IMPOSTO       ESTADUAL      7.003.798,00      1,48      91%     0,53
+14     PREVID. ESTADUAL                    CONTRIBUIÇÃO ESTADUAL         6.231.617,38      1,32      92%     0,47
+15     IPTU                                  IMPOSTO       MUNICIPAL     5.638.868,78      1,19      94%     0,43
+16     CONTR. SEG. SERV. PÚBLICO           CONTRIBUIÇÃO    FEDERAL       4.424.147,50      0,93      95%     0,33
+17     TAXAS MUNICIPAIS                        TAXA        MUNICIPAL     4.271.730,29      0,90      95%     0,32
+18     IOF                                   IMPOSTO       FEDERAL       3.995.810,72      0,84      96%     0,30
+19     SISTEMA S                           CONTRIBUIÇÃO    FEDERAL       3.660.727,90      0,77      97%     0,28
+20     SALÁRIO-EDUCAÇÃO                    CONTRIBUIÇÃO    FEDERAL       3.345.698,28      0,71      98%     0,25
+21     TAXAS ESTADUAIS                         TAXA        ESTADUAL      1.953.162,00      0,41      98%     0,15
+22     OUTRAS CONTRIB. SOCIAIS             CONTRIBUIÇÃO    FEDERAL       1.926.980,42      0,41      99%     0,15
+23     ITBI                                  IMPOSTO       MUNICIPAL     1.620.713,91      0,34      99%     0,12
+24     PREVID. MUNICIPAL                   CONTRIBUIÇÃO MUNICIPAL        1.361.764,22      0,29      99%     0,10
+25     OUTROS TRIB. ESTADUAIS                IMPOSTO       ESTADUAL       811.007,00       0,17      99%     0,06
+26     AD. FRETE REN. MAR. MERC.           CONTRIBUIÇÃO    FEDERAL        653.885,64       0,14     100%     0,05
+27     ITCD                                  IMPOSTO       ESTADUAL       516.694,00       0,11     100%     0,04
+28     OUTROS TRIB. MUNICIPAIS               IMPOSTO       MUNICIPAL      448.446,22       0,09     100%     0,03
+29     TAXAS FEDERAIS                          TAXA        FEDERAL        353.722,61       0,07     100%     0,03
+30     CIDE REMESSAS                       CONTRIBUIÇÃO    FEDERAL        291.797,44       0,06     100%     0,02
+31     FUNDAF                              CONTRIBUIÇÃO    FEDERAL        274.676,68       0,06     100%     0,02
+32     ITR                                   IMPOSTO       FEDERAL        189.202,34       0,04     100%     0,01
+33     TARIFA E ADC. S/ PASS. AÉREA INTERN. CONTRIBUIÇÃO FEDERAL          149.604,84       0,03     100%     0,01
+34     CONT. DESENV. IND. CINE NACIONAL    CONTRIBUIÇÃO    FEDERAL           5.512,81      0,00     100%     0,00
+35     IPMF                                  IMPOSTO       FEDERAL            1.236,66     0,00     100%     0,00
+36     OUTRAS CONTRIB. ECONÔMICAS          CONTRIBUIÇÃO    FEDERAL            133,37       0,00     100%     0,00
+37     COTA-PARTE PREÇO REAL COMBUST       CONTRIBUIÇÃO    FEDERAL              25,56      0,00     100%     0,00
+                       TOTAL                                           473.844.178,88    100,00     ---     35,86
+                                                                                                                                                              19
+
+
+
+
+                                                                                              GRÁFICO - IV
+
+
+                                                                       Variação Real da Arrecadação - 2002/2001
+
+                             16,00
+                                                                                                                                25 - ITR (-0,02)
+                                                                 1 - IRPJ (+14,28)               11 - OUTROS TRIB EST (+0,40)   26 - TAXAS FED (-0,02)
+                             14,00                               2 - CONTR ECON (+7,68)          12 - TAXAS MUN (+0,34)         27 - SISTEMA "S" (-0,16)
+                                                                 3 - CONTR PREV SOC (+4,80)      13 - CSSSP (+0,29)             28 - OUTR CONTR SOC (-0,31)
+                             12,00                               4 - CSLL (+2,69)                14 - SAL EDUC (+0,27)          29 - FGTS (-0,44)
+                                                                                                                                30 - IR FONTE (-1,08)
+Variação Real (R$ Bilhões)
+
+
+
+
+                                                                 5 - ICMS (+2,07)                15 - IPVA (+0,18)
+                                                                 6 - CPMF (+1,65)                16 - TAXAS ESTAD (+0,15)       31 - IPI (-1,33)
+                             10,00                               7 - COFINS (+1,47)              17 - ITCD (+0,15)              32 - II + IE (-1,91)
+                                                                 8 - PREV. ESTAD. (+0,66)        18 - IPTU (+0,15)
+                              8,00                               9 - ITBI (+0,47)                19 - ISS (+0,14)
+                                                                 10 - PIS/PASEP (+0,42)          20 - PREV. MUN (+0,14)
+                                                                                                 21 - IOF (+0,14)
+                              6,00
+                                                                                                 22 - IRPF (+0,04)
+                                                                                                 23 - OUTROS TRIB MUN (+0,01)
+                              4,00                                                               24 - IPMF (0,00)
+
+
+                              2,00
+
+                              0,00
+
+                             -2,00
+
+                             -4,00
+                                     1   2   3   4   5   6   7     8    9   10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32
+

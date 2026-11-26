@@ -1,0 +1,392 @@
+III
+      Mercado Financeiro e de Capitais
+
+
+
+      Taxas de Juros Reais e Expectativas de Mercado
+
+      A taxa Selic efetiva totalizou 8,2% em 2013 e a taxa Selic real acumulada no ano,
+      deflacionada pelo IPCA, atingiu 2,2%. A taxa de juros real ex-ante, calculada pelo
+      Banco Central para o prazo de um ano, a partir de pesquisa realizada junto a analistas
+      do setor privado, se deslocou de 1,5% a.a., ao final de 2012, para 4,1% a.a., ao final de
+      2013, evolução consistente com a trajetória da taxa básica de juros.
+
+
+                                                                                                   Gráfico 3.1
+                                                                                              Taxa over/Selic
+                              12
+
+                              11
+
+                              10
+       % a.a.
+
+
+
+
+                                     9
+
+                                     8
+
+                                     7
+
+                                     6
+                                         Jan          Fev          Mar          Abr         Mai       Jun        Jul      Ago     Set       Out      Nov          Dez
+
+                                                                                             2012                      2013
+
+
+
+
+                                                                                                  Gráfico 3.2
+                                                                         Taxa over/Selic x dólar x swap 360 dias
+                                         11,0                                                                                                              2,60
+                                         10,5
+         Taxa over/Selic/swap 360 dias
+
+
+
+
+                                                                                                                                                           2,40
+                                         10,0
+                                                                                                                                                                   Dólar (R$/US$)
+
+
+
+
+                                          9,5                                                                                                              2,20
+                   (% a.a.)
+
+
+
+
+                                          9,0
+                                                                                                                                                           2,00
+                                          8,5
+                                          8,0                                                                                                              1,80
+                                          7,5
+                                                                                                                                                           1,60
+                                          7,0
+                                          6,5                                                                                                            1,40
+                                                2.1         13.2         25.3         6.5          14.6       24.7     2.9       10.10     20.11     31.12
+
+                                                                         Selic                            Swap 360 dias                     Dólar
+
+
+
+
+                                                                                                                           III Mercado Financeiro e de Capitais         53
+No mercado de derivativos, as taxas de juros dos contratos de swap Depósito Interfinanceiro
+(DI) x pré de 360 dias e de 30 dias cresceram 3,44 p.p. e 3 p.p., respectivamente, no ano,
+atingindo, na ordem, 10,57% a.a. e 9,97% a.a. A taxa de juros over/Selic real acumulada
+em 12 meses, deflacionada pelo IPCA, iniciou trajetória ascendente em meados de
+2013, variando de 0,61% a.a., em junho, para 2,2% a.a., em dezembro.
+                                                           Gráfico 3.3
+                                           Curva de juros – Swap DI x pré
+             11,0
+             10,5
+             10,0
+              9,5
+              9,0
+ % a.a.
+
+
+
+
+              8,5
+              8,0
+              7,5
+              7,0
+              6,5
+                    30     60       90       120     150        180      210          240   270        300       330        360
+                                                         Prazo em dias
+                           1º trimestre              2º trimestre                3º trimestre                4º trimestre
+                                                       Gráfico 3.4
+                                   Taxa over/Selic acumulada em 12 meses
+             14
+
+             12
+
+             10
+
+             8
+% a.a.
+
+
+
+
+             6
+
+             4
+
+             2
+
+             0
+              Dez Mar Jun Set Dez Mar Jun Set Dez Mar Jun Set Dez Mar Jun Set Dez Mar Jun Set Dez
+              2008 2009           2010            2011            2012            2013
+                                           Nominal                                Real (IPCA)
+
+
+Mercado de capitais
+
+As ofertas públicas primárias de ações, debêntures e notas promissórias registradas na
+Comissão de Valores Mobiliários (CVM) totalizaram R$18,2 bilhões em 2013 (R$58,1
+                                                        Gráfico 3.5
+                                Mercado primário – Ofertas registradas na CVM
+             60
+                                   R$ 145 bilhões
+             50
+R$ bilhões
+
+
+
+
+             40
+
+             30
+
+             20
+
+             10
+
+              0
+                                          Ações                                             Debêntures
+                                         2010              2011                2012             2013
+  Fonte: CVM
+
+
+
+
+54           Boletim do Banco Central do Brasil – Relatório Anual 2013
+bilhões em 2012). O recuo anual refletiu, em especial, a redução de R$39,1 bilhões
+nas ofertas primárias de debêntures, que somaram R$10,9 bilhões. As emissões de
+debêntures e de ações corresponderam, na ordem, a 60,2% e 39,8% do total.
+
+O Índice Bovespa (Ibovespa) recuou 15,5% em 2013, fechando o ano em 51.507 pontos.
+O mercado acionário registrou volatilidade e tendência de queda no decorrer do ano,
+atingindo máxima de 63.312 pontos em janeiro e mínima de 45.044 pontos em julho.
+Avaliado em dólares, o Ibovespa recuou 26,3% em 2013, comparativamente a ganhos
+respectivos de 38,3% e 26,5% dos índices Nasdaq e Dow Jones.
+                                                                                       Gráfico 3.6
+                                                                                       Ibovespa
+                          65 000
+
+
+                          60 000
+
+
+                          55 000
+Pontos
+
+
+
+
+                          50 000
+
+
+                          45 000
+
+
+                          40 000
+                                   2.1             15.2              2.4          16.5             1.7          14.8        26.9         8.11         27.12
+                                  2013
+Fonte: Broadcast
+                                                                                       Gráfico 3.7
+                                                               Ibovespa x Dow Jones x Nasdaq – 2013
+                           140
+
+                           130
+ Índice Dez/2012 = 100
+
+
+
+
+                           120
+
+                           110
+
+                           100
+
+                            90
+
+                            80
+
+                            70
+
+                            60
+                                 Jan         Fev         Mar         Abr         Mai      Jun            Jul    Ago       Set      Out          Nov    Dez
+                                                           Ibovespa (US$)                          Dow Jones                    Nasdaq
+Fonte: Broadcast
+                                                                                       Gráfico 3.8
+                                                   Volume médio diário negociado na Bovespa – 2013
+                         10 000
+                          9 000
+                          8 000
+                          7 000
+                          6 000
+R$ milhões
+
+
+
+
+                          5 000
+                          4 000
+                          3 000
+                          2 000
+                          1 000
+                             0
+                                       Jan         Fev         Mar         Abr     Mai       Jun          Jul     Ago     Set      Out      Nov       Dez
+
+Fonte: Bovespa
+
+
+
+
+                                                                                                                  III Mercado Financeiro e de Capitais   55
+O valor de mercado das empresas listadas na Bovespa decresceu 4,4% em 2013,
+situando-se em R$2,4 trilhões ao final de dezembro (R$2,5 trilhões em igual período
+de 2012). O volume médio diário negociado cresceu 2,4% no ano, totalizando R$7,4
+bilhões em dezembro.
+                                                                       Gráfico 3.9
+                                                             Valor de mercado – 2013
+                2 600                                  Companhias abertas listadas na Bovespa
+
+                2 500
+
+
+                2 400
+R$ bilhões
+
+
+
+
+                2 300
+
+
+                2 200
+
+
+                2 100
+
+
+                2 000
+                          Jan      Fev                Mar    Abr      Mai      Jun             Jul      Ago      Set      Out     Nov      Dez
+  Fonte: Bovespa
+
+
+
+
+Aplicações financeiras
+
+O estoque consolidado das principais aplicações financeiras – fundos de investimento,
+depósitos a prazo e cadernetas de poupança – atingiu R$3,1 trilhões ao final de 2013
+                                                                         Gráfico 3.10
+                                                       Aplicações financeiras – Saldos – 2013
+
+
+                                                      FIF                                                     Depósitos a prazo
+                2 000                                                                         650
+
+                1 950                                                                         625
+                1 900
+                                                                                              600
+                                                                                 R$ bilhões
+   R$ bilhões
+
+
+
+
+                1 850
+
+                1 800                                                                         575
+
+                1 750                                                                         550
+                1 700
+                                                                                              525
+                1 650
+
+                1 600                                                                         500
+                        Jan Fev Mar Abr Mai Jun Jul Ago Set Out NovDez                               Jan Fev Mar Abr Mai Jun Jul Ago Set OutNovDez
+
+
+                                                                            Poupança
+                                                       600
+
+                                                       575
+
+                                                       550
+                                         R$ bilhões
+
+
+
+
+                                                       525
+
+                                                       500
+
+                                                       475
+
+                                                       450
+                                                             Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+
+
+
+
+56               Boletim do Banco Central do Brasil – Relatório Anual 2013
+(acréscimo anual de 6,8%). O saldo dos fundos de investimento, considerados fundos
+de renda fixa, multimercados, referenciados, de curto prazo e cambiais, aumentou 8,6%
+no ano, para R$1,9 trilhão, com captações líquidas de R$48 bilhões. A participação dos
+títulos públicos na carteira consolidada dos fundos de investimento decresceu 439 p.b.,
+para 40,3%, no ano. O saldo das cadernetas de poupança cresceu 20,5%, para R$597,9
+bilhões, com captação líquida de R$71 bilhões. Os depósitos a prazo somaram R$587,7
+bilhões, recuando 8,6% no ano, com resgates líquidos de R$100,3 bilhões.
+
+Os fundos de ações acumularam rentabilidade média de 1,5% em 2013, e seu patrimônio
+líquido consolidado totalizou R$213,5 bilhões em dezembro, elevando-se 3,5% em
+relação a igual período de 2012. O saldo dos fundos de investimento extramercado, que
+correspondem aos recursos da administração pública federal indireta, recuou 62,5%,
+para R$15,4 bilhões, no ano, registrando resgates líquidos de R$26,7 bilhões.
+
+
+                                                    Gráfico 3.11
+                    Rendimento dos principais ativos financeiros em 2013
+   %
+   20
+      15
+      10
+      5
+      0
+      -5
+  -10
+  -15
+  -20
+              FIF         Poupança     Fundo de ações        CDB         Ouro      Dólar comercial   Ibovespa
+
+
+Fontes: Banco Central do Brasil e Broadcast
+
+
+
+
+Quadro 3.1 – Rendimentos nominais das aplicações financeiras – 2013
+
+
+Discriminação           Jan    Fev    Mar     Abr    Mai    Jun    Jul   Ago    Set    Out    Nov    Dez    2013
+
+
+
+FIF                     0,56 -0,02 0,20 0,68 -0,15          -0,07 1,00   0,47   0,84 0,91 0,40 0,53              5,48
+Poupança                0,50 0,50 0,50 0,50 0,50             0,50 0,52   0,50   0,51 0,59 0,52 0,55              6,37
+Fundo de Ações         -0,99 0,59 0,04 1,31 -0,19           -5,79 2,10 -0,50    2,45 3,39 -0,71 0,06             1,47
+CDB                     0,56 0,46 0,52 0,57 0,56             0,57 0,68   0,67   0,67 0,77 0,68 0,75              7,73
+Ouro                   -2,28 -6,54 3,50 -8,21 -0,42         -6,55 9,73 11,24 -12,88 1,06 -2,63 -2,16        -17,35
+Dólar comercial        -2,70 -0,65 1,94 -0,60 6,50           3,93 3,37   3,59   -6,01 -1,23 5,55 0,76       14,64
+Ibovespa               -1,95 -3,91 -1,87 -0,78 -4,30 -11,31 1,64         3,68   4,65 3,66 -3,27 -1,86       -15,50
+
+Fontes: Banco Central do Brasil, CVM, Bovespa e BM&F
+
+
+
+
+                                                                          III Mercado Financeiro e de Capitais    57
+

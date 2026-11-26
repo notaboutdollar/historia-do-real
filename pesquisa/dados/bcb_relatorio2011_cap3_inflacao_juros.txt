@@ -1,0 +1,433 @@
+III
+      Mercado Financeiro e de Capitais
+
+
+
+      Taxas de juros reais e expectativas de mercado
+
+      A taxa Selic efetiva acumulada em 2011 atingiu 11,6%, e a taxa Selic real, considerado
+      o IPCA como deflator, 4,8%. A taxa de juros real ex-ante, calculada a partir da taxa Selic
+      e da expectativa de variação anual do IPCA, com base em pesquisa junto a analistas
+      do setor privado, recuou de 6,2%, ao final de 2010, para 4,2% a.a., no final de 2011.
+
+                                                                                          Gráfico 3.1
+                                                                                     Taxa over/Selic
+                              14
+
+                              13
+
+                              12
+
+                              11
+       % a.a.
+
+
+
+
+                              10
+
+                                         9
+
+                                         8
+
+                                         7
+                                             Jan         Fev      Mar       Abr    Mai      Jun         Jul          Ago      Set      Out       Nov         Dez
+
+                                                                                     2010                             2011
+
+
+                                                                                         Gráfico 3.2
+                                                                        Taxa over/Selic x dólar x swap 360 dias
+                                         13,0                                                                                                          2,4
+         Taxa over/Selic/swap 360 dias
+
+
+
+
+                                         12,5
+                                                                                                                                                       2,2
+                                         12,0
+                                                                                                                                                              Dólar (R$/US$)
+
+
+
+
+                                         11,5                                                                                                          2,0
+                   (% a.a.)
+
+
+
+
+                                         11,0                                                                                                          1,8
+                                         10,5
+                                                                                                                                                       1,6
+                                         10,0
+
+                                             9,5                                                                                                    1,4
+                                                   3.1         15.2       1.4     18.5        1.7             15.8         28.9     14.11      28.12
+
+
+                                                                        Selic                  Swap 360 dias                             Dólar
+
+
+
+      No mercado de derivativos, as taxas dos contratos de swap DI x pré de 360 dias repetiram,
+      no primeiro semestre de 2011, a trajetória crescente observada no ano anterior, atingindo
+
+
+
+
+                                                                                                                      III Mercado Financeiro e de Capitais         53
+12,65% a.a. em junho. Ao longo do segundo semestre, evidenciando a redução de
+125 p.b. na taxa Selic, os contratados passaram a registrar taxas mais reduzidas, encerrado
+o ano negociados a 10,04% a.a., patamar 199 p.b. inferior ao fechamento de 2010.
+
+
+                                                       Gráfico 3.3
+                                      Curva de juros – Swap DI x pré
+         13,0
+
+         12,5
+
+         12,0
+
+         11,5
+% a.a.
+
+
+
+
+         11,0
+
+         10,5
+
+         10,0
+
+          9,5
+                30     60       90      120      150        180      210     240     270    300       330        360
+                                                    Prazo em dias
+                       1º trimestre             2º trimestre               3º trimestre           4º trimestre
+
+
+                                                    Gráfico 3.4
+                               Taxa over/Selic acumulada em 12 meses
+         18
+
+         15
+
+         12
+% a.a.
+
+
+
+
+          9
+
+          6
+
+          3
+
+          0
+           Dez Mar Jun Set Dez Mar Jun Set Dez Mar Jun Set Dez Mar Jun Set Dez Mar Jun Set Dez
+           2006 2007           2008            2009            2010            2011
+
+                                       Nominal                                Real (IPCA)
+
+
+
+
+Mercado de capitais
+
+As ofertas primárias de ações, debêntures e notas promissórias registradas na Comissão
+de Valores Mobiliários (CVM) somaram R$16,7 bilhões em 2011. A retração anual de
+90% refletiu tanto a elevada base de comparação em 2010, decorrente da oferta pública
+de R$120,2 bilhões em ações pela Petrobras naquele ano, quanto a ausência de ofertas
+a partir de setembro de 2011, condicionada pelas incertezas no cenário internacional.
+Nesse contexto, as emissões primárias de ações somaram R$13,5 bilhões, e as ofertas
+públicas de debêntures, R$3,2 bilhões, ante R$145,2 bilhões e R$15,6 bilhões,
+respectivamente, em 2010.
+
+O Índice da Bolsa de Valores de São Paulo (Ibovespa) recuou 18,1% em 2011, atingindo
+56.754 pontos no último fechamento do ano, após registrar o patamar mais reduzido,
+
+
+
+54       Boletim do Banco Central do Brasil – Relatório Anual 2011
+48.668 pontos, em 8 de agosto. Avaliado em dólares, o Ibovespa desvalorizou 27,3%
+no ano, comparativamente a variações respectivas de -1,8% e 5,5% nos índices Nasdaq
+e Dow Jones.
+
+                                                                             Gráfico 3.5
+                                               Mercado primário – Ofertas registradas na CVM
+
+                          140
+
+                          120
+R$ bilhões
+
+
+                          100
+
+                          80
+
+                          60
+
+                          40
+
+                          20
+
+                           0
+                                               Ações                                     Debêntures                              Notas promissórias
+
+   Fonte: CVM
+                                                         2008                    2009                     2010                 2011
+
+
+
+
+                                                                                 Gráfico 3.6
+                                                                                 Ibovespa
+                           75 000
+
+                           70 000
+
+                           65 000
+ Pontos
+
+
+
+
+                           60 000
+
+                           55 000
+
+                           50 000
+
+                           45 000
+                                   3.1     7.2         16.3         20.4         27.5         4.7          8.8        13.9       19.10      25.11     30.12
+                                  2011
+Fonte: Broadcast
+
+
+
+                                                                                 Gráfico 3.7
+                                                       Ibovespa x Dow Jones x Nasdaq – 2011
+                           115
+                           110
+  Índice Dez/2010 = 100
+
+
+
+
+                           105
+                           100
+                            95
+                            90
+                            85
+                            80
+                            75
+                            70
+                            65
+                                 Jan     Fev      Mar         Abr          Mai          Jun         Jul      Ago         Set          Out    Nov       Dez
+
+                                                        Ibovespa (US$)                         Dow Jones                         Nasdaq
+Fonte: Broadcast
+
+
+
+O valor de mercado das empresas listadas na Bovespa decresceu 10,7% em 2011,
+situando-se em R$2,3 trilhões em dezembro, ante R$2,6 trilhões em igual período do
+
+
+
+                                                                                                                 III Mercado Financeiro e de Capitais    55
+ano anterior. O volume médio diário negociado correspondeu a R$6,4 bilhões, 0,4%
+superior ao registrado em 2010.
+
+                                                           Gráfico 3.8
+                               Volume médio diário negociado na Bovespa – 2011
+             8 000
+
+             7 000
+
+             6 000
+
+             5 000
+R$ milhões
+
+
+
+
+             4 000
+
+             3 000
+
+             2 000
+
+             1 000
+
+                0
+                      Jan     Fev      Mar      Abr     Mai      Jun      Jul   Ago   Set   Out   Nov    Dez
+
+Fonte: Bovespa
+
+
+
+
+                                                         Gráfico 3.9
+                                               Valor de mercado – 2011
+             2 800                       Companhias abertas listadas na Bovespa
+
+
+             2 600
+R$ bilhões
+
+
+
+
+             2 400
+
+
+             2 200
+
+
+             2 000
+
+
+             1 800
+                       Jan     Fev     Mar      Abr     Mai     Jun       Jul   Ago   Set   Out   Nov   Dez
+Fonte: Bovespa
+
+
+
+
+Aplicações financeiras
+
+O saldo consolidado dos fundos de investimento, dos depósitos a prazo e das cadernetas
+de poupança atingiu R$2,6 trilhões em dezembro de 2011, elevando-se 15,5% no
+ano. O saldo das quotas de fundos de investimento, considerados os fundos de renda
+fixa, multimercado, referenciados, de curto prazo e cambiais, cresceu 16,7% no ano,
+totalizando R$1,5 trilhão, com captação líquida de R$64,7 bilhões. A participação dos
+títulos públicos na carteira consolidada dos fundos atingiu 46,7% em dezembro de
+2011, ante 46,9% ao final de 2010.
+
+Os fundos de ações acumularam rentabilidade média negativa de 7,2% no ano e registraram
+retração de 5,7% em seu patrimônio líquido consolidado, que atingiu R$184,2 bilhões
+em dezembro de 2011. Os fundos extramercado, responsáveis pela aplicação de recursos
+
+
+
+56            Boletim do Banco Central do Brasil – Relatório Anual 2011
+de propriedade da administração federal indireta, somaram R$44,1 bilhões, elevando-se
+12,3% no ano e registrando captação líquida de R$288 milhões.
+
+                                                                       Gráfico 3.10
+                                                    Aplicações financeiras – Saldos – 2011
+
+
+                                                   FIF                                                      Depósitos a prazo
+
+              1 520                                                                         720
+
+              1 480                                                                         700
+
+
+
+
+                                                                               R$ bilhões
+ R$ bilhões
+
+
+
+
+              1 440
+                                                                                            680
+              1 400
+                                                                                            660
+              1 360
+                                                                                            640
+              1 320
+                                                                                            620
+              1 280
+
+              1 240                                                                         600
+                      Jan Fev Mar Abr Mai Jun Jul Ago Set Out NovDez                              Jan FevMar Abr Mai Jun Jul Ago Set OutNovDez
+
+
+                                                                           Poupança
+                                                    430
+
+                                                    420
+                                      R$ bilhões
+
+
+
+
+                                                    410
+
+                                                    400
+
+                                                    390
+
+                                                    380
+
+                                                    370
+                                                           Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+
+
+
+
+                                                                    Gráfico 3.11
+                             Rendimento dos principais ativos financeiros em 2011
+              %
+              20
+              15
+              10
+               5
+               0
+              -5
+         -10
+         -15
+         -20
+                       FIF         Poupança               Fundo de ações      CDB                    Ouro       Dólar comercial   Ibovespa
+
+
+Fontes: Banco Central do Brasil e Broadcast
+
+
+
+
+O saldo das cadernetas de poupança atingiu R$420 bilhões ao final de 2011, aumentando
+10,9% no ano e assinalando captação líquida de R$14,2 bilhões. A rentabilidade das contas
+com vencimento no primeiro dia do mês atingiu 7,5% a.a. no ano, 64 p.b. superior à
+observada em 2010. O saldo dos depósitos a prazo totalizou R$715,1 bilhões, registrando
+
+
+
+                                                                                                      III Mercado Financeiro e de Capitais   57
+elevação anual de 15,9% e captações líquidas de R$30 bilhões. A rentabilidade bruta
+média desses depósitos atingiu 10,6%, correspondendo a aproximadamente 91% da
+taxa Selic efetiva no ano.
+
+Quadro 3.1 – Rendimentos nominais das aplicações financeiras – 2011
+
+
+Discriminação          Jan   Fev    Mar    Abr    Mai     Jun      Jul   Ago   Set     Out     Nov    Dez    2011
+
+
+
+FIF                    0,67 0,94 1,11      0,59    0,58   0,32     0,72 1,26   0,68    0,25    0,07   0,21    7,65
+Poupança               0,57 0,55 0,62      0,54    0,66   0,61     0,62 0,71   0,60    0,56    0,61   0,63    7,54
+Fundo de Ações        -1,28 0,74 -0,49 -1,54 -1,58        -1,50 -2,24 -3,28    -2,80   4,98 -0,75     2,63   -7,17
+CDB                    0,81 0,78 0,85      0,78    0,94   0,89     0,88 0,97   0,85    0,81    0,77   0,82   10,63
+Ouro                  -9,39 5,52 0,00      1,40 -0,88     2,16     9,32 7,93   3,07    -4,49   8,77 -6,59    15,85
+Dólar comercial        0,72 -0,73 -1,96 -3,40      0,42   -1,19 -0,31 1,99 16,83       -8,95   7,25   3,58   12,90
+Ibovespa              -3,94 1,22 1,79 -3,58 -2,29         -3,43 -5,74 -3,96    -7,38 11,49 -2,51 -0,21 -18,11
+
+Fontes: Banco Central do Brasil, CVM, Bovespa e BM&F
+
+
+
+
+58     Boletim do Banco Central do Brasil – Relatório Anual 2011
+

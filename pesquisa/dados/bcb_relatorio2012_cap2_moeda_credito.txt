@@ -1,0 +1,771 @@
+II
+     Moeda e Crédito
+
+
+
+     Política monetária
+
+     A variação do IPCA atingiu 5,84% em 2011, situando-se no intervalo de 2,5% a 6,5%
+     estabelecido pelo Conselho Monetário Nacional (CMN), para o ano, no âmbito do regime
+     de metas de inflação. Vale enfatizar que inflação se situou no intervalo estipulado pelo
+     CMN pelo nono ano em sequência.
+
+     O Copom realizou oito reuniões em 2012, introduzindo cortes na taxa Selic nas sete
+     primeiras. Na reunião de janeiro, o Copom ponderou que o cenário prospectivo para
+     a inflação, desde sua última reunião, acumulava sinais favoráveis. Considerando,
+     ainda, que a desaceleração da economia brasileira no segundo semestre de 2011 havia
+     sido maior do que se antecipava e que eventos recentes indicavam postergação de
+     uma solução definitiva para a crise financeira europeia, naquele momento, o Copom
+     decidiu, por unanimidade, reduzir a taxa Selic de 11% para 10,5% a.a., sem viés.
+     Em março, o Copom ponderou que, desde a última reunião, o cenário central para a
+     inflação havia evoluído, em linhas gerais, conforme esperado pelo Comitê, que, dessa
+     forma, não detectava mudanças substantivas nas estimativas para o ajuste total das
+     condições monetárias subjacente a esse cenário. À vista disso, dando seguimento ao
+     processo de ajuste das condições monetárias, o Copom decidiu reduzir a taxa Selic para
+     9,75% a.a., sem viés.
+
+     Nas reuniões de abril e de maio, confirmada a desaceleração da economia brasileira no
+     segundo semestre de 2011, maior do que se antecipava, e constatado que a recuperação
+     se materializava de forma bastante gradual; que eventos recentes indicavam postergação
+     de uma solução definitiva para a crise financeira europeia; e que a taxa de inflação,
+     com o cenário central com que trabalha, se posicionava em torno da meta em 2012, o
+     Copom reduziu a taxa Selic para 9% a.a., em abril, e para 8,5% a.a.,em maio.
+
+     Na reunião de julho, considerando que a recuperação da atividade econômica doméstica
+     vinha se materializando de forma bastante gradual e que permaneciam limitados os
+     riscos para a trajetória da inflação, o Copom decidiu, por unanimidade, reduzir a taxa
+     Selic para 8,00% a.a., sem viés. Em agosto e em outubro, o Copom avaliou que o
+     cenário prospectivo para a inflação mantinha sinais favoráveis em prazos mais longos
+
+
+
+
+                                                                          II Moeda e Crédito   39
+e ressaltou que, no cenário central com que trabalhava, a inflação tendia a se deslocar
+na direção da trajetória de metas e, diante disso, introduziu cortes respectivos de 0,50
+p.p. e de 0,25 p.p. na taxa Selic, para, na ordem, 7,50% a.a. e 7,25% a.a.
+
+Na reunião de novembro, considerando o balanço de riscos para a inflação, a recuperação
+da atividade doméstica e a complexidade que envolvia o ambiente internacional, o
+Comitê entendeu que a estabilidade das condições monetárias por um período de
+tempo suficientemente prolongado constituía a estratégia mais adequada para garantir
+a convergência da inflação para a meta, ainda que de forma não linear. Diante disso, o
+Copom decidiu por unanimidade manter a taxa Selic em 7,25% a.a., sem viés.
+
+
+
+
+Agregados monetários
+
+A evolução dos agregados monetários em 2012 refletiu, em parte, o impacto do
+crescimento moderado da atividade econômica sobre a expansão das operações de
+crédito. Os agregados mais amplos refletiram, ainda, entre outros fatores, o expressivo
+ingresso de moeda estrangeira. Nesse cenário, a média dos saldos diários dos meios de
+
+                                                         Gráfico 2.1
+                              Meios de pagamento (M1) – Velocidade-renda1/
+    18
+
+    17
+
+    16
+
+    15
+
+    14
+
+    13
+
+    12
+      Mar             Jun       Set         Dez     Mar         Jun      Set         Dez    Mar         Jun     Set       Dez
+      2010                                          2011                                    2012
+1/ Definida como a razão entre o PIB acumulado de doze meses a valores correntes e o saldo médio do
+   agregado monetário.
+
+                                                           Gráfico 2.2
+                     Papel-moeda em poder do público a preço de dezembro de 2012,
+                                          dessazonalizado1/
+              135
+
+              130
+
+              125
+ R$ bilhões
+
+
+
+
+              120
+
+              115
+
+              110
+
+              105
+
+              100
+           Abr Jun Ago                Out    Dez   Fev    Abr   Jun    Ago     Out   Dez   Fev    Abr   Jun   Ago   Out   Dez
+          2010                                           2011                                    2012
+1/ Deflacionado pelo IPCA.
+
+
+
+
+40            Boletim do Banco Central do Brasil – Relatório Anual 2012
+pagamento, no conceito restrito (M1), atingiu R$313,1 bilhões ao final de dezembro,
+elevando-se 11,6% no ano. Ocorreram acréscimos de 12,9% no papel-moeda em poder
+do público e de 10,6% nos depósitos à vista. Considerados dados dessazonalizados
+e deflacionados pelo IPCA, o M1 cresceu 5,5% no ano. A velocidade renda do M1,
+definida como a relação entre o PIB a valores correntes e o saldo médio do agregado,
+situou-se, ao final do ano, em nível inferior ao de dezembro 2011.
+
+                                                                                                                                                                              Gráfico 2.3
+                                                                Depósitos à vista a preço de dezembro de 2012, dessazonalizados1/
+                                      170
+
+                                      165
+
+                                      160
+   R$ bilhões
+
+
+
+
+                                      155
+
+                                      150
+
+                                      145
+
+                                      140
+
+                                      135
+
+                                      130
+                                           Abr     Jun    Ago     Out    Dez     Fev     Abr       Jun                                             Ago                         Out     Dez    Fev     Abr   Jun     Ago   Out       Dez
+                                          2010                                          2011                                                                                                         2012
+  1/ Deflacionado pelo IPCA.
+
+
+
+
+                                                                                               Gráfico 2.4
+                                                                        Base monetária e meios de pagamento
+                                                                                       Média dos saldos diários
+                                                         Base monetária                                                                                                                 Meios de pagamento (M1)
+                                 240                                                                                                                                    320
+                                                                                                                                                                        280
+                                 200
+                                                                                                                                                                        240
+                                 160
+                                                                                                                                        R$ bilhões
+
+
+
+
+                                                                                                                                                                        200
+   R$ bilhões
+
+
+
+
+                                 120                                                                                                                                    160
+
+                                  80                                                                                                                                    120
+                                                                                                                                                                         80
+                                  40
+                                                                                                                                                                         40
+                                      0                                                                                                                                   0
+                                          Mar    Jun      Set   Dez     Mar    Jun      Set    Dez                                                                             Mar     Jun     Set    Dez   Mar     Jun       Set   Dez
+                                          2011                          2012                                                                                                   2011                         2012
+                                                                                                                                                                                     Depósitos à vista
+                                  Papel-moeda emitido                   Reservas bancárias                                                                                           Papel-moeda em poder do público
+
+
+
+                                                       Base monetária                                                                                                                 Meios de pagamento (M1)
+                                25                                                             25
+                                                                                                    Variações percentuais em 12 meses
+
+
+
+
+                                                                                                                                                                        25                                                          25
+                                                                                                                                                                                                                                         Variações percentuais em 12 meses
+Variações percentuais mensais
+
+
+
+
+                                                                                                                                        Variações percentuais mensais
+
+
+
+
+                                20                                                                                                                                      20
+                                                                                               20                                                                                                                                   20
+                                15                                                                                                                                      15
+                                10                                                             15                                                                                                                                   15
+                                                                                                                                                                        10
+                                 5                                                             10                                                                        5                                                          10
+                                 0                                                                                                                                       0
+                                                                                               5                                                                                                                                    5
+                                 -5                                                                                                                                      -5
+                                -10                                                          0                                                                          -10                                                        0
+                                  Mar        Jun    Set     Dez   Mar      Jun    Set     Dez                                                                             Mar        Jun     Set    Dez   Mar     Jun   Set     Dez
+                                  2011                            2012                                                                                                    2011                            2012
+
+                                                          Variações mensais                                                                                                             Variações acumuladas em 12 meses
+
+
+
+
+                                                                                                                                                                                                             II Moeda e Crédito 41
+O saldo médio diário da base monetária restrita atingiu R$230,9 bilhões em dezembro.
+O aumento anual de 12,1% decorreu de elevações de 12,6% no papel-moeda emitido
+e de 10,1% nas reservas bancárias.
+
+A base monetária, considerados saldos de final de período, totalizou R$233,4 bilhões no
+final de 2012, elevando-se R$19,1 bilhões em relação a igual período do ano anterior.
+Ressalte-se o impacto expansionista de R$121,6 bilhões das liberações de recolhimentos
+compulsórios, decorrente, em especial, do aumento, de 36% para 50%, do limite de
+dedução dos recolhimentos sobre recursos a prazo; da limitação da remuneração dos
+valores recolhidos; e das flexibilizações das exigibilidades adicionais sobre recursos à
+vista e a prazo, cujas alíquotas foram reduzidas de 12% para zero e de 12% para 11%,
+respectivamente. As compras líquidas de divisas realizadas pelo Banco Central no
+mercado interbancário de câmbio e os resgates líquidos de títulos do Tesouro Nacional
+resultaram em expansões respectivas de R$25,9 bilhões e R$5,7 bilhões. Em sentido
+oposto, a movimentação na conta única do Tesouro Nacional foi contracionista em
+R$121,6 bilhões.
+
+A base monetária ampliada, que compreende a base restrita, os depósitos compulsórios
+em espécie e os títulos públicos federais fora do Banco Central registrados no Sistema
+Especial de Liquidação e de Custódia (Selic), somou R$2,9 trilhões ao final de dezembro,
+elevando-se 7,9% no ano.
+
+O M2 registrou crescimento de 9,1% no ano, ante 18,7% em 2011. O saldo dos títulos
+privados, refletindo resgates líquidos de R$125,3 bilhões nos depósitos a prazo, aumentou
+3,4%, enquanto os depósitos de poupança cresceram 18,1%, registrando captações
+líquidas de R$49,7 bilhões.
+
+O agregado M3 elevou-se 16,1% no ano, impulsionado pela expansão de 20,7% no
+saldo das quotas de fundos de investimento, cujas captações líquidas somaram R$96,1
+bilhões. O M4, que corresponde ao M3, acrescido dos títulos públicos de detentores
+não financeiros, cresceu 15,6% no ano, atingindo R$4,1 trilhões.
+
+O Banco Central, objetivando ajustar as condições de liquidez do sistema bancário,
+promoveu, em 2012, alterações nas regras para os recolhimentos compulsórios. A
+Circular nº 3.573, de 23 de janeiro de 2012, facultou às instituições financeiras a
+dedução de até 5% da exigibilidade do recolhimento sobre recursos à vista mediante
+a contratação de determinadas linhas de crédito rural, a vigorar de janeiro de 2012 até
+o final de junho de 2013.
+
+Editada em 10 de fevereiro de 2012, a Circular nº 3.576 estabeleceu cronograma de
+limitação da remuneração do compulsório sobre recursos a prazo recolhido ao Banco
+Central, além de alterar as faixas de redução para o recolhimento compulsório sobre
+recursos a prazo e para a exigibilidade adicional sobre depósitos, considerando para
+
+
+
+42   Boletim do Banco Central do Brasil – Relatório Anual 2012
+Quadro 2.1 – Alíquotas de recolhimento sobre encaixes obrigatórios
+Em percentual
+Período      Rec.a        Dep. a Dep. de poupança1/           Oper. Recursos DI Pos. vendida             FIF        FIF       FIF
+                     1/       1/
+             vista        prazo       Rural     Demais         de           de Soc. de    de câmbio c. prazo30 dias60 dias
+                2/
+                                              modalidades crédito Arrend. Merc.
+
+
+2000 Mar             55           0      15              15             0           -             -             0         0         0
+       Jun           45       "          "               "          "               -             -         "         "         "
+
+
+2001 Set             "        10         "               "          "               -             -         "         "         "
+
+
+2002 Jun             "        15         "               "          "               -             -         "         "         "
+       Jul           "        "          20              20         "               -             -         "         "         "
+
+
+2003 Fev             60       "          "               "          "               -             -         "         "         "
+       Ago           45       "          "               "          "               -             -         "         "         "
+
+
+                                                                                     3/
+2008 Mai             "        "          "               "          "               5             -         "         "         "
+                                                                                     3/
+       Jul           "        "          "               "          "              10             -         "         "         "
+                                                                                     3/
+       Set           "        "          "               "          "              15             -         "         "         "
+       Out           42       "          "               "          "               "             -         "         "         "
+       Nov           "        "         15               "          "               "             -         "         "         "
+
+
+                                                                                     4/
+2009 Jan             "        "          "               "          "               0             -         "         "         "
+       Set           "      13,5         "               "          "               "             -         "         "         "
+
+
+2010 Mar             "       15          "               "          "               "             -         "         "         "
+       Jun       43           "         16               "          "               "             -         "         "         "
+       Dez           "       20          "               "          "               "             -         "         "         "
+
+
+                                                                                                   5/
+2011 Abr             "        "          "               "          "               "           60          "         "         "
+       Jun           "        "         17               "          "               "             "         "         "         "
+                                                                                                   6/
+       Jul           "        "          "               "          "               "           60          "         "         "
+
+
+2012 Jul         44           "          "               "          "               "             "         "         "         "
+
+1/ A partir de agosto/2002, começou a vigorar recolhimento adicional sobre os recursos a vista (3%), depósitos a prazo (3%)
+   e depósitos de poupança (5%). A partir de outubro/2002, as alíquotas dos recolhimentos adicionais sobre os recursos a
+   vista, depósitos a prazo e depósitos de poupança passaram para 8%, 8% e 10%, respectivamente. Em outubro de 2008,
+   as alíquotas dos recolhimentos adicionais sobre recursos à vista e depósitos a prazo passaram para 5%.
+   A partir de janeiro/2009, a alíquota adicional sobre os recursos a prazo passou para 4%. Em março/2010, as alíquotas
+   dos recolhimentos adicionais sobre recursos à vista e depósitos a prazo elevaram-se para 8%. E, em dezembro/2010,
+   as alíquotas dos recolhimentos adicionais sobre recursos à vista e depósitos a prazo subiram para 12%. Em julho/2012
+   a alíquota do recolhimento adicional sobre recursos à vista passou para 6%. Em setembro/2012 alíquota do adicional
+   sobre recursos à vista foi reduzida para zero. Em outubro/2012 a alíquota do recolhimento adicional sobre depósitos
+   a prazo passou para 11%.
+2/ A partir de julho/1995, a incidência do compulsório refere-se exclusivamente à média aritmética dos saldos diários de
+   cada período de cálculo.
+3/ Inclui, também, 100% da variação, se positiva, da base de cálculo definida em 31 de janeiro de 2008.
+4/ Os DI captados de sociedades de arrendamento mercantil foram incluídos na base de cálculo da exigibilidade de
+   recolhimento compulsório sobre depósitos a prazo.
+5/ Sobre a soma das posições vendidas (saldo diário) menos as posições compradas deduzidas do menor valor entre
+   US$3 bilhões e o nivel I do Patrimônio de Referência.
+6/ Sobre a soma das posições vendidas (média móvel de cinco dias consecutivos) menos as posições compradas deduzidas
+   do menor valor entre US$1 bilhão e o nivel I do Patrimônio de Referência.
+
+
+
+
+                                                                                                        II Moeda e Crédito 43
+efeito de dedução, diferentes classes de Patrimônio de Referência, nível I. A Circular
+nº 3.594, de 21 de maio de 2012, possibilitou às instituições financeiras deduzirem
+dos recolhimentos compulsórios sobre recursos a prazo, os saldos de financiamentos
+e arrendamentos mercantis de automóveis e veículos comerciais leves, contratados a
+partir de 22 de maio de 2012.
+                                                    Gráfico 2.5
+                           Haveres financeiros – em percentual do PIB1/
+          M2                                                                                        M3 e M4
+     42                                                                                                       105
+                                                                                                              100
+     40
+                                                                                                              95
+     38
+                                                                                                              90
+%                                                                                                                   %
+     36                                                                                                       85
+                                                                                                              80
+     34
+                                                                                                              75
+     32
+                                                                                                              70
+     30                                                                                               65
+       Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+      2011                                            2012
+                                M2                           M3                           M4
+1/ Refere-se a estimativa do PIB dos 12 últimos meses encerrados no mês de referência.
+
+
+
+
+Quadro 2.2 – Haveres financeiros
+Saldos em final de período                                                                               R$ bilhões
+Período                                                                         M1       M2        M3         M4
+
+
+2011 Jan                                                                        257,4    1 348,0   2 554,4    3 044,8
+       Fev                                                                      254,5    1 367,5   2 607,9    3 108,0
+       Mar                                                                      251,8    1 393,9   2 643,3    3 141,2
+       Abr                                                                      248,3    1 401,8   2 660,1    3 166,8
+       Mai                                                                      249,6    1 427,2   2 698,5    3 211,6
+       Jun                                                                      253,8    1 454,0   2 732,7    3 246,2
+       Jul                                                                      252,6    1 474,6   2 783,4    3 281,3
+       Ago                                                                      248,4    1 500,8   2 837,6    3 345,9
+       Set                                                                      255,0    1 531,1   2 880,2    3 381,7
+       Out                                                                      252,8    1 538,0   2 903,5    3 417,9
+       Nov                                                                      261,2    1 569,0   2 948,9    3 460,8
+       Dez                                                                      285,4    1 617,5   3 030,3    3 550,2
+
+2012 Jan                                                                        259,8    1 591,8   3 085,6    3 599,6
+       Fev                                                                      256,9    1 599,6   3 121,9    3 645,1
+       Mar                                                                      257,5    1 614,3   3 187,2    3 719,4
+       Abr                                                                      258,8    1 610,9   3 220,2    3 752,0
+       Mai                                                                      259,5    1 637,1   3 254,9    3 805,7
+       Jun                                                                      265,3    1 660,3   3 292,4    3 839,1
+       Jul                                                                      265,5    1 668,5   3 344,3    3 888,4
+       Ago                                                                      267,2    1 685,5   3 394,8    3 945,3
+       Set                                                                      274,8    1 702,3   3 421,9    3 975,6
+       Out                                                                      273,3    1 707,1   3 466,6    4 045,9
+       Nov                                                                      287,6    1 724,1   3 504,4    4 069,0
+       Dez                                                                      324,5    1 763,9   3 518,2    4 103,2
+
+
+
+
+44   Boletim do Banco Central do Brasil – Relatório Anual 2012
+A Circular nº 3.603, de 28 de junho de 2012, reduziu de 12% para 6% a alíquota da
+exigibilidade adicional sobre recursos à vista. Na mesma data, o Conselho Monetário
+Nacional (CMN), por intermédio da Resolução nº 4.096, elevou de 28% para 34%
+o percentual do direcionamento de recursos à vista para as operações de crédito
+rural.
+
+Editada em 14 de setembro de 2012, a Circular nº 3.609 reduziu as alíquotas das
+exigibilidades adicionais sobre recursos à vista e a prazo de 6% para zero e de 12% para
+11%, respectivamente. Adicionalmente, elevou de 36% para 50% o limite de dedução
+do compulsório sobre recursos a prazo e limitou a remuneração dos valores recolhidos.
+O saldo das operações para financiamento e arrendamento mercantil de motocicletas,
+contratadas a partir da data de publicação dessa circular, foi incluído no rol de deduções
+nos termos do artigo 11 da Circular, nº 3.569. As aquisições de operações de crédito e
+de Letras Financeiras passaram a ser computadas, para efeito de dedução, com fator
+de multiplicação igual a 1,2.
+
+A Circular nº 3.622, de 27 de dezembro de 2012, permitiu a dedução, dos recolhimentos
+compulsórios sobre recursos à vista, do saldo dos financiamentos de ônibus e caminhões
+concedidos de acordo com os termos da Resolução nº 4.170, de 20 de dezembro de
+2012. A dedução foi limitada a 20% da exigibilidade, produzindo efeitos a partir da
+segunda quinzena de janeiro de 2013.
+
+Além das alterações nas regras dos recolhimentos compulsórios, o CMN, por intermédio
+da Resolução nº 4.115, de 26 de julho de 2.012, alterou e consolidou as normas referentes
+à captação de Depósitos a Prazo com Garantia Especial (DPGE) do Fundo Garantidor
+de Créditos (FGC). A medida introduziu a possibilidade de captação desses depósitos
+com alienação fiduciária de recebíveis de operações de crédito e de arrendamento
+mercantil, originadas pela instituição emitente em favor do FGC.
+
+
+
+
+Operações de crédito do sistema financeiro
+
+A expansão das operações de crédito seguiu mostrando moderação em 2012, movimento
+consistente com a trajetória de convergência do ritmo de crescimento para taxas
+sustentáveis no longo prazo. O mercado de crédito registrou expressiva redução das
+taxas de juros, que atingiram mínimas históricas, favorecendo a redução do grau de
+comprometimento de renda das famílias e a contenção, a partir de meados do ano, dos
+índices de inadimplência.
+
+Nesse contexto, as operações de crédito do sistema financeiro, consideradas operações
+com recursos livres e direcionados, totalizaram R$2.368 bilhões ao final de 2012,
+elevando-se 16,4% no ano, ante aumentos anuais respectivos de 18,8% e 20,6% nos
+
+
+
+                                                                       II Moeda e Crédito 45
+dois anos anteriores7. A relação entre o volume total de crédito e o PIB atingiu 53,8%,
+ante 49,1% em 2011 e 45,4% em 2010. Os saldos totais dos créditos destinados às
+pessoas jurídicas e às pessoas físicas somaram, na ordem, R$1.292 bilhões e R$1.076
+bilhões, registrando aumentos anuais respectivos de 16,1% e 16,8%.
+
+Quadro 2.3 – Evolução do crédito
+                                                                                                  R$ bilhões
+Discriminação                                        2010           2011      2012        Variação %
+                                                                                        2011        2012
+
+Total                                                 1 712,7       2 034,0   2 368,4      18,8        16,4
+Pessoas jurídicas                                       936,3       1 112,9   1 292,5      18,9        16,1
+ Recursos livres                                        502,6         603,8     706,5      20,1        17,0
+ Direcionados                                           433,7         509,1     586,0      17,4        15,1
+Pessoas físicas                                         776,4         921,1   1 075,9      18,6        16,8
+ Recursos livres                                        555,2         628,4     692,7      13,2        10,2
+ Direcionados                                           221,2         292,7     383,2      32,3        30,9
+
+
+Participação %:
+   Total/PIB                                             45,4          49,1      53,8
+   Pessoas jurídicas/PIB                                 24,8          26,9      29,4
+   Pessoas físicas/PIB                                   20,6          22,2      24,4
+   Recursos livres/PIB                                   28,1          29,7      31,7
+   Recursos direcionados/PIB                             17,4          19,4      22,0
+
+
+
+
+As operações de crédito concedidas pelos bancos públicos somaram R$1.134 bilhões
+em dezembro, aumentando 27,9% no ano e passando a representar 47,9% da carteira
+total do sistema financeiro, ante 43,6% em 2011. Os empréstimos realizados pelas
+instituições privadas nacionais e estrangeiras cresceram, na ordem, 6,8% e 9,4%, com
+participações relativas de 35,8% e 16,3%, ante 39,0% e 17,4%, respectivamente, no
+ano anterior.
+
+O crédito ao setor privado atingiu R$2.249 bilhões ao final de 2012, aumentando 15,2%
+no ano e passando a representar 95% do crédito do sistema financeiro. Os empréstimos
+contratados pela indústria cresceram 10,5%, para R$462 bilhões, destacando-se os
+destinados às atividades energia, agroindústria e extração mineral. As contratações do
+comércio somaram R$227 bilhões, elevando-se 9,1% no ano, com ênfase nos segmentos
+automóveis, supermercados e máquinas e equipamentos. As operações com o setor de
+outros serviços atingiram R$385 bilhões, acréscimo anual de 19,8%, ressaltando-se as
+contratações dos ramos de energia, transportes e telecomunicações.
+
+
+7/		 As estatísticas de crédito produzidas e divulgadas pelo Banco Central do Brasil foram aperfeiçoadas e
+     ampliadas, possibilitando análise mais abrangente, detalhada e uniforme das modalidades, sobretudo
+     no que diz respeito aos financiamentos com recursos direcionados e a modalidades que se tornaram
+     mais expressivas nos últimos anos, tais como os financiamentos imobiliários e o crédito consignado.
+     Informações adicionais estão disponíveis na nota metodológica “Nova estrutura de dados de crédito”
+     (http://www.bcb.gov.br/ftp/infecon/notaempr.pdf ) e no boxe de mesmo nome, publicado no Relatório
+     de Inflação de março de 2013.
+
+
+
+
+46      Boletim do Banco Central do Brasil – Relatório Anual 2012
+                                                   Gráfico 2.6
+      Direcionamento do crédito para atividades econômicas – Sistema Financeiro
+Composição %
+ 40
+
+ 35                                                                                    31,5
+                                                                                               29,9
+ 30
+
+ 25
+                       20,6
+                              19,5
+ 20                                                                                                       15,8 16,3
+ 15                                         12,6
+                                     10,9                               10,2    9,6
+ 10                                                   6,9      7,1
+              5,0
+       4,0
+  5
+
+  0
+       Setor público   Indústria      Habitação             Rural           Comércio          PF        Outros serviços
+
+                                            2011                     2012
+
+
+Os financiamentos imobiliários, mantendo o dinamismo registrado em anos recentes,
+elevaram-se 34,6% no ano, para R$298 bilhões, correspondendo a 6,8% do PIB, ante
+5,3% do PIB em 2011. Os contratos regulamentados pelo Sistema Financeiro da Habitação
+(SFH) representaram 82% do total e aqueles pactuados taxas de juros livres, 18%. As
+operações realizadas com recursos da caderneta de poupança somaram R$76 bilhões,
+aumento anual de 1,8%, e corresponderam a 423 mil unidades financiadas.
+
+Os créditos destinados ao setor rural expandiram-se 18,8% no ano, somando R$168
+bilhões em dezembro, com ênfase nos acréscimos respectivos de 22,3% e 21,5% nas
+contratações relativas a investimento e custeio agrícolas da safra 2012/2013.
+
+Os créditos ao setor público somaram R$119 bilhões ao final de 2012. O acréscimo anual
+de 45,4% decorreu de elevações na esfera do governo federal, 52,8%, destacando-se
+financiamentos destinados aos setores de petróleo e gás, e dos estados e municípios, 37,8%,
+com ênfase nos desembolsos aos setores infraestrutura urbana e energia elétrica.
+
+O saldo dos empréstimos com recursos livres somou R$1.399 bilhões (31,7% do PIB),
+em dezembro, elevando-se 13,6% no ano e passando a representar 59,1% do total de
+crédito do sistema financeiro, ante 60,6% em 2011. A carteiras de pessoas jurídicas cresceu
+17%, para R$706 bilhões, destacando-se os aumentos nas modalidades capital de giro,
+adiantamentos sobre contratos de câmbio (ACC) e repasses externos. Os empréstimos a
+pessoas físicas, estimulados pelo dinamismo das modalidades crédito consignado, cartão
+de crédito à vista e aquisição de veículos, cresceram 10,2%, para R$693 bilhões.
+
+Os financiamentos com recursos direcionados totalizaram R$969 bilhões (22% do
+PIB) em 2012, elevando-se 20,9% no ano e representando 40,9% do crédito do
+sistema financeiro. Os empréstimos a pessoas jurídicas, com participação de 60,5%
+no segmento, cresceram 15,1% no ano, destacando-se os financiamentos para capital
+de giro e investimento com recursos do BNDES e a modalidade crédito imobiliário,
+concentrada em financiamentos para a construção de unidades habitacionais. As
+operações com pessoas físicas cresceram 30,9%, para R$383 bilhões, ressaltando-se
+o dinamismo das modalidades crédito imobiliário e rural.
+
+                                                                                                   II Moeda e Crédito 47
+Quadro 2.4 – Crédito concedido a pessoas jurídicas
+                                                                                            R$ bilhões
+Discriminação                                                    2010    2011    2012     Variação %
+                                                                                         2011    2012
+
+Recursos livres                                                  502,6   603,8   706,5    20,1    17,0
+ Capital de giro                                                 264,4   310,1   366,4    17,3    18,2
+ Conta garantida                                                  36,5    43,7    43,1    19,6     -1,3
+ ACC                                                              29,4    39,7    45,9    35,1    15,8
+ Financiamentos a exportadores                                    15,9    28,0    36,9    76,1    31,5
+ Demais                                                          156,5   182,3   214,2    16,5    17,5
+Recursos direcionados                                            433,7   509,1   586,0    17,4    15,1
+ BNDES                                                           333,4   393,4   446,7    18,0    13,6
+ Imobiliário                                                      22,4    32,2    42,9    43,5    33,4
+ Rural                                                            37,8    43,3    48,8    14,5    12,6
+ Demais                                                           40,0    40,2    47,6     0,5    18,3
+
+
+Quadro 2.5 – Crédito concedido a pessoas físicas
+                                                                                            R$ bilhões
+Discriminação                                                    2010    2011    2012    Variação %
+                                                                                         2011    2012
+
+Recursos livres                                                  555,2   628,4   692,7    13,2    10,2
+ Crédito pessoal                                                 201,6   238,9   279,1    18,5    16,9
+     Do qual: consignado                                         136,3   159,3   188,9    16,9    18,5
+ Aquisição de veículos                                           140,3   177,7   193,2    26,6     8,8
+ Cartão de crédito                                               100,1   114,0   126,5    13,9    11,0
+ Cheque especial                                                  16,3    17,6    18,3     8,2     4,0
+ Demais                                                           96,9    80,2    75,6   -17,2    -5,8
+Recursos direcionados                                            221,2   292,7   383,2    32,3    30,9
+ BNDES                                                            22,3    24,8    29,2    11,1    17,8
+ Imobiliário                                                     131,3   189,4   255,4    44,2    34,8
+ Rural                                                            61,4    72,6    90,7    18,3    24,8
+ Demais                                                            6,2     5,9     8,0    -4,6    36,1
+
+
+
+
+Taxas de juros e inadimplência
+
+A taxa média de juros das operações de crédito, em trajetória declinante desde março,
+recuou 4,8 p.p. no ano, situando-se em 18,0% a.a. em dezembro. Ocorreram retrações
+respectivas de 5,8 p.p. e 2,3 p.p. nos segmentos de recursos livres e direcionados, nos
+quais a taxa média atingiu, na ordem, 25,3% a.a. e 7%. a.a.
+
+A taxa média de juros nas operações com pessoas físicas atingiu 24,3% a.a. em dezembro.
+O decréscimo anual de 5,7 p.p. no ano refletiu os recuos respectivos de 5,8 p.p. e 1,8
+p.p. nos segmentos de recursos livres e de recursos direcionados, que registraram, na
+ordem, taxas médias de 33,9% a.a. e 6,8% a.a. No âmbito das operações com recursos
+
+
+
+
+48   Boletim do Banco Central do Brasil – Relatório Anual 2012
+livres, destacaram-se as reduções nas modalidades cheque especial, 31,6 p.p.; crédito
+renegociado, 13,7 p.p.; e crédito pessoal, 5,5 p.p., enquanto no segmento de recursos
+direcionados sobressaíram os recuos respectivos de 3,1 p.p., 2,6 p.p. e 2,2 p.p. nos
+financiamentos para investimentos com recursos do BNDES, e nas modalidades
+microcrédito e crédito imobiliário.
+                                               Gráfico 2.7
+                    Taxas de juros das operações de crédito – Pessoa física
+ Recursos livres e Total                                                                   Recursos direcionados
+        (% a.a)                                                                                   (% a.a)
+
+       52                                                                                                      10
+       48
+                                                                                                               9
+       44
+                                                                                                               8
+       40
+       36                                                                                                      7
+       32
+                                                                                                               6
+       28
+                                                                                                               5
+       24
+       20                                                                                                      4
+        Mar            Jun           Set      Dez                 Mar       Jun            Set           Dez
+        2011                                                      2012
+                           Recursos livres             Total             Recursos direcionados
+
+
+                                                   Gráfico 2.8
+                    Taxas de juros das operações de crédito – Pessoa jurídica
+ Recursos livres e Total
+                                                                                           Recursos direcionados
+ (% a.a)
+                                                                                                          (% a.a)
+  32                                                                                                        11,0
+  30
+  28
+  26
+                                                                                                              9,0
+  24
+  22
+  20
+                                                                                                              7,0
+  18
+  16
+  14
+  12                                                                                                          5,0
+    Mar             Jun            Set       Dez                Mar       Jun            Set            Dez
+    2011                                                        2012
+                      Recursos livres                   Total                   Recursos direcionados
+
+
+Os empréstimos a pessoas jurídicas registraram taxa média de juros de 13,3% a.a. em
+dezembro. A redução de 4,1 p.p. em relação a igual período de 2011 resultou de recuos
+respectivos de 5,3 p.p. e 2,5 p.p. nas operações envolvendo recursos livres e recursos
+direcionados, nas quais a taxa média atingiu 18% a.a. e 7,2% a.a., em dezembro de 2012.
+No segmento de recursos livres, destacaram-se as retrações respectivas de 5,1 p.p., 8,2
+p.p. e 2,8 p.p. nas modalidades capital de giro, desconto de duplicatas e conta garantida,
+e no relativo a recursos direcionados, os decréscimos nas modalidades capital de giro,
+4,3 p.p., e financiamentos para investimento com recursos do BNDES, 2,7 p.p.
+
+O spread bancário atingiu 11,5 p.p. em dezembro. A redução anual de 2,8 p.p. resultou
+de recuos respectivos de 3,3 p.p. e 2,2 p.p. nos segmentos de pessoas físicas e de pessoas
+jurídicas, que registraram percentuais respectivos de 17,7 p.p. e 7 p.p. Os spreads
+relativos às operações com recursos livres e direcionados atingiram, na ordem, 17,6
+p.p. e 2,4 p.p.
+
+
+
+                                                                                         II Moeda e Crédito 49
+                                                        Gráfico 2.9
+                               Spread bancário das operações de crédito
+ Pessoa jurídica                                                                                   Pessoa física e Total
+ (p.p)                                                                                                             (p.p)
+    18                                                                                                                 25
+
+     16                                                                                                                23
+
+                                                                                                                       21
+     14
+                                                                                                                       19
+     12
+                                                                                                                       17
+     10
+                                                                                                                       15
+      8                                                                                                                13
+
+     6                                                                                                                 11
+     Mar/11             Jun              Set            Dez            Mar/12           Jun        Set           Dez
+
+                                       PJ                   PF                  Total
+
+
+
+
+A taxa de inadimplência do sistema financeiro, consideradas operações com atraso
+superior a noventa dias, situou-se em 3,7% em dezembro, menor nível no ano, mas 0,1
+p.p. superior ao de igual mês de 2011. A taxa atingiu 5,6% nas operações com recursos
+livres e 1% naquelas envolvendo recursos direcionados.
+
+                                               Gráfico 2.10
+     %                           Inadimplência das operações de crédito1/
+ 6
+
+ 5
+
+ 4
+
+ 3
+
+ 2
+
+ 1
+  Mar               Jun               Set             Dez              Mar              Jun        Set            Dez
+  2011                                                                 2012
+                                         Total                        PJ                      PF
+ 1/ Percentual da carteira com atraso superior a 90 dias.
+
+
+
+
+A inadimplência relativa aos empréstimos a pessoas físicas recuou 0,1 p.p. no ano,
+para 5,6%, representando a inadimplência de 8% das operações com recursos livres
+e de 1,9% daquelas com recursos direcionados. Ressalte-se que a inadimplência nos
+financiamentos de veículos, após registrar trajetória crescente a partir de início de 2011,
+recuou 0,8 p.p. no segundo semestre, situando-se em 6,4%.
+
+Os atrasos nas operações envolvendo pessoas jurídicas representaram 2,2% dos
+empréstimos no segmento, elevando-se 0,1 p.p. em relação a dezembro de 2011. A
+inadimplência atingiu 3,7% no segmento de recursos livres e 0,5% no crédito direcionado,
+destacando-se as variações nas modalidades capital de giro, 0,3 p.p.; conta garantida,
+0,2 p.p.; financiamentos com recursos do BNDES, 0,1 p.p.; crédito rural, -0,4 p.p.; e
+financiamentos imobiliários, -0,1 p.p.
+
+
+
+50    Boletim do Banco Central do Brasil – Relatório Anual 2012
+

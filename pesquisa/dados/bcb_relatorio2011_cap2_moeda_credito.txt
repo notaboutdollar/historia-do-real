@@ -1,0 +1,815 @@
+II
+     Moeda e Crédito
+
+
+
+     Política monetária
+
+     O IPCA aumentou 6,50% em 2011, variação consistente com o intervalo de 2,50% a
+     6,50% estabelecido pelo CMN, para o ano, no âmbito do regime de metas inflacionárias.
+     Ressalte-se que esse foi o oitavo ano consecutivo em que a inflação se situou no intervalo
+     estipulado pelo CMN.
+
+     O Comitê de Política Monetária (Copom) realizou oito reuniões ordinárias no ano,
+     conforme calendário pré-estabelecido. Nas cinco primeiras reuniões, avaliando que os
+     riscos para consolidação de um cenário inflacionário benigno derivavam, no âmbito
+     externo, de elevação nos preços das commodities e, internamente, do descompasso
+     entre o crescimento da absorção doméstica e o da capacidade de expansão da oferta, o
+     Copom promoveu cinco elevações consecutivas, totalizando 175 p.b., na taxa básica
+     de juros, fixada em 12,50% a.a., em julho.
+
+     Nas reuniões realizadas em agosto, outubro e novembro, o Copom avaliou que o impacto
+     sobre a inflação dos choques de oferta registrados na primeira metade do ano e que os
+     riscos derivados da persistência do descompasso entre as taxas de crescimento da oferta
+     e da demanda passavam a ocorrer em intensidade decrescente. Nesse ambiente, em
+     que se verificavam recuos no nível de utilização da capacidade instalada e substancial
+     deterioração da conjuntura internacional, o Copom ponderou que o cenário prospectivo
+     para a inflação passava a acumular sinais favoráveis e procedeu três cortes consecutivos,
+     totalizando 150 p.b., na taxa do Sistema Especial de Liquidação e de Custódia (Selic),
+     fixada em 11,0% a.a, na reunião de novembro.
+
+
+
+
+     Agregados monetários
+
+     A evolução dos agregados monetários restritos em 2011 refletiu, em especial, o
+     ambiente de moderação na atividade econômica, enquanto a trajetória dos indicadores
+     mais amplos esteve associada, fundamentalmente, ao expressivo ingresso de recursos
+     externos registrado no ano.
+
+
+
+
+                                                                           II Moeda e Crédito   39
+O saldo médio diário dos meios de pagamento restritos (M1) atingiu R$280,5 bilhões em
+dezembro. O aumento de 0,3% registrado em relação a igual período de 2010 resultou
+de variações respectivas de 7,9% e -5,4% nos saldos médios do papel-moeda em poder
+do público e dos depósitos à vista, respectivamente. Considerando dados deflacionados
+pelo IPCA, o M1 recuou 5,8% no ano. A velocidade-renda do M1, razão entre o PIB
+a valores correntes e o saldo médio do agregado, aumentou cerca de 10% no período.
+
+
+                                                           Gráfico 2.1
+                                 Meios de pagamento (M1) – Velocidade-renda1/
+      18
+
+      17
+
+      16
+
+      15
+
+      14
+
+      13
+
+      12
+        Mar               Jun     Set         Dez     Mar           Jun      Set         Dez    Mar         Jun     Set         Dez
+        2009                                          2010                                      2011
+1/ Definida como a razão entre o PIB acumulado de doze meses a valores correntes e o saldo médio do
+   agregado monetário.
+
+
+
+                                                               Gráfico 2.2
+                       Papel-moeda em poder do público a preço de dezembro de 2011,
+                                            dessazonalizado1/
+                122
+
+                118
+
+                114
+
+                110
+   R$ bilhões
+
+
+
+
+                106
+
+                102
+
+                 98
+
+                 94
+
+                 90
+           Abr Jun Ago                  Out    Dez   Fev    Abr     Jun    Ago     Out   Dez   Fev    Abr   Jun   Ago   Out     Dez
+          2009                                             2010                                      2011
+1/ Deflacionado pelo IPCA.
+
+                                                              Gráfico 2.3
+                      Depósitos à vista a preço de dezembro de 2011, dessazonalizados1/
+                160
+
+                155
+
+                150
+R$ bilhões
+
+
+
+
+                145
+
+                140
+
+                135
+
+                130
+                    Abr    Jun   Ago    Out    Dez   Fev      Abr    Jun   Ago     Out   Dez   Fev    Abr   Jun   Ago     Out   Dez
+                   2009                                      2010                                    2011
+1/ Deflacionado pelo IPCA.
+
+
+
+
+40              Boletim do Banco Central do Brasil – Relatório Anual 2011
+O saldo médio diário da base monetária somou R$206 bilhões em dezembro,
+ressaltando-se que o aumento anual de 4,4% assinalado no indicador evidenciou as
+variações respectivas de 8,2% e -7,1% nos saldos médios do papel-moeda emitido e
+das reservas bancárias.
+
+                                                                                    Gráfico 2.4
+                                                                Base monetária e meios de pagamento
+                                                                           Média dos saldos diários
+                                              Base monetária                                                                           Meios de pagamento (M1)
+                                 220                                                                                          300
+                                 200                                                                                          270
+                                 180                                                                                          240
+                                 160                                                                                          210
+                                 140
+
+
+
+
+                                                                                          R$ bilhões
+                                                                                                                              180
+   R$ bilhões
+
+
+
+
+                                 120                                                                                          150
+                                 100                                                                                          120
+                                  80                                                                                           90
+                                  60                                                                                           60
+                                  40                                                                                           30
+                                  20                                                                                            0
+                                   0                                                                                                 Mar Jun     Set Dez Mar Jun      Set Dez
+                                       Mar Jun      Set   Dez    Mar Jun      Set   Dez                                              2010                2011
+                                       2010                      2011
+                                                                                                                                   Depósitos à vista
+                                Papel-moeda emitido             Reservas bancárias                                                 Papel-moeda em poder do público
+
+
+                                              Base monetária                                                                         Meios de pagamento (M1)
+                                 30                                                 30                                       30                                           35
+Variações percentuais mensais
+
+
+
+
+                                 25
+                                                                                             Variações percentuais mensais
+                                                                                    25                                       25                                           30
+                                 20                                                                                          20                                           25
+                                                                                    20
+                                 15                                                                                          15
+                                                                                                                                                                          20
+                                 10                                                 15                                       10
+                                                                                                                                                                          15
+                                  5                                                                                           5
+                                                                                    10
+                                  0                                                                                           0                                           10
+                                                                                    5                                                                                     5
+                                 -5                                                                                           -5
+                                 -10                                               0                                         -10                                          0
+                                    Mar Jun   Set     Dez   Mar Jun     Set     Dez                                            Mar Jun     Set    Dez Mar Jun   Set    Dez
+                                    2010                    2011                                                               2010                   2011
+
+                                              Variações mensais                                                                       Variações acumuladas em 12 meses
+
+
+Considerados saldos de final de período, a base monetária restrita totalizou R$214,2
+bilhões em 2011, elevando-se R$7,4 bilhões no ano. Os principais fatores de expansão
+monetária foram os resgates líquidos de R$70,2 bilhões de títulos do Tesouro Nacional
+e as compras líquidas de R$85,2 bilhões realizadas pelo Banco Central no mercado
+interbancário de câmbio. Em oposição, ressaltem-se os impactos contracionistas
+decorrentes dos fluxos de recolhimentos compulsórios, R$21,8 bilhões, e da
+movimentação da conta única do Tesouro Nacional, R$125,6 bilhões.
+
+A base monetária ampliada, composta pela base restrita, depósitos compulsórios em
+espécie e títulos públicos federais fora do Banco Central registrados no Selic, totalizou
+R$2,7 trilhões ao final de dezembro. O aumento anual de 12% refletiu, em grande parte,
+a valoração a preço de mercado da dívida mobiliária federal em poder do mercado.
+
+Objetivando simplificar e uniformizar os parâmetros de cálculo da base de incidência
+de recolhimentos compulsórios sobre recursos a prazo, posição vendida de câmbio e
+
+
+
+                                                                                                                                                       II Moeda e Crédito 41
+Quadro 2.1 – Alíquotas de recolhimento sobre encaixes obrigatórios
+Em percentual
+Período       Rec. a Dep. a Dep. de poupança1/            Oper. Recursos DI Pos. vendida          FIF       FIF      FIF
+                   1/         1/
+              vista      prazo     rural     Demais      de     de Soc. de de câmbio c. prazo 30 dias 60 dias
+                                           modalidades crédito Arrend. Merc.
+Anterior ao
+Plano Real        50         -        15             15       -              -              -         -        -        -
+                    2/
+1994 Jun       100           -        20             20       -              -              -         -        -        -
+                    2/
+       Jul       "          20        "              "        -              -              -         -        -        -
+                    2/
+       Ago       "           "        30             30       -              -              -         -        -        -
+                    2/
+       Out       "          30        "              "        15             -              -         -        -        -
+                    2/
+       Dez      90          27        "              "        "              -              -         -        -        -
+                    2/
+1995 Abr         "          30        "              "        "              -              -         -        -        -
+                    2/
+       Mai       "           "        "              "        12             -              -         -        -        -
+                    2/
+       Jun       "           "        "              "        10             -              -         -        -        -
+       Jul        83         "        "              "        "              -              -         35       10         5
+       Ago         "        20        15             15         8            -              -         40         5        0
+       Set         "         "        "              "          5            -              -         "        "        "
+       Nov         "         "        "              "          0            -              -         "        "        "
+1996 Ago          82         "        "              "        "              -              -         42       "        "
+       Set        81         "        "              "        "              -              -         44       "        "
+       Out        80         "        "              "        "              -              -         46       "        "
+       Nov        79         "        "              "        "              -              -         48       "        "
+       Dez        78         "        "              "        "              -              -         50       "        "
+1997 Jan          75         "        "              "        "              -              -         "        "        "
+1999 Mar           "        30        "              "        "              -              -         "        "        "
+       Mai         "        25        "              "        "              -              -         "        "        "
+       Jul         "        20        "              "        "              -              -         "        "        "
+       Ago         "         "        "              "        "              -              -           0        0      "
+       Set         "         10       "              "        "              -              -         "        "        "
+       Out        65           0      "              "        "              -              -         "        "        "
+2000 Mar          55         "        "              "        "              -              -         "        "        "
+       Jun        45         "        "              "        "              -              -         "        "        "
+2001 Set           "        10        "              "        "              -              -         "        "        "
+2002 Jun           "        15        "              "        "              -              -         "        "        "
+       Jul         "         "        20             20       "              -              -         "        "        "
+2003 Fev          60         "        "              "        "              -              -         "        "        "
+       Ago        45         "        "              "        "              -              -         "        "        "
+                                                                              3/
+2008 Mai           "         "        "              "        "             5               -         "        "        "
+                                                                              3/
+       Jul         "         "        "              "        "            10               -         "        "        "
+                                                                              3/
+       Set         "         "        "              "        "            15               -         "        "        "
+       Out        42         "        "              "        "              "              -         "        "        "
+       Nov         "         "       15              "        "              "              -         "        "        "
+                                                                              4/
+2009 Jan           "         "        "              "        "             0               -         "        "        "
+       Set         "       13,5       "              "        "              "              -         "        "        "
+2010 Mar           "       15         "              "        "              "              -         "        "        "
+       Jun      43           "       16              "        "              "              -         "        "        "
+       Dez         "       20         "              "        "              "              -         "        "        "
+                                                                                             5/
+2011 Abr           "         "        "              "        "              "            60          "        "        "
+       Jun         "         "       17              "        "              "              "         "        "        "
+                                                                                             6/
+       Jul         "         "        "              "        "              "            60          "        "        "
+1/ Em agosto de 2002, começou a vigorar recolhimento adicional sobre os recursos a vista (3%), depósitos a prazo (3%)
+   e depósitos de poupança (5%). Em outubro de 2002, as alíquotas dos recolhimentos adicionais sobre os recursos a
+   vista, depósitos a prazo e depósitos de poupança passaram para 8%, 8% e 10%, respectivamente. Em outubro de 2008,
+   as alíquotas dos recolhimentos adicionais sobre recursos a vista e depósitos a prazo passaram para 5%.
+   Em janeiro de 2009, a alíquota adicional sobre os recursos a prazo passou para 4%. Em março de 2010, as alíquotas
+   dos recolhimentos adicionais sobre recursos a vista e depósitos a prazo elevaram-se para 8%. E, em dezembro de 2010,
+   as alíquotas dos recolhimentos adicionais sobre recursos a vista e depósitos a prazo subiram para 12%.
+2/ No período de junho de 1994 a junho de 1995, as alíquotas referem-se à soma das seguintes parcelas: I - exigibilidades
+   apuradas para os períodos-base, com início em 23 e 27 de junho de 1994; II - acréscimo, acaso verificado, considerando a
+   média de cada uma das parcelas que compõem os Valores Sujeitos a Recolhimento (VSR) do período de cálculo sob
+   apuração em relação às respectivas médias dos périodos-base. A partir de julho de 1995, a incidência do compulsório
+   refere-se exclusivamente à média aritmética dos saldos diários de cada período de cálculo.
+3/ Inclui 100% da variação, se positiva, da base de cálculo definida em 31 de janeiro de 2008.
+4/ Os Depósitos Interbancários (DI) captados de sociedades de arrendamento mercantil foram incluídos na base de cálculo da
+   exigibilidade de recolhimento compulsório sobre depósitos a prazo.
+5/ Sobre a soma das posições vendidas (saldo diário) menos as posições compradas deduzidas do menor valor entre
+   US$3 bilhões e o nível I do Patrimônio de Referência.
+6/ Sobre a soma das posições vendidas (média móvel de cinco dias consecutivos) menos as posições compradas deduzidas
+   do menor valor entre US$1 bilhões e o nível I do Patrimônio de Referência.
+
+
+
+42   Boletim do Banco Central do Brasil – Relatório Anual 2011
+exigibilidade adicional sobre depósitos, o Banco Central, por intermédio da Circular
+nº 3.528, de 23 de março de 2011, passou a considerar a última posição disponível do
+Nível I do Patrimônio de Referência (PR-I)6 como parâmetro para determinação da
+dedução dos valores a serem recolhidos. Pela norma anterior, era utilizada a média de
+doze meses do PR-I. Os limites de dedução para as modalidades de recursos a prazo
+e exigibilidade adicional sobre depósitos foram uniformizados em R$3 bilhões para
+instituições com patrimônio de referência inferior a R$2 bilhões; em R$2 bilhões para
+as detentoras de patrimônio entre R$2 bilhões e R$5 bilhões; e em R$1 bilhão para
+aquelas com patrimônio entre R$5 bilhões e R$7 bilhões. As instituições com PR-I a
+partir de R$7 bilhões não fazem jus a nenhuma dedução.
+
+                                                     Gráfico 2.5
+                           Haveres financeiros – Em percentual do PIB1/
+         M2                                                                                        M3 e M4
+   42                                                                                                        90
+
+   40                                                                                                        85
+                                                                                                             80
+   38
+                                                                                                             75 %
+ % 36
+                                                                                                             70
+   34
+                                                                                                             65
+   32                                                                                                        60
+   30                                                                                                        55
+         Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+        2010                                            2011
+                                M2                            M3                         M4
+1/ Refere-se a estimativa do PIB dos 12 últimos meses encerrados no mês de referência.
+
+
+
+
+O conceito M2 dos meios de pagamento cresceu 18,7% no ano, impulsionado por
+expansões de 30,6% no saldo dos títulos privados, que registraram captações líquidas de
+R$30 bilhões na modalidade em depósitos a prazo, e de 10,9% no saldo dos depósitos
+de poupança, que apresentaram captações líquidas de R$14,2 bilhões.
+
+O agregado M3 cresceu 18,8% no ano, totalizando R$3 trilhões, registrando-se aumento
+de 18,8% no saldo das quotas de fundos de investimento, que acumularam captações
+líquidas de R$64,7 bilhões, no período, ante R$89,4 bilhões em 2010. O M4, que agrega
+ao M3 os títulos públicos de detentores não financeiros, apresentou expansão anual de
+16,8%, atingindo R$3,6 trilhões em dezembro.
+
+As projeções estabelecidas trimestralmente pela programação monetária para os principais
+agregados monetários foram estritamente cumpridas em 2011.
+
+
+
+
+6/ PR é a medida de capital regulamentar utilizada como base de cálculo para verificar se o patrimônio
+   mínimo exigido está sendo observado, de acordo com a Resolução CMN nº 3.444, de 28 de fevereiro
+   de 2007.
+
+
+
+
+                                                                                              II Moeda e Crédito 43
+Quadro 2.2 – Haveres financeiros
+Saldos em final de período                                                                   R$ bilhões
+Período                                                      M1          M2        M3          M4
+
+
+2010 Jan                                                         227,5   1 146,4   2 195,0     2 596,4
+      Fev                                                        225,1   1 150,0   2 202,4     2 619,9
+      Mar                                                        229,3   1 162,6   2 233,6     2 661,1
+      Abr                                                        228,7   1 158,5   2 227,2     2 655,5
+      Mai                                                        231,2   1 172,3   2 253,8     2 693,1
+      Jun                                                        234,7   1 191,2   2 283,6     2 739,8
+      Jul                                                        235,8   1 202,0   2 321,9     2 776,4
+      Ago                                                        242,7   1 226,5   2 370,4     2 838,4
+      Set                                                        248,7   1 255,6   2 427,7     2 943,0
+      Out                                                        249,7   1 268,3   2 467,6     2 958,0
+      Nov                                                        259,2   1 300,3   2 496,3     2 988,0
+      Dez                                                        281,9   1 362,4   2 549,7     3 040,5
+
+2011 Jan                                                         257,4   1 348,0   2 554,4     3 044,8
+      Fev                                                        254,5   1 367,5   2 607,9     3 108,0
+      Mar                                                        251,8   1 393,9   2 643,3     3 141,2
+      Abr                                                        248,3   1 401,8   2 660,1     3 166,8
+      Mai                                                        249,6   1 427,2   2 698,5     3 211,6
+      Jun                                                        253,8   1 454,0   2 732,7     3 246,2
+      Jul                                                        252,6   1 474,6   2 783,4     3 281,3
+      Ago                                                        248,4   1 500,8   2 837,6     3 345,9
+      Set                                                        255,0   1 531,1   2 880,2     3 381,7
+      Out                                                        252,8   1 538,0   2 903,5     3 417,9
+      Nov                                                        261,2   1 569,0   2 948,9     3 460,8
+      Dez                                                        284,7   1 616,8   3 029,6     3 549,5
+
+
+
+
+Operações de crédito do sistema financeiro
+
+As operações de crédito do sistema financeiro registraram crescimento moderado em
+2011, evolução consistente com o arrefecimento observado na atividade econômica
+no decorrer do ano. Contribuíram, ainda, para a trajetória mencionada, os impactos
+das medidas macroprudenciais implementadas ao final de 2010, objetivando manter
+o desenvolvimento sustentável do mercado de crédito, e a postura mais conservadora
+do Copom em suas cinco primeiras reuniões anuais. Nesse contexto, ressalte-se a
+desaceleração nas contratações na modalidade aquisição de veículos.
+
+As operações de crédito com recursos direcionados registraram maior dinamismo em
+2011, evolução associada, em especial, à continuada expansão dos financiamentos
+habitacionais. As operações realizadas pelo BNDES, refletindo a moderação da demanda
+
+
+
+44   Boletim do Banco Central do Brasil – Relatório Anual 2011
+Quadro 2.3 – Evolução do crédito
+                                                                                                                    R$ bilhões
+Discriminação                                        2009             2010            2011                   Variação %
+                                                                                                          2010         2011
+
+Total                                                 1 414,3          1 705,9            2 030,1            20,6            19,0
+ Recursos livres                                        954,5          1 116,1            1 304,8            16,9            16,9
+ Direcionados                                           459,8           589,8              725,2             28,3            23,0
+
+
+Participação %:
+  Total/PIB                                                 43,7            45,2            49,0
+  Recursos livres/PIB                                       29,5            29,6            31,5
+  Recursos direcionados/PIB                                 14,2            15,6            17,5
+
+
+
+de recursos para investimentos, assinalaram menor ritmo de crescimento no ano.
+
+O volume total de crédito do sistema financeiro, computadas as operações com recursos
+livres e direcionados, somou R$2.030 bilhões em dezembro, expandindo-se 19% em
+doze meses, ante 20,6% em 2010 e 15,2% em 2009. A relação crédito/PIB atingiu 49%,
+ante 45,2% e 43,7% nos finais dos períodos mencionados.
+
+A representatividade dos bancos públicos aumentou 1,7 p.p. no ano, para 43,5% do total
+da carteira do sistema financeiro, impulsionada, sobretudo, pelo crescimento acentuado do
+crédito habitacional. Em oposição, as participações das instituições financeiras privadas
+nacionais e estrangeiras recuaram 1,6 p.p. e 0,1 p.p., respectivamente, correspondendo,
+na ordem, a 39,2% e a 17,3% do crédito total.
+
+O crédito ao setor privado totalizou R$1.948 bilhões em dezembro, aumentando
+18,9% em relação a igual período de 2010. Em termos setoriais, os empréstimos à
+indústria atingiram R$418,1 bilhões, expansão de 15,8%, destacando-se contratações
+dos segmentos agronegócios, energia e construção. Os recursos destinados ao setor de
+serviços, evidenciando a demanda dos segmentos transportes, siderurgia e metalurgia
+e atividades de consultoria, elevaram-se 18,7% no período, para R$347,2 bilhões. O
+crédito ao comércio cresceu 20,7%, somando R$208,4 bilhões, com relevância para
+                                                   Gráfico 2.6
+      Direcionamento do crédito para atividades econômicas – Sistema Financeiro
+Composição %
+ 35                                                                                        32,2
+                                                                                                     31,2
+ 30
+
+ 25
+                        21,2
+                               20,6
+ 20                                                                                                              17,1 17,1
+
+ 15
+                                             9,9                        10,1       10,3
+ 10                                   8,1             7,3      6,9
+        4,0    4,0
+  5
+
+  0
+        Setor público   Indústria      Habitação            Rural           Comércio                PF        Outros serviços
+
+                                             2010                    2011
+
+
+
+
+                                                                                                         II Moeda e Crédito 45
+as contratações dos segmentos automotivo, lojas de departamento e agronegócios.
+
+As operações de crédito habitacional, efetivadas tanto com recursos livres como
+direcionados, destinadas à aquisição e construção de moradias, totalizaram R$200,5
+bilhões, elevando-se 44,5% no ano, após expansão de 51,1% em 2010. A relação crédito
+habitacional/PIB aumentou 1,1 p.p. no período, para 4,8%. Os desembolsos concedidos
+com recursos da caderneta de poupança somaram R$46,5 bilhões, acréscimo anual de
+39,3%, correspondendo a 281 mil moradias financiadas.
+
+O saldo das operações de crédito rural totalizou R$141,1 bilhões em dezembro. O
+aumento anual de 13,9% refletiu as expansões respectivas de 13,7% e 5,5% registradas
+nos segmentos custeio e comercialização, e a relativa estabilidade no saldo das operações
+para investimentos agrícolas.
+
+Os financiamentos ao setor público atingiram R$81,7 bilhões ao final de 2011. A elevação de
+20,4% registrada no ano decorreu de aumento de 21,3% na esfera dos estados e municípios,
+com ênfase nos desembolsos destinados a infraestrutura urbana e energia elétrica, e de
+19,7% na esfera federal, ressaltando-se o dinamismo dos segmentos de petróleo e gás.
+
+As operações com recursos livres somaram R$1.305 bilhões em dezembro, elevando-se
+16,9% em doze meses e passando a corresponder a 64,3% do crédito total do sistema
+financeiro, ante 65,4% no final de 2010. As operações contratadas no segmento de
+pessoas físicas, evidenciando o impacto das medidas macroprudenciais adotadas ao
+final de 2010, experimentaram moderação no período, elevando-se 16,3%, ante 19,2%
+em 2010. Vale ressaltar o arrefecimento nas modalidades financiamentos de veículos e
+do crédito consignado, que cresceram, na ordem, 23,5% e 15,1%, ante 49,1% e 28,1%,
+Tabela 2.4 – Crédito com recursos livres
+                                                                                                               R$ bilhões
+Discriminação                                                               2009       2010       2011      Variação %
+                                                                             Dez        Dez        Dez      2010    2011
+
+Total                                                                        954,5    1116,1     1304,8      16,9    16,9
+ Pessoa jurídica                                                             484,7      556,1      653,5     14,7    17,5
+                      1/                                                     397,8      462,7      554,8     16,3    19,9
+  Referencial
+   Recursos domésticos                                                       342,9      413,9      493,2     20,7    19,2
+     Recursos externos                                                        54,9       48,9       61,6    -11,0    26,0
+                 2/                                                           49,1       41,3       33,6    -15,9   -18,8
+  Leasing
+          2/                                                                    4,0        3,1        3,7   -24,0    19,0
+  Rural
+            2/                                                                33,7       49,0       61,6     45,3    25,7
+  Outros
+ Pessoa física                                                               469,9      560,0      651,3     19,2    16,3
+                      1/                                                     323,8      417,3      505,7     28,9    21,2
+  Referencial
+  Cooperativas                                                                21,1       25,3       32,1     19,7    27,1
+  Leasing                                                                     63,2       45,6       27,7    -27,8   -39,3
+  Outros                                                                      61,8       71,8       85,8     16,2    19,5
+
+1/ Crédito referencial para taxas de juros, definido pela Circular nº 2.957, de 30 de dezembro de 1999.
+2/ Operações lastreadas em recursos domésticos.
+
+
+
+
+46      Boletim do Banco Central do Brasil – Relatório Anual 2011
+respectivamente, em 2010.
+
+O saldo das contratações realizadas no segmento de pessoas jurídicas totalizou R$653,5
+bilhões ao final de 2011, aumentando 17,5% em doze meses. Ressalte-se, no período, o
+menor dinamismo das modalidades capital de giro e conta garantida, que cresceram, na
+ordem, 17,9% e 11,9%, ante 22,9% e 18,8%, respectivamente, em 2010. Os financiamentos
+referenciados em moeda estrangeira, com ênfase para as operações de Adiantamentos
+de Contratos de Câmbio (ACC), somaram R$61,6 bilhões, aumentando 26% em doze
+
+
+                                                         Gráfico 2.7
+                         Taxas de juros das operações de crédito com recursos livres
+            45
+
+
+            40
+
+
+            35
+ % a.a.
+
+
+
+
+            30
+
+
+            25
+
+
+            20
+                  Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+                 2010                                            2011
+                                               Pessoas jurídicas                 Total
+
+                                                         Gráfico 2.8
+                            Taxas de juros das operações de crédito – Pessoa física
+             60
+
+
+             55
+
+
+             50
+   % a.a.
+
+
+
+
+             45
+
+
+             40
+
+
+             35
+                  Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+                 2010                                            2011
+
+                                                        Gráfico 2.9
+                          Taxas de juros das operações de crédito – Pessoa jurídica
+            50
+
+
+            40
+
+
+            30
+% a.a.
+
+
+
+
+            20
+
+
+            10
+
+
+             0
+              Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+             2010                                            2011
+                                   Prefixada               Pós-fixada             Flutuante
+
+
+
+
+                                                                                              II Moeda e Crédito 47
+meses, ante retração de 11% em 2010. Essa reversão refletiu, em especial, o efeito da
+depreciação cambial no período.
+
+A taxa média de juros do crédito referencial, após registrar trajetória crescente até maio
+e reversão no segundo semestre do ano, aumentou 2,1 p.p. em 2011, atingindo 37,1%
+em dezembro. A taxa relativa ao segmento de pessoas físicas aumentou 3,2 p.p., para
+43,8%, ressaltando-se as elevações respectivas de 17,4 p.p. e 4,1 p.p. nas modalidades
+cheque especial e crédito pessoal, enquanto a taxa referente ao segmento de pessoas
+jurídicas cresceu 0,3 p.p., para 28,2%, com ênfase nas variações nas modalidades conta
+garantida, 14,8 p.p.; capital de giro, -2,9 p.p.; e aquisição de bens, -3,5 p.p.
+
+O spread bancário relativo às operações de crédito referencial atingiu 26,9 p.p. em
+                                                           Gráfico 2.10
+                     Spread bancário das operações de crédito com recursos livres
+         32
+
+
+         30
+
+
+         28
+% a.a.
+
+
+
+
+         26
+
+
+         24
+
+
+         22
+              Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+             2010                                            2011
+
+
+dezembro. O aumento anual de 3,4 p.p. decorreu de expansões respectivas de 5,2 p.p.
+e 0,9 p.p. nos segmentos de pessoas físicas e de pessoas jurídicas, que registraram
+spreads de 33,7 p.p. e 17,9 p.p., respectivamente.
+
+O prazo médio do crédito referencial atingiu 497 dias ao final de dezembro, elevando-se
+21 dias no ano. O prazo médio da carteira de pessoas físicas aumentou 38 dias, para
+600 dias, ressaltando-se as variações respectivas de 438 dias e -34 dias nas modalidades
+crédito imobiliário e aquisição de veículos. O prazo médio da carteira de pessoas
+                                                           Gráfico 2.11
+         %            Inadimplência das operações de crédito com recursos livres1/
+10
+
+
+
+
+  5
+
+
+
+
+  0
+    Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+   2010                                            2011
+
+                                          Total                       PJ          PF
+1/ Percentual da carteira com atraso superior a 90 dias.
+
+
+
+
+48           Boletim do Banco Central do Brasil – Relatório Anual 2011
+jurídicas aumentou três dias, para 402 dias.
+
+A taxa de inadimplência do crédito referencial, correspondente a atrasos superiores a
+noventa dias, atingiu 5,5% em dezembro de 2011. O aumento anual de 1 p.p. refletiu
+as expansões respectivas de 1,7 p.p. e 0,4 p.p. observadas nos segmentos de pessoas
+físicas e de pessoas jurídicas, que registraram, na ordem, taxas de inadimplência de
+7,4% e 3,9%. Ressalte-se que o aumento registrado no âmbito das pessoas físicas esteve
+associado, principalmente, às elevações da inadimplência nas modalidades aquisição
+de veículos, 2,5 p.p., e crédito pessoal, 1,3 p.p.
+
+O saldo das operações de crédito com recursos direcionados totalizou R$725,2 bilhões
+em dezembro, expandindo-se 23% em 2011. O estoque de financiamentos do BNDES,
+consideradas operações diretas e repasses a instituições financeiras, cresceu 17,3%,
+ante 26,4% em 2010, somando R$419,8 bilhões. As carteiras de crédito habitacional
+Quadro 2.5 – Crédito com recursos direcionados
+                                                                                 R$ bilhões
+Discriminação                                       2009    2010    2011      Variação %
+                                                                             2010     2011
+
+Total                                               459,8   589,8   725,2      28,3    23,0
+ BNDES                                              283,0   357,8   419,8      26,4    17,3
+  Direto                                            158,1   178,0   214,4      12,6    20,4
+  Repasses                                          124,9   179,8   205,4      43,9    14,3
+ Rural                                               78,7    86,8   102,8      10,3    18,4
+  Bancos e agências                                  74,6    81,9    96,9       9,8    18,3
+  Cooperativas                                        4,1     4,9     5,9      19,1    20,4
+ Habitação                                           87,4   131,4   186,6      50,4    42,0
+ Outros                                              10,7    13,8    16,1      29,1    16,7
+
+
+
+
+e rural totalizaram, na ordem, R$186,6 bilhões e R$102,8 bilhões, elevando-se 42% e
+18,4%, respectivamente, no ano, em comparação com aumentos correspondentes de
+50,4% e 18,4% no ano anterior.
+
+Os desembolsos realizados pelo BNDES somaram R$138,9 bilhões em 2011, reduzindo-se
+17,5% em relação a 2010, período em que foi contabilizada a compra de ações referente à
+capitalização da Petrobras. No mesmo sentido, as concessões à indústria recuaram 44,3%,
+contrastando com os aumentos nos recursos destinados ao segmento comércio e serviços,
+7,2%, com participação expressiva dos setores de eletricidade e gás e telecomunicações,
+e nos financiamentos às micro, pequenas e médias empresas, 9%.
+
+O volume de provisões constituídas pelo sistema financeiro atingiu R$115,1 bilhões em
+dezembro de 2011, elevando-se 21,6% no ano e passando a representar 5,7% do saldo
+total da carteira de crédito, ante 5,5% em 2010. A evolução das provisões acompanhou
+a trajetória de crescimento da inadimplência relativa ao total do crédito do sistema
+financeiro, que atingiu 3,6% em dezembro.
+
+
+
+                                                                       II Moeda e Crédito 49
+Quadro 2.6 – Desembolsos do BNDES
+                                                                                            R$ milhões
+Discriminação                                                       2010        2011         Variação
+                                                                                               (%)
+
+Total                                                               168 422,7   138 873,4        -17,5
+ Indústria                                                           78 768,5    43 849,4        -44,3
+   Produtos alimentícios                                             12 292,7     5 261,6        -57,2
+   Química                                                            5 100,8     2 683,0        -47,4
+   Metalurgia básica                                                  3 809,0     2 551,1        -33,0
+                                                     1/
+   Veículos e outros equipamentos de transporte                      10 201,2     8 202,8        -19,6
+   Coque, petróleo e álcool                                          28 712,3     4 466,5        -84,4
+ Comércio/Serviços                                                   79 527,9    85 265,0            7,2
+     Transporte terrestre                                            28 473,5    28 623,8            0,5
+     Construção                                                       6 650,2     7 195,2            8,2
+     Telecomunicações                                                 2 103,9     3 107,8         47,7
+     Eletricidade e gás                                              13 878,5    16 286,1         17,3
+ Agropecuária                                                        10 126,3     9 759,0            -3,6
+
+Fonte: BNDES
+1/ Inclui indústria de aviação.
+
+
+
+
+Sistema Financeiro Nacional
+
+O Sistema Financeiro Nacional (SFN) manteve, em 2011, condições adequadas de
+liquidez, rentabilidade e capital para cobertura do risco inerente a suas operações,
+a despeito do cenário de maior volatilidade registrado nos mercados financeiros
+internacionais no decorrer do ano. Essa sustentabilidade refletiu a manutenção de
+níveis adequados de alavancagem e qualidade de ativos, bem como o aperfeiçoamento
+da regulamentação prudencial.
+
+Durante o primeiro semestre do ano o Banco Central divulgou orientações preliminares e
+cronograma para implementação no Brasil das recomendações do Comitê de Supervisão
+Bancária de Basileia relativas à estrutura de capital e liquidez de instituições financeiras.
+Tais recomendações, inseridas no arcabouço conhecido como Basiléia III, são resultantes
+de discussões conduzidas no âmbito do Comitê de Basileia, do Conselho de Estabilidade
+Financeira (FSB) e do G20, a partir da crise financeira de 2008.
+
+Em complementação às medidas de caráter prudencial, com o propósito de promover
+melhor gerenciamento das posições de câmbio das instituições financeiras, o Banco
+Central instituiu, no início de 2011, depósito compulsório sobre posições vendidas, a
+ser recolhido em reais e em espécie, sem remuneração. Inicialmente, o recolhimento
+foi definido em 60% do valor da posição de câmbio vendida excedente ao menor dos
+seguintes valores: US$3 bilhões ou o PR-I. A exigência foi redimensionada no início
+
+
+
+
+50      Boletim do Banco Central do Brasil – Relatório Anual 2011
+de julho, passando a ser requerido o recolhimento sobre posições excedentes a US$1
+bilhão ou ao PR-I.
+
+No âmbito da regulamentação prudencial, a Resolução n° 3.988, de 30 de junho de 2011,
+definiu a obrigatoriedade de implementação, até 30 de junho de 2013, da estrutura de
+gerenciamento de capital compatível com a natureza das operações e a complexidade
+dos produtos e serviços oferecidos pelas instituições financeiras.
+
+As restrições à contratação de operações de crédito a pessoas físicas com prazos longos,
+adotadas em dezembro de 2010, foram alteradas pela Circular n° 3.563, de 11 de novembro
+de 2011, que promoveu redução na ponderação de risco aplicada às operações de crédito
+pessoal, financiamento e arrendamento mercantil de veículos com prazo acima de vinte
+e quatro meses e inferior a sessenta meses. A mesma medida elevou a exigência de
+capital relativa aos financiamentos com prazos superiores a sessenta meses.
+
+
+
+
+                                                                     II Moeda e Crédito 51
+

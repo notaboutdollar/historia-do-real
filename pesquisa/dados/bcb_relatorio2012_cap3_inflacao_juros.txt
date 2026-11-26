@@ -1,0 +1,411 @@
+III
+      Mercado Financeiro e de Capitais
+
+
+
+      Taxas de juros reais e expectativas de mercado
+
+      A taxa Selic efetiva atingiu 8,5% em 2012 e a taxa Selic real acumulada no ano,
+      deflacionada pelo IPCA, 2,5%. A taxa de juros real ex-ante referente ao prazo de um
+      ano, calculada pelo Banco Central considerada pesquisa realizada junto a analistas
+      do setor privado, passou de 4,2%, ao final de 2011, para 1,5% a.a., ao final de 2012,
+      evolução consistente com a trajetória da taxa básica de juros.
+
+                                                                                              Gráfico 3.1
+                                                                                           Taxa over/Selic
+                             13
+
+                             12
+
+                             11
+
+                             10
+      % a.a.
+
+
+
+
+                                    9
+
+                                    8
+
+                                    7
+
+                                    6
+                                        Jan          Fev         Mar          Abr      Mai        Jun       Jul    Ago      Set       Out       Nov          Dez
+
+                                                                                           2011                     2012
+
+
+
+                                                                                             Gráfico 3.2
+                                                                       Taxa over/Selic x dólar x swap 360 dias
+                                        11,0                                                                                                          2,40
+                                        10,5
+        Taxa over/Selic/swap 360 dias
+
+
+
+
+                                        10,0                                                                                                          2,20
+
+                                         9,5
+                                                                                                                                                              Dólar (R$/US$)
+
+
+
+
+                                                                                                                                                      2,00
+                                         9,0
+                  (% a.a.)
+
+
+
+
+                                         8,5
+                                                                                                                                                      1,80
+                                         8,0
+                                         7,5                                                                                                          1,60
+                                         7,0
+                                         6,5                                                                                                        1,40
+                                               2.1         7.2         20.3         30.4     11.6       19.7      28.8     8.10      20.11      31.12
+
+
+                                                                       Selic                        Swap 360 dias                       Dólar
+
+
+
+
+                                                                                                                     III Mercado Financeiro e de Capitais          51
+                                                           Gráfico 3.3
+                                           Curva de juros – Swap DI x pré
+              9,5
+
+              9,0
+
+              8,5
+
+              8,0
+ % a.a.
+
+
+
+
+              7,5
+
+              7,0
+
+              6,5
+                    30     60       90      120      150        180      210      240       270          300       330        360
+                                                        Prazo em dias
+                           1º trimestre             2º trimestre                3º trimestre                   4º trimestre
+
+                                                        Gráfico 3.4
+                                   Taxa over/Selic acumulada em 12 meses
+             15
+
+
+             12
+
+
+              9
+ % a.a.
+
+
+
+
+              6
+
+
+              3
+
+
+              0
+               Dez Mar Jun Set Dez Mar Jun Set Dez Mar Jun Set Dez Mar Jun Set Dez Mar Jun Set Dez
+               2007 2008           2009            2010            2011            2012
+
+                                           Nominal                                    Real (IPCA)
+No mercado de derivativos, as taxas de juros dos contratos de swap DI x pré de 360
+dias e de 30 dias recuaram, na ordem, 2,90 p.p., e 3,71 p.p. no ano, situando-se em
+7,14% a.a. e 6,98% a.a., respectivamente.
+
+
+
+
+Mercado de capitais
+
+As ofertas primárias de ações, debêntures e notas promissórias registradas na Comissão
+de Valores Mobiliários (CVM) somaram R$58,1 bilhões em 2012. As emissões de
+                                                        Gráfico 3.5
+                                Mercado primário – Ofertas registradas na CVM
+             60
+                                   R$ 145 bilhões
+             50
+R$ bilhões
+
+
+
+
+             40
+
+             30
+
+             20
+
+             10
+
+             0
+                                Ações                             Debêntures                        Notas promissórias
+
+   Fonte: CVM
+                                         2009              2010                2011               2012
+
+
+
+
+52           Boletim do Banco Central do Brasil – Relatório Anual 2012
+debêntures e de ações somaram R$50 bilhões e R$7,4 bilhões, respectivamente,
+correspondendo, na ordem, a 86% e 12,7% do total.
+
+O Índice da Bolsa de Valores de São Paulo (Ibovespa) cresceu 7,4% em 2012, atingindo
+60.952 pontos no último fechamento do ano. O índice registrou expressiva volatilidade
+ao longo do ano, atingindo máxima de 68.394 pontos em março e mínima de 52.481
+pontos em junho. Avaliado em dólares, o Ibovespa recuou 1,4% em 2012, enquanto os
+índices Nasdaq e Dow Jones cresceram 15,9% e 7,3%, respectivamente.
+
+                                                                                           Gráfico 3.6
+                                                                                       Ibovespa – 2012
+                         70 000
+
+
+                         65 000
+
+
+                         60 000
+Pontos
+
+
+
+
+                         55 000
+
+
+                         50 000
+
+
+                         45 000
+                                  2.1             13.2              29.3          15.5          28.6          10.8       25.9          9.11      28.12
+
+Fonte: Broadcast
+
+                                                                                       Gráfico 3.7
+                                                          Ibovespa x Dow Jones x Nasdaq – 2012
+                         130
+ Índice Dez/2011 = 100
+
+
+
+
+                         120
+
+
+                         110
+
+
+                         100
+
+
+                           90
+
+
+                           80
+                                Jan         Fev         Mar         Abr          Mai      Jun          Jul    Ago      Set       Out      Nov     Dez
+
+                                                              Ibovespa (US$)                         Dow Jones                  Nasdaq
+Fonte: Broadcast
+
+                                                                                       Gráfico 3.8
+                                                  Volume médio diário negociado na Bovespa – 2012
+                         9 000
+
+                         8 000
+
+                         7 000
+
+                         6 000
+R$ milhões
+
+
+
+
+                         5 000
+
+                         4 000
+
+                         3 000
+
+                         2 000
+
+                         1 000
+
+                            0
+                                      Jan         Fev         Mar          Abr     Mai      Jun         Jul    Ago     Set       Out      Nov    Dez
+
+Fonte: Bovespa
+
+
+
+
+                                                                                                               III Mercado Financeiro e de Capitais   53
+O valor de mercado das empresas listadas na Bovespa aumentou 10,0% em 2012,
+atingindo R$2,5 trilhões no final do ano, ante R$2,3 trilhões no encerramento de 2011.
+O volume médio diário negociado na Bovespa cresceu 11,8%, somando R$7,2 bilhões
+em dezembro.
+                                                                       Gráfico 3.9
+                                                             Valor de mercado – 2012
+                2 600                                  Companhias abertas listadas na Bovespa
+
+                2 500
+
+
+                2 400
+R$ bilhões
+
+
+
+
+                2 300
+
+
+                2 200
+
+
+                2 100
+
+
+                2 000
+                          Jan      Fev                Mar    Abr      Mai      Jun             Jul      Ago      Set     Out     Nov      Dez
+Fonte: Bovespa
+
+
+
+
+Aplicações financeiras
+
+O saldo consolidado das principais aplicações financeiras – fundos de investimento,
+depósitos a prazo e cadernetas de poupança – totalizou R$2,9 trilhões em dezembro,
+                                                                         Gráfico 3.10
+                                                       Aplicações financeiras – Saldos – 2012
+
+
+                                                      FIF                                                     Depósitos a prazo
+                1 800                                                                         720
+
+
+                1 750                                                                         700
+                                                                                 R$ bilhões
+   R$ bilhões
+
+
+
+
+                1 700
+                                                                                              680
+
+                1 650
+                                                                                              660
+                1 600
+                                                                                              640
+                1 550
+
+                1 500                                                                         620
+                        Jan Fev Mar Abr Mai Jun Jul Ago Set Out NovDez                               Jan FevMar Abr Mai Jun Jul Ago Set OutNovDez
+
+
+                                                                            Poupança
+                                                       500
+
+                                                       490
+
+                                                       480
+                                         R$ bilhões
+
+
+
+
+                                                       470
+
+                                                       460
+
+                                                       450
+
+                                                       440
+
+                                                       430
+
+                                                       420
+                                                             Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+
+
+
+
+54               Boletim do Banco Central do Brasil – Relatório Anual 2012
+aumentando 10,8% no ano. O saldo dos fundos de investimento, considerados os fundos
+de renda fixa, multimercados, referenciados, de curto prazo e cambiais cresceu 18,9%,
+para R$1,8 trilhão, ocorrendo captação líquida de R$96,1 bilhões. A participação dos
+títulos públicos na carteira consolidada dos fundos de investimento retraiu 200 p.b.,
+para 44,7%, no ano. O saldo das cadernetas de poupança, cujas regras de remuneração
+foram alteradas, cresceu 18,2%, para R$496,3 bilhões, com captação líquida de R$49,7
+bilhões. Os depósitos a prazo somaram R$642,8 bilhões, recuando 10,1% no ano e
+registrando resgates líquidos de R$125,3 bilhões.
+
+Os fundos de ações acumularam rentabilidade média de 8,7% no ano e registraram
+crescimento de 12% em seu patrimônio líquido consolidado, que atingiu R$206,4 bilhões
+ao final de 2012. Os saldos dos fundos de investimento extramercado, que correspondem
+a recursos de propriedade da administração federal indireta, decresceram 7,3% no ano,
+situando-se em R$40,9 bilhões, registrando resgates líquidos de R$7,8 bilhões.
+
+                                                     Gráfico 3.11
+                    Rendimento dos principais ativos financeiros em 2012
+      %
+      20
+
+
+      15
+
+
+      10
+
+
+       5
+
+
+       0
+              FIF         Poupança       Fundo de ações       CDB           Ouro         Dólar comercial   Ibovespa
+
+
+Fontes: Banco Central do Brasil e Broadcast
+
+
+
+Quadro 3.1 – Rendimentos nominais das aplicações financeiras – 2012
+Variação percentual no período
+Discriminação       Jan     Fev    Mar        Abr    Mai     Jun     Jul   Ago     Set      Out     Nov    Dez    2012
+
+
+
+FIF                  1,82 0,71 0,83           1,23    0,84   0,88    1,31 0,97     0,70      0,75   0,44   1,12   12,23
+Poupança             0,59 0,50 0,61           0,52    0,55   0,50    0,51 0,51     0,50      0,50   0,50   0,50       6,48
+Fundo de Ações       5,14 2,58 -0,60 -0,66           -5,60   0,41    1,10 0,77     2,17     -0,04   0,23   3,23       8,68
+CDB                  0,81 0,70 0,77           0,67    0,71   0,62    0,65 0,66     0,52      0,59   0,52   0,51       8,01
+Ouro                 0,63 0,42 -0,31          5,33    0,20   2,33    2,56 4,67     4,46     -2,76   3,82 -6,41    15,26
+Dólar comercial     -7,29 -1,72 6,61          3,83    6,90   -0,05   1,41 -0,62    -0,32     0,03   3,75 -3,03        8,94
+Ibovespa            11,13 4,34 -1,98 -4,17 -11,86            -0,25   3,21 1,72     3,70     -3,56   0,71   6,05       7,40
+
+Fontes: Banco Central do Brasil, CVM, Bovespa e BM&F
+
+
+
+
+                                                                             III Mercado Financeiro e de Capitais      55
+

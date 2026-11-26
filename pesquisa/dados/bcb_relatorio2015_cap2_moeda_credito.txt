@@ -1,0 +1,783 @@
+II
+     Moeda e Crédito
+
+
+
+     Política Monetária
+
+     O Comitê de Política Monetária (Copom) realizou oito reuniões em 2015, elevando a
+     taxa básica de juros de 11,75% a.a., em dezembro de 2014, para 14,25% a.a., ao final
+     do ano.
+
+     O Copom considerou, na reunião de janeiro, que a inflação se encontrava em patamar
+     elevado devido, em parte, à ocorrência de dois importantes processos de ajustes de
+     preços relativos na economia – realinhamento dos preços domésticos em relação aos
+     internacionais e realinhamento dos preços administrados em relação aos livres. O Comitê
+     considerou, ainda, que desde sua última reunião, entre outros fatores, a intensificação
+     desses ajustes de preços relativos na economia tornou o balanço de riscos para a
+     inflação menos favorável. Nesse contexto, o Comitê, reconhecendo que esses ajustes
+     de preços relativos têm impactos diretos sobre a inflação, reafirmou sua visão de que a
+     política monetária pode e deve conter os efeitos de segunda ordem deles decorrentes,
+     e decidiu, por unanimidade, elevar a taxa Selic em 0,50 p.p., para 12,25% a.a., sem
+     viés. Na reunião de março, o Copom, considerou que os ajustes de preços relativos
+     na economia fazem com que a inflação se eleve no curto prazo e tenda a permanecer
+     elevada em 2015. Nesse ambiente o Comitê decidiu, por unanimidade, elevar a taxa
+     Selic em 0,50 p.p., para 12,75% a.a., sem viés.
+
+     O Copom ponderou, nas reuniões de abril, maio e julho, que o fato da inflação se encontrar
+     em patamares elevados seguia refletindo, em grande parte, os efeitos do realinhamento
+     dos preços domésticos em relação aos internacionais e do realinhamento dos preços
+     administrados em relação aos livres. O Comitê considerou ainda que, dentre outros
+     fatores, esses ajustes de preços relativos na economia tornavam o balanço de riscos
+     para a inflação desfavorável para 2015 e contribuíam para que a inflação se elevasse
+     no curto prazo e tendesse a permanecer elevada no ano. Diante do exposto, avaliando
+     o cenário macroeconômico e as perspectivas para a inflação, o Copom decidiu, nas três
+     reuniões, por unanimidade, elevar a taxa Selic em 0,50 p.p., para 13,25% a.a., 13,75%
+     a.a. e 14,25% a.a., respectivamente.
+
+
+
+
+                                                                           II Moeda e Crédito   41
+Na reunião de setembro, o Copom avaliou que o cenário de convergência da inflação
+para 4,5% no final de 2016 tem se mantido, apesar de certa deterioração no balanço de
+riscos. Para o Comitê, de um lado, os avanços alcançados no combate à inflação – a
+exemplo de sinais benignos vindos de indicadores de expectativas de médio e longo
+prazo – mostravam que a estratégia de política monetária estava na direção correta.
+Nesse cenário, o Copom decidiu, por unanimidade, manter a taxa Selic em 14,25% a.a.,
+sem viés. O Comitê entendeu que a manutenção desse patamar da taxa básica de juros,
+por período suficientemente prolongado, é necessária para a convergência da inflação
+para a meta no final de 2016. Nas reuniões de outubro e novembro, avaliando o cenário
+macroeconômico, as perspectivas para a inflação e o atual balanço de riscos, o Copom
+decidiu manter a taxa Selic em 14,25% a.a. O Comitê entendeu que a manutenção
+desse patamar da taxa básica de juros, por período suficientemente prolongado, era
+necessária para a convergência da inflação para a meta no horizonte relevante da política
+monetária e ressaltou que a política monetária se manteria vigilante para a consecução
+desse objetivo.
+
+
+
+
+Agregados Monetários
+
+A trajetória dos agregados monetários em 2015 evidenciou, a exemplo do ocorrido
+no ano anterior, o processo de desaceleração da atividade econômica, aumento das
+taxas de juros e arrefecimento das operações de crédito. Nesse cenário, houve redução
+nominal nos meios de pagamentos mais restritos, consistente com o recuo no consumo
+das famílias, e crescimento dos agregados mais amplos, influenciado, em especial, pela
+capitalização dos juros em seus componentes.
+
+A média dos saldos diários de M1 atingiu R$332,3 bilhões ao final de dezembro. O
+recuo anual de 5,2% repercutiu variações de 4,0% no saldo do papel-moeda em poder
+do público e de -14,6% no dos depósitos à vista. Considerados dados dessazonalizados
+e deflacionados pelo IPCA, o M1 decresceu 6,3% em relação a dezembro de 2014.
+
+                                                Gráfico 2.1
+                       Meios de pagamento (M1) – Velocidade-renda1/
+  22
+
+  21
+
+  20
+
+  19
+
+  18
+
+  17
+
+  16
+
+  15
+
+  14
+    Mar        Jun       Set      Dez      Mar        Jun       Set       Dez      Mar        Jun     Set   Dez
+    2013                                   2014                                    2015
+1/ Definida como a razão entre o PIB acumulado de doze meses a valores correntes e o saldo médio do
+   agregado monetário.
+
+
+
+
+42     Boletim do Banco Central do Brasil – Relatório Anual 2015
+                                                   Gráfico 2.2
+                  Papel-moeda em poder do público – Média dos saldos diários –
+                               Variação percentual em 12 meses
+14
+
+12
+
+10
+
+ 8
+
+ 6
+
+ 4
+
+ 2
+   Abr      Jun   Ago   Out   Dez   Fev    Abr   Jun    Ago   Out    Dez   Fev    Abr   Jun   Ago   Out   Dez
+  2013                              2014                                   2015
+
+
+                                                       Gráfico 2.3
+                              Depósitos à vista – Média dos saldos diários –
+                                   Variação percentual em 12 meses
+ 15
+
+ 10
+
+  5
+
+  0
+
+  -5
+
+ -10
+
+ -15
+
+ -20
+      Abr   Jun   Ago   Out   Dez   Fev    Abr   Jun    Ago    Out   Dez   Fev    Abr   Jun   Ago   Out   Dez
+     2013                           2014                                   2015
+
+
+A velocidade renda do M1 – relação entre o PIB a valores correntes e o saldo médio
+do agregado – passou de 16,2, ao final de 2014, para 17,8, em dezembro de 2015.
+
+Os meios de pagamento somaram R$2,3 trilhões no conceito M2, aumentando 6,3% no
+ano. O saldo de títulos privados variou 13,9%, destacando-se os resgates líquidos de
+R$55,9 bilhões em depósitos a prazo e de R$53,6 bilhões nos depósitos de poupança.
+
+O agregado M3 totalizou R$4,8 trilhões. O aumento anual de 10,2% foi influenciado, em
+parte, pela expansão de 15,3% nas quotas de fundos de investimento, que registraram
+captação líquida de R$23,5 bilhões no ano. O M4, que agrega M3 e os títulos públicos
+de detentores não financeiros, atingiu R$5,6 trilhões no final de 2015, elevando-se
+11,2% no ano.
+
+A base monetária restrita registrou saldo médio diário de R$256,4 bilhões em dezembro.
+O recuo anual de 1,0% repercutiu variações de 2,8% no papel-moeda emitido e de -19,9%
+nas reservas bancárias. Considerados saldos de final de período, a base monetária somou
+R$255,3 bilhões no final de 2015. A redução anual de R$8,2 bilhões foi condicionada
+pelo impacto contracionista das operações com títulos públicos federais (R$124 bilhões),
+dos depósitos compulsórios (R$23,1 bilhões) e das operações com o setor externo
+(R$15 bilhões), e pelo efeito expansionista dos ajustes das operações com derivativos
+
+
+
+                                                                                          II Moeda e Crédito 43
+                                                                                       Gráfico 2.4
+                                                                   Base monetária e meios de pagamento
+                                                                              Média dos saldos diários
+                                                Base monetária                                                                            Meios de pagamento (M1)
+                                  260                                                                                             360
+                                  240                                                                                             330
+                                  220                                                                                             300
+                                  200                                                                                             270
+                                  180                                                                                             240
+
+
+
+
+                                                                                              R$ bilhões
+   R$ bilhões
+
+
+
+
+                                  160                                                                                             210
+                                  140                                                                                             180
+                                  120                                                                                             150
+                                  100                                                                                             120
+                                   80                                                                                              90
+                                   60                                                                                              60
+                                   40                                                                                              30
+                                   20                                                                                               0
+                                    0                                                                                                   Mar Jun     Set Dez Mar Jun      Set Dez
+                                          Mar Jun     Set    Dez    Mar Jun     Set    Dez                                              2014                2015
+                                          2014                      2015
+                                                                                                                                   Depósitos à vista
+                                Reservas bancárias             Papel-moeda emitido                                                 Papel-moeda em poder do público
+
+
+                                               Base monetária                                                                           Meios de pagamento (M1)
+                                 15                                                    15                                        20                                             20
+Variações percentuais mensais
+
+
+
+
+                                                                                                 Variações percentuais mensais
+
+
+
+
+                                 10                                                                                              15                                             15
+                                                                                       10
+                                                                                                                                 10                                             10
+                                     5
+                                                                                       5                                          5                                             5
+                                     0
+                                                                                                                                  0                                             0
+                                                                                       0
+                                  -5
+                                                                                                                                  -5                                            -5
+
+                                 -10                                                 -5                                          -10                                         -10
+                                     Mar Jun    Set     Dez    Mar Jun    Set     Dez                                              Mar Jun    Set    Dez Mar Jun   Set    Dez
+                                     2014                      2015                                                                2014                  2015
+
+                                               Variações mensais                                                                        Variações acumuladas em 12 meses
+
+
+
+
+(R$89,7 bilhões) e da movimentação da conta única do Tesouro Nacional, excluídas
+as operações com títulos públicos (R$59,7 bilhões).
+
+A base monetária ampliada – um indicador da dívida monetária e mobiliária federal de
+alta liquidez que agrega a base monetária restrita, os depósitos compulsórios em espécie
+e os títulos públicos federais fora do Banco Central registrados no Sistema Especial de
+Liquidação e Custódia (Selic) – totalizou R$4,2 trilhões ao final de dezembro, elevando-
+                                                                                      Gráfico 2.5
+                                                            Haveres financeiros – Em percentual do PIB1/
+                                     M2                                                                                                                         M3 e M4
+                                40                                                                                                                                         110
+                                                                                                                                                                           105
+                                38
+                                                                                                                                                                           100
+
+                                36                                                                                                                                         95
+     %                                                                                                                                                                           %
+                                                                                                                                                                           90
+                                34                                                                                                                                         85
+                                                                                                                                                                           80
+                                32
+                                                                                                                                                                           75
+                                30                                                                                               70
+                                  Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez
+                                 2014                                            2015
+                                                              M2                             M3                                                      M4
+1/ Refere-se a estimativa do PIB dos 12 últimos meses encerrados no mês de referência.
+
+
+
+
+44                               Boletim do Banco Central do Brasil – Relatório Anual 2015
+se 18,6% em 2015. Esse desempenho refletiu, em grande parte, a atualização da dívida
+mobiliária federal em poder do mercado.
+
+Os multiplicadores da base monetária restrita7 e da base monetária ampliada8 não
+apresentaram tendência pronunciada em qualquer direção ao longo de 2015, registrando
+em ambos o índice de 1,3 ao final do período.
+
+O CMN e o Banco Central, objetivando ajustar as condições de liquidez do sistema bancário,
+promoveram, em 28 de maio, alterações nas regras para os recolhimentos compulsórios:
+
+-   a Circular nº 3.755, reduziu a exigibilidade adicional sobre depósitos de poupança
+    de 10,0% para 5,5%;
+
+-   a Circular nº 3.756 elevou a alíquota do compulsório sobre recursos a prazo de
+    20,0% para 25,0%;
+
+-   a Circular nº 3.757 elevou o percentual do encaixe obrigatório sobre depósitos de
+    poupança no âmbito do Sistema Brasileiro de Poupança e Empréstimo (SBPE) de
+    20,0% para 24,5%, possibilitando que até 18,0% do encaixe seja cumprido com a
+    dedução correspondente ao saldo dos financiamentos para a aquisição de imóveis
+    residenciais nas condições do Sistema Financeiro da Habitação (SFH). Para a
+    poupança rural a alíquota foi elevada de 13,0% para 15,5%;
+
+-   a Resolução 4.410 estipulou que apenas os certificados de recebíveis imobiliários
+    (CRI) com lastro em financiamentos habitacionais no âmbito do SFH poderiam
+    ser utilizados para atendimento da exigibilidade de aplicação de recursos captados
+    em depósitos de poupança no âmbito do SFH. Até então, era permitido o cômputo
+    de CRI com lastro em financiamento imobiliário de qualquer natureza, inclusive
+    comercial ou industrial.
+
+Adiiconalmente, em 16 de dezembro de 2015, por intermédio da Circular nº 3.775, o
+Banco Central promoveu os seguintes ajustes nas regras dos recolhimentos compulsórios:
+
+-   aumento, de R$44 milhões para R$70 milhões, no valor a ser deduzido da base de
+    cálculo no âmbito dos recursos à vista;
+
+-   admissibilidade, no limite de dedução de 18,0% do compulsório de poupança, além
+    das operações de financiamentos habitacionais nas condições do SFH, das linhas de
+    crédito para projetos no âmbito do Programa de Aceleração do Crescimento (PAC)
+    (limitada a 15% dos 18%).
+
+
+7/ Relação entre os saldos médios diários de M1 e da base monetária restrita.
+8/ Relação entre os saldos de final de período de M4 e da base monetária ampliada.
+
+
+
+
+                                                                                     II Moeda e Crédito 45
+Quadro 2.1 – Alíquotas de recolhimento sobre encaixes obrigatórios
+Em percentual
+Período      Rec.a        Dep. a Dep. de poupança1/           Oper. Recursos DI Pos. vendida               FIF       FIF       FIF
+                     1/       1/
+             vista        prazo       Rural     Demais         de           de Soc. de    de câmbio c. prazo30 dias60 dias
+                2/
+                                              modalidades crédito Arrend. Merc.
+
+2000 Mar             55           0      15              15             0            -            -              0         0         0
+       Jun           45       "          "               "          "                -            -          "         "         "
+2001 Set             "        10         "               "          "                -            -          "         "         "
+2002 Jun             "        15         "               "          "                -            -          "         "         "
+       Jul           "        "          20              20         "                -            -          "         "         "
+2003 Fev             60       "          "               "          "                -            -          "         "         "
+       Ago           45       "          "               "          "                -            -          "         "         "
+                                                                                     3/
+2008 Mai             "        "          "               "          "               5             -          "         "         "
+                                                                                     3/
+       Jul           "        "          "               "          "              10             -          "         "         "
+                                                                                     3/
+       Set           "        "          "               "          "              15             -          "         "         "
+       Out           42       "          "               "          "                "            -          "         "         "
+       Nov           "        "          15              "          "                "            -          "         "         "
+                                                                                     4/
+2009 Jan             "        "          "               "          "               0             -          "         "         "
+       Set           "      13,5         "               "          "                "            -          "         "         "
+2010 Mar             "        15         "               "          "                "            -          "         "         "
+       Jun           43       "          16              "          "                "            -          "         "         "
+       Dez           "        20         "               "          "                "            -          "         "         "
+                                                                                                      5/
+2011 Abr             "        "          "               "          "                "          60           "         "         "
+       Jun           "        "         17               "          "                "            "          "         "         "
+                                                                                                      6/
+       Jul           "        "          "               "          "                "          60           "         "         "
+2012 Jul             44       "          "               "          "                "            "          "         "         "
+       Set           "        "          "               "          "                "            "          "         "         "
+       Out           "        "          "               "          "                "            "          "         "         "
+                                                                                                      7/
+       Dez           "        "          "               "          "                "            "          "         "         "
+                                                         "
+2013 Jul             "        "         18               "          "                "            07/        "         "         "
+                                                         "
+2014 Jul             45       "          "               "          "                "            "          "         "         "
+       Out           "        "         13               "          "                "            "          "         "         "
+2015 Jun             "        "        15,5           24,5          "                "            "          "         "         "
+       Ago           "        25         "               "          "                "            "          "         "         "
+1/ A partir de agosto/2002, começou a vigorar recolhimento adicional sobre os recursos a vista (3%), depósitos a prazo (3%)
+   e depósitos de poupança (5%). A partir de outubro/2002, as alíquotas dos recolhimentos adicionais sobre os recursos a
+   vista, depósitos a prazo e depósitos de poupança passaram para 8%, 8% e 10%, respectivamente. Em outubro de 2008,
+   as alíquotas dos recolhimentos adicionais sobre recursos à vista e depósitos a prazo passaram para 5%.
+   A partir de janeiro/2009, a alíquota adicional sobre os recursos a prazo passou para 4%. Em março/2010, as alíquotas
+   dos recolhimentos adicionais sobre recursos à vista e depósitos a prazo elevaram-se para 8%. E, em dezembro/2010,
+   as alíquotas dos recolhimentos adicionais sobre recursos à vista e depósitos a prazo subiram para 12%. Em julho/2012
+   a alíquota do recolhimento adicional sobre recursos à vista passou para 6%. Em setembro/2012 alíquota do adicional
+   sobre recursos à vista foi reduzida para zero. Em outubro/2012 a alíquota do recolhimento adicional sobre depósitos
+   a prazo passou para 11%. Em junho/2015 a alíquota dos recolhimentos adicionais sobre os depósitos de poupança
+   passou para 5,5%.
+2/ A partir de julho/1995, a incidência do compulsório refere-se exclusivamente à média aritmética dos saldos diários de
+   cada período de cálculo.
+3/ Inclui, também, 100% da variação, se positiva, da base de cálculo definida em 31 de janeiro de 2008.
+4/ Os DI captados de sociedades de arrendamento mercantil foram incluídos na base de cálculo da exigibilidade de
+   recolhimento compulsório sobre depósitos a prazo.
+5/ Sobre a soma das posições vendidas (saldo diário) menos as posições compradas deduzidas do menor valor entre
+   US$3 bilhões e o nivel I do Patrimônio de Referência.
+6/ Sobre a soma das posições vendidas (média móvel de cinco dias consecutivos) menos as posições compradas deduzidas
+   do menor valor entre US$1 bilhão e o nivel I do Patrimônio de Referência.
+7/ Sobre a soma das posições vendidas (média móvel de cinco dias consecutivos) menos as posições compradas deduzidas
+   do valor de US$3 bilhões.
+
+
+
+
+46   Boletim do Banco Central do Brasil – Relatório Anual 2015
+Quadro 2.2 – Haveres financeiros
+Saldos em final de período                                                     R$ bilhões
+Período                                       M1         M2         M3           M4
+
+
+2014 Jan                                         313,1    1 941,7    3 827,9      4 416,6
+      Fev                                        316,2    1 960,7    3 853,2      4 475,2
+      Mar                                        309,9    1 972,6    3 877,1      4 511,2
+      Abr                                        309,2    1 983,4    3 914,7      4 555,1
+      Mai                                        303,7    2 002,4    3 968,5      4 620,8
+      Jun                                        305,8    2 022,9    4 001,6      4 676,7
+      Jul                                        302,3    2 031,6    4 058,0      4 727,6
+      Ago                                        306,5    2 048,2    4 160,0      4 838,9
+      Set                                        314,0    2 072,3    4 204,5      4 876,2
+      Out                                        312,8    2 081,0    4 233,9      4 940,0
+      Nov                                        326,3    2 107,5    4 282,3      4 999,8
+      Dez                                        351,6    2 150,7    4 319,5      4 993,1
+
+2015 Jan                                         321,7    2 127,3    4 335,5      5 049,0
+      Fev                                        319,0    2 130,8    4 348,0      5 065,3
+      Mar                                        315,4    2 127,1    4 370,4      5 140,8
+      Abr                                        306,9    2 135,9    4 406,2      5 167,9
+      Mai                                        305,9    2 151,9    4 475,4      5 247,2
+      Jun                                        306,0    2 154,2    4 479,8      5 277,1
+      Jul                                        299,4    2 161,9    4 507,2      5 278,8
+      Ago                                        297,3    2 163,4    4 518,8      5 313,9
+      Set                                        295,8    2 167,5    4 540,7      5 319,4
+      Out                                        297,5    2 180,6    4 614,4      5 380,3
+      Nov                                        310,1    2 213,9    4 649,8      5 430,1
+      Dez                                        333,7    2 271,5    4 745,4      5 559,4
+
+
+
+
+Operações de crédito do sistema financeiro
+
+As operações de crédito do Sistema Financeiro Nacional (SFN) repetiram, em 2015, a
+perda de dinamismo observada no ano anterior, evolução condicionada, particularmente,
+pelo impacto da retração da atividade econômica sobre as contratações de operações
+com recursos livres. Embora com menor intensidade, o segmento de crédito direcionado
+registrou desaceleração na demanda de recuros do BNDES para investimentos e nas
+operações de crédito imobiliário, trajetória associada, também, pelas condições mais
+restritivas na oferta de recursos. A evolução das taxas ativas de juros repercutiu a
+trajetória da taxa básica de juros, consistente com o processo de ajuste macroeconômico
+em curso no país. O mercado de crédito apresentou, em 2015, crescimento dos spreads,
+dos níveis de inadimplência e dos prazos médios das contratações.
+
+Nesse cenário, o saldo total do crédito do sistema financeiro somou R$3.219 bilhões ao
+final de 2015, aumentando 6,7% no ano (11,3% em 2014 e 14,5% em 2013), e a razão
+
+
+
+
+                                                                     II Moeda e Crédito 47
+Quadro 2.3 – Evolução do crédito
+                                                                                                               R$ bilhões
+                                         2013              2014              2015             Variação %
+                                                                                                 2014            2015
+
+Total                                           2.711,4           3.017,5           3.219,5          11,3               6,7
+Pessoas jurídicas                               1.465,7           1.605,4           1.707,2             9,5             6,3
+ Recursos livres                                 764,1              793,4            832,0              3,8             4,9
+ Direcionados                                    701,6              812,0            875,3           15,7               7,8
+Pessoas físicas                                 1.245,7           1.412,1           1.512,2          13,4               7,1
+ Recursos livres                                 742,2              782,8            805,3              5,5             2,9
+ Direcionados                                    503,5              629,3            706,9           25,0            12,3
+
+Participação %:
+Total/PIB                                         51,0               53,1             54,5
+Pes. jurídicas/PIB                                27,6               28,2             28,9
+Pessoas físicas/PIB                               23,4               24,8             25,6
+Recursos livres/PIB                               28,3               27,7             27,7
+R. direcionados/PIB                               22,7               25,3             26,8
+
+
+crédito/PIB atingiu 54,5%, elevando-se 1,4 p.p. no ano. As carteiras de pessoas jurídicas
+e de pessoas físicas totalizaram, na ordem, R$1.707 bilhões e R$1.512 bilhões, com
+elevações anuais respectivas de 6,3% e 7,1% (9,5% e 13,4%, em 2014, respectivamente).
+
+As operações contratadas com recursos livres (50,9% da carteira total do sistema
+financeiro) atingiram R$1.637 bilhões em dezembro, elevando-se 3,9% no ano. A
+carteira das pessoas físicas somou R$805 bilhões, com aumento de 2,9% no ano,
+destacando-se as elevações nas modalidades crédito consignado (8,6%) e cartão de
+crédito (7,4%), cujas concessões variaram -17,0% e 3,7%, respectivamente, no ano.
+Evidenciando o cenário de distensão no mercado de trabalho e recuo nos índices de
+confiança dos consumidores, as operações destinadas à aquisição de veículos e de
+outros bens diminuíram 12,5% e 6,8%, respectivamente, em 2015.
+
+
+Quadro 2.4 – Crédito a pessoas jurídicas
+                                                                                                               R$ bilhões
+                                                          2013        2014           2015        Variação %
+                                                                                                   2014           2015
+
+Recursos livres                                             764,1           793,4       832,0            3,8            4,9
+ Capital de giro                                            385,2           392,4       378,7            1,9         -3,5
+ Conta garantida                                             44,0            45,5        39,9            3,4        -12,2
+ ACC                                                         42,5            52,5        67,3           23,7        28,0
+ Financ. a exportações                                       50,3            57,5        68,4           14,2        19,0
+ Demais                                                     242,0           245,5       277,7            1,4        13,1
+Recusos direcionados                                        701,6           812,0       875,3           15,7            7,8
+ BNDES                                                      514,5           595,2       633,4           15,7            6,4
+ Imobiliário                                                 53,8            66,2        72,7           23,1            9,8
+ Rural                                                       69,6            74,3        77,4            6,7            4,2
+ Demais                                                      63,8            76,3        91,8           19,6        20,4
+
+
+
+
+48      Boletim do Banco Central do Brasil – Relatório Anual 2015
+Quadro 2.5 – Crédito a pessoas físicas
+                                                                                                R$ bilhões
+                                      2013          2014          2015          Variação %
+                                                                                   2014           2015
+
+Recursos livres                           742,2        782,8         805,3                5,5            2,9
+ Crédito pessoal                          317,7        353,1         380,0            11,2               7,6
+   Do qual: consignado                    221,9        252,2         273,9            13,7               8,6
+ Aquisição de veículos                    192,8        184,1         161,1            -4,5           -12,5
+ Cartão de crédito                        144,6        160,8         172,7            11,2               7,4
+ Cheque especial                             23,3          24,5          24,6             5,0            0,2
+ Demais                                      63,8          60,2          67,1         -5,6           11,4
+Recusos direcionados                      503,5        629,3         706,9            25,0           12,3
+ BNDES                                       37,1          43,2          46,0         16,5               6,6
+ Imobiliário                              337,2        431,6         499,6            28,0           15,7
+ Rural                                    119,6        146,1         153,7            22,2               5,2
+ Demais                                       9,7           8,4           7,5        -13,6           -10,4
+
+
+O estoque das operações de crédito com recursos livres atingiu R$832 bilhões no
+segmento de pessoas jurídicas, elevando-se 4,9% no ano, apesar da redução de 2,1%
+nas concessões. Destacaram-se os aumentos nas modalidades desconto de duplicatas
+(18,3%) e outros créditos livres (32%), e na carteira de Adiantamentos sobre Contratos de
+Câmbio (28%). Em sentido inverso, as operações de capital de giro – que representaram
+45,5% da carteira de crédito livre de empresas – e as relativas à conta garantida recuaram
+3,5% e 12,2%, respectivamente, no ano.
+
+Os empréstimos com recursos direcionados totalizaram R$1.582 bilhões no final do ano,
+elevando-se 9,8% no ano (19,6% em 2014). A carteira de pessoas físicas cresceu 12,3%,
+para R$707 bilhões, destacando-se o aumento de 15,7% na modalidade financiamentos
+imobiliários, que havia registrado expansão de 28,0% em 2014. Os desembolsos dessa
+modalidade recuaram 19,4% no ano, para R$108,7 bilhões em 2015, evolução consistente
+com a redução dos limites de financiamento e com o cenário de elevação das taxas
+de juros e retração econômica. A carteia de pessoas jurídicas aumentou 7,8%, para
+R$875 bilhões, no ano, salientando-se que os financiamentos para investimentos com
+recursos do BNDES – condicionados, principalmente, pela execução de cronogramas
+de desembolsos contratados anteriormente e pelo efeito da depreciação cambial nos
+contratos indexados em moeda estrangeira – cresceram 7,6% no período.
+
+Ainda no âmbito dos recursos direcionados, o estoque das operações de crédito rural
+para pessoas físicas e jurídicas variou 4,9% no ano (16,5% em 2014), situando-se em
+R$231 bilhões em dezembro. Houve variações respectivas de 7,0%, 7,0% e -15,1%
+nas modalidades custeio, investimentos e comercialização (14,1%, 25,1% e -14,5%,
+na ordem, em 2014).
+
+A classificação das operações de crédito conforme o setor de atividade do tomador
+indica que o saldo das operações contratadas pela indústria somou R$833 bilhões ao
+
+
+
+
+                                                                                 II Moeda e Crédito 49
+final de 2015, elevando-se 6,5% no ano. Descaram-se os aumentos respectivos de 15,8%
+e 4,1% nas atividades serviços industriais de utilidade pública (eletricidade e gás) e
+indústria de transformação, e o recuo de 4,3% na carteira das empresas de construção.
+O estoque de créditos contratado pelo setor de serviços totalizou R$806 bilhões em
+dezembro de 2015, ressaltando-se que o aumento anual de 5,3% foi influenciado, em
+especial, pelas elevações nas carteiras da administração pública (24,5%) e da atividade
+transportes (8,7%). O saldo dos empréstimos para o comércio registrou estabilidade,
+em R$307 bilhões, no ano.
+                                                                                  Gráfico 2.6
+      Direcionamento do crédito para atividades econômicas – Sistema Financeiro
+Composição % no saldo
+
+     30      28,2          27,7
+     25
+                                                                                 19,2
+     20                                                                                            18,0
+     15                                                                                                                                                12,7          12,1
+                                                           10,9           11,9                            9,7
+     10                                                                                                                   9,9
+                                  7,3                6,6                                                                        6,2              7,2                                        6,7
+                                                                                                                                                                             5,8
+     5
+     0
+               transformação
+
+
+
+
+                                                                  SIUP*
+
+
+
+
+                                                                                                            Transportes
+                                        Construção
+
+
+
+
+                                                                                                                                 Administração
+
+
+
+
+                                                                                                                                                                                   Outros
+                                                                                        Comércio
+
+
+
+
+                                                                                                                                                              Out.serviços
+                  Indústria
+
+
+
+
+                                                                                                                                   Pública
+
+
+
+                                                                                 2014                           2015
+  *Serviços Industriais de Utilidade Pública
+
+
+O saldo das operações de crédito concedidas pelos bancos públicos atingiu R$1.797
+bilhões em dezembro, elevando-se 10,7% no ano e passando a representar 55,8% da
+carteira total do sistema financeiro (53,8% em 2014). Os empréstimos efetuados pelas
+instituições privadas nacionais e pelas instituições estrangeiras variaram, na ordem,
+-0,5%, para R$948 bilhões, e 7,6%, para R$475 bilhões, no ano, com participações
+respectivas de 29,4% e 14,7% no total das operações de crédito do sistema financeiro
+(31,6% e 14,6%, na ordem, em 2014).
+
+A segmentação por tipo de cliente evidencia que a carteira de crédito do setor privado
+somou R$2.958 bilhões ao final de 2015, com aumento anual de 5,3% (9,7% em 2014),
+resultado de expansões respectivas de 7,1% e de 3,4% nos estoques das operações com
+pessoas físicas e com pessoas jurídicas. A carteira do setor público totalizou R$261
+bilhões ao final de dezembro, salientando-se que o aumento anual de 26,3% (38,3%
+em 2014) repercutiu expansões respectivas de 32% e 21,5% nas esferas do governo
+federal e dos estados e municípios.
+
+
+
+
+Taxas de juros e inadimplência
+
+A taxa média de juros das operações de crédito do sistema financeiro, consideradas
+operações com recursos livres e direcionados, cresceu 6,1 p.p. no ano (1,4 p.p. em
+
+
+
+50        Boletim do Banco Central do Brasil – Relatório Anual 2015
+2014), atingindo 29,8% a.a. em dezembro. A taxa atingiu 47,3% a.a. no segmento de
+recursos livres e 9,8% a.a. no de recursos direcionados, aumentando 10 p.p. e 2 p.p.,
+respectivamente no ano.
+
+                                             Gráfico 2.7
+                             Taxas de juros – Crédito a pessoas físicas
+Recursos livres (%)                                                                Recursos direcionados (%)
+ 65                                                                                                            10,5
+
+ 60                                                                                                            10,0
+ 55
+                                                                                                               9,5
+ 50
+                                                                                                               9,0
+ 45
+                                                                                                               8,5
+ 40
+                                                                                                               8,0
+ 35
+
+ 30                                                                                                            7,5
+
+ 25                                                                                                            7,0
+   Dez      Fev       Abr       Jun       Ago   Out   Dez       Fev    Abr   Jun       Ago      Out      Dez
+  2013      2014                                                2015
+                      Recursos livres e total               Total              Recursos direcionados
+
+
+A taxa média de juros atingiu 37,9% a.a. no segmento de pessoas físicas. O aumento
+de 7,2 p.p. em relação a dezembro de 2014 repercutiu elevações de 14,1 p.p., para
+63,7% a.a., no âmbito das contratações com recursos livres (cartão de crédito rotativo,
+99,8 p.p.; cheque especial, 86 p.p.; crédito pessoal não consignado, 15,8 p.p.), e de 1,8
+p.p., para 9,7% a.a., no das operações com recursos direcionados (crédito rural, 3 p.p.).
+
+                                               Gráfico 2.8
+                                   Taxas de juros – Crédito a pessoas
+                                                jurídicas
+Recursos livres (%)                                                                Recursos direcionados (%)
+ 31                                                                                                            11,5
+ 29                                                                                                            11,0
+                                                                                                               10,5
+ 27
+                                                                                                               10,0
+ 25                                                                                                            9,5
+ 23                                                                                                            9,0
+ 21                                                                                                            8,5
+                                                                                                               8,0
+ 19
+                                                                                                               7,5
+ 17                                                                                                            7,0
+ 15                                                                                                            6,5
+   Dez      Fev       Abr       Jun       Ago   Out   Dez       Fev    Abr   Jun       Ago      Out      Dez
+  2013      2014                                                2015
+                      Recursos livres e total               Total              Recursos direcionados
+
+
+
+A taxa média de juros situou-se em 20,7% a.a. no segmento de pessoas jurídicas,
+elevando-se 4,2 p.p. no ano. Houve aumento de 5,6 p.p., para 29,8% a.a., no âmbito
+das operações contratadas com recursos livres (cheque especial, 84,6 p.p.; capital de
+giro, 5,2 p.p.; conta garantida, 8 p.p.), e de 2,4 p.p., para 10,0% a.a., no das efetuadas
+com recursos direcionados (financiamentos para investimentos do BNDES, 2,6 p.p.).
+
+O spread bancário das operações de crédito do sistema financeiro situou-se em 18,6 p.p.
+em dezembro de 2015. O aumento anual de 3,7 p.p. repercutiu variações respectivas
+
+
+
+
+                                                                                         II Moeda e Crédito 51
+de 5,1 p.p. e 1,7 p.p. nos indicadores relativos aos segmentos de pessoas físicas e de
+pessoas jurídicas, que atingiram, na ordem, 26,6 p.p. e 9,7 p.p.
+
+                                            Gráfico 2.9
+                               Spread médio das operações de crédito
+p.p. - Total e PF                                                                                            p.p. - PJ
+ 28                                                                                                                      11,0
+
+ 26                                                                                                                      10,5
+
+ 24                                                                                                                      10,0
+
+ 22                                                                                                                      9,5
+
+ 20                                                                                                                      9,0
+
+ 18                                                                                                                      8,5
+
+ 16                                                                                                                      8,0
+
+ 14                                                                                                                      7,5
+
+ 12                                                                                                                      7,0
+   Dez        Fev      Abr      Jun      Ago       Out      Dez        Fev        Abr    Jun    Ago    Out        Dez
+  2013        2014                                                     2015
+                                Total                                 PF                          PJ
+
+
+
+A inadimplência do sistema financeiro, consideradas operações com atrasos superiores
+a noventa dias, cresceu 0,7 p.p. no ano, totalizando 3,4% em dezembro. O indicador
+refletiu os aumentos respectivos de 0,5 p.p. e 0,7 p.p. nos segmentos de de pessoas
+físicas e de pessoas jurídicas, que registraram, na ordem, taxas de inadimplência de
+4,2% e 2,6%, em dezembro. A taxa atingiu 5,3% nas contratações com recursos livres
+e 1,4% nas pactuadas com recursos direcionados.
+                                                 Gráfico 2.10
+                                           Taxa de inadimplência1/
+%
+ 4,5
+
+
+
+
+ 3,5
+
+
+
+
+ 2,5
+
+
+
+
+ 1,5
+    Dez       Fev       Abr      Jun       Ago      Out         Dez        Fev     Abr    Jun    Ago    Out          Dez
+   2013       2014                                                         2015
+                                Total                                 PJ                          PF
+1/ Percentual da carteira com atraso superior a noventa dias.
+
+
+
+O prazo médio das concessões de crédito aumentou 11,7 meses, para 118,4 meses, em
+2015. Ocorreram elevações de 8,2 meses, para 165,4 meses, no segmento de pessoas
+físicas, e de 14,7 meses, para 81,8 meses no de pessoas jurídicas, com destaque para
+as ampliações de prazos nas concessões de repasses externos e nos financiamentos do
+BNDES.
+
+
+
+
+52     Boletim do Banco Central do Brasil – Relatório Anual 2015
+

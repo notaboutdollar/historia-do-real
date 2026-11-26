@@ -1,0 +1,862 @@
+IV
+     Finanças Públicas
+
+
+
+     Política orçamentária, fiscal e tributária
+
+     A Lei de Diretrizes Orçamentárias de 2015 (Lei nº 13.080, de 2 de janeiro de 2015)
+     fixou em R$95 bilhões a meta de superavit primário para o setor público consolidado
+     não financeiro, sendo R$83,9 bilhões no âmbito do Governo Central e R$11,1 bilhões no
+     dos governos estaduais. A Lei introduziu dispositivo que permite que o Governo Central
+     reduza a meta sob sua responsabilidade em até R$28,7 bilhões. Nesse contexto, a Lei
+     Orçamentária Anual de 2015 (Lei nº 13.115, de 20.4.2015) foi elaborada considerando
+     superavit primário de R$55,2 bilhões.
+
+     Objetivando o cumprimento da meta, o Governo Central adotou diversas medidas
+     de contenção de despesas e de recuperação da arrecadação de tributos. No âmbito do
+     controle de gastos, destacaram-se:
+
+     a) aumento das taxas de juros em diversas linhas de crédito, para reduzir os subsídios
+        pagos pelo Tesouro Nacional;
+
+     b) racionalização dos gastos de diversos programas de governo, com revisão das metas
+        (Decretos 8.456, de 22.5.2015, e 8.496, de 30.7.2015);
+
+     c) redução de R$9 bilhões no subsídio à Conta de Desenvolvimento Energético (CDE);
+
+     d) revisão das regras de concessão de pensão por morte e auxílio doença (Lei 13.135,
+        de 17.6.2015); e
+
+     e) modificações na legislação pertinente às políticas públicas de emprego financiadas
+        pelo Fundo de Amparo ao Trabalhador (FAT) – seguro desemprego, abono salarial
+        e seguro defeso (Lei 13.134, de 16.6.2015 e Resolução do Conselho Deliberativo
+        do Fundo de Amparo do Trabalhador (Codefat) nº 748, de 2.7.2015).
+
+     O Governo também promoveu alterações nas regras do Fundo de Financiamento ao
+     Estudante do Ensino Superior (FIES), anunciando novos limites de comprometimento,
+
+
+
+
+                                                                      IV Finanças Públicas   59
+prazos e taxas de juros (Portaria Normativa nº 21, de 26 de dezembro de 2014, do
+Ministério da Educação, e Resolução CMN 4.432, de 23.7.2015).
+
+Com relação à receita, destacaram-se as seguintes medidas destinadas a promover
+ganhos adicionais na arrecadação:
+
+a) revisão da desoneração do Imposto sobre Produtos Industrializados (IPI) incidente
+   sobre automóveis, móveis, laminados e painéis de madeira e cosméticos (Decretos
+   8.279 e 8.280, de 30.6.2014, e 8.393, de 28.1.2015);
+
+b) elevação das alíquotas do Programa de Integração Social/Contribuição para o
+   Financiamento da Seguridade Social (PIS/Cofins) incidentes sobre importações
+   (Lei 13.137, de 19.6.2015);
+
+c) aumento do Imposto sobre Operações Financeiras (IOF) incidente sobre as operações
+   de crédito para pessoas físicas (Decreto 8.392, de 20.1.2015);
+
+d) restabelecimento da cobrança da Contribuição de Intervenção no Domínio Econômico
+   (CIDE) sobre combustíveis (Decreto 8.395, de 28.1.2015);
+
+e) restabelecimento parcial da cobrança do PIS/Cofins sobre receitas financeiras
+   auferidas por pessoas jurídicas sujeitas ao regime de apuração não-cumulativa
+   (Decreto 8.426, de 1.4.2015);
+
+f) realinhamento de taxas e de preços públicos (Decreto 8.510, de 31.8.2015);
+
+g) revisão parcial da desoneração da folha de pagamentos das empresas (Lei 13.161,
+   de 31.8.2015); e
+
+h) elevação, de 15,0% para 20,0%, da alíquota da Contribuição Social sobre o Lucro
+   Líquido (CSLL) cobrada das instituições financeiras (Lei 13.169, de 6.10.2015).
+
+O impacto esperado das medidas mencionadas foi neutralizado pelo cenário de retração
+acentuada da atividade econômica, em ambiente de aumento da crise de confiança
+dos agentes econômicos, associado, parcialmente, à intensificação da ocorrência de
+eventos não-econômicos. Adicionalmente, ressalte-se o impacto sobre o desempenho
+fiscal decorrente de determinação do TCU para que a União realizasse pagamentos de
+passivos acumulados junto a bancos federais oficiais e ao FGTS. Tendo em vista que
+essa combinação de fatores, entre outros, impediria o cumprimento da meta de superavit
+primário estabelecida na Lei de Diretrizes Orçamentárias (LDO), foi promulgado
+normativo - Lei 13.199, de 3.12.2015 – autorizando que o Governo Central registrasse
+deficit primário de R$51,8 bilhões, podendo ser estendido até R$119,9 bilhões, para
+
+
+
+
+60   Boletim do Banco Central do Brasil – Relatório Anual 2015
+acomodar frustração de receitas com concessões (R$11,1 bilhões) e os pagamentos de
+passivos determinados pelo TCU mencionados anteriormente.
+
+
+
+
+Necessidades de financiamento do setor público
+
+O setor público registrou deficit primário de R$111,2 bilhões em 2015, representando
+1,88% do PIB, ante deficit de 0,58% do PIB no ano anterior. O aumento repercutiu os
+impactos da elevação de 1,6 p.p. do PIB no deficit do Governo Central, da melhoria
+do resultado dos governos regionais (-0,3 p.p.) e da estabilidade do resultado das
+empresas estatais.
+Quadro 4.1 – Necessidades de financiamento do setor público
+
+
+Discriminação                               2013                  2014                         2015
+                                                     1/                           1/
+                               R$ milhões % do PIB        R$ milhões   % do PIB        R$ milhões % do PIB1/
+
+Nominal                           157 550          3,0       343 916          6,0        613 035          10,8
+                       2/
+ Governo Central                  110 555          2,1       271 542          4,8        513 896              9,0
+ Governos estaduais                 36 557         0,7        59 714          1,0          73 260             1,3
+ Governos municipais                 7 420         0,1         4 982          0,1          15 830             0,3
+ Empresas estatais                   3 018         0,1         7 679          0,1          10 048             0,2
+
+Primário                           -91 306         -1,7       32 536          0,6        111 249              2,0
+                       2/
+ Governo Central                   -75 291         -1,4       20 472          0,4        116 656              2,1
+ Governos estaduais                -12 961         -0,2       13 246          0,2          -9 075             -0,2
+ Governos municipais                -3 376         -0,1       -5 455         -0,1           - 609             -0,0
+ Empresas estatais                     322         0,0         4 274          0,1           4 278             0,1
+
+Juros nominais                    248 856          4,7       311 380          5,5        501 786              8,8
+                       2/
+ Governo Central                  185 846          3,5       251 070          4,4        397 240              7,0
+ Governos estaduais                 49 518         0,9        46 468          0,8          82 335             1,4
+ Governos municipais                10 796         0,2        10 437          0,2          16 439             0,3
+ Empresas estatais                   2 696         0,1         3 405          0,1           5 771             0,1
+
+1/ Preços correntes.
+2/ Governo federal, Banco Central e INSS.
+
+
+
+As receitas do Tesouro Nacional somaram R$896,8 bilhões em 2015 (R$883,3 bilhões
+em 2014). Considerado o IPCA como deflator – as receitas registraram retração
+real de 6,8% no ano, destacando-se os recuos nas associadas a dividendos (42,8%),
+royalties do petróleo (34,2%), concessões (30,5%), Contribuição Social sobre o
+Lucro Líquido (13,8%) e IPI (10,8%). A redução na receita de royalties repercutiu,
+principalmente, o recuo no preço internacional do petróleo, enquanto o decréscimo
+na relativa a dividendos evidenciou a diminuição nos pagamentos recebidos do
+BNDES e da Petrobrás.
+
+
+
+
+                                                                                       IV Finanças Públicas    61
+                                                            Gráfico 4.1
+                             Necessidades de financiamento do setor público
+                             Superavit primário em (%) do PIB a preços correntes
+ 4
+
+ 3
+
+ 2
+
+ 1
+
+ 0
+
+-1
+
+-2
+  2002      2003       2004       2005        2006   2007     2008    2009        2010     2011        2012      2013      2014        2015
+
+
+As despesas do Tesouro Nacional atingiram R$710,4 bilhões em 2015, ante R$633,5
+bilhões em 2014. O crescimento real de 2,5%, também considerado o IPCA como
+deflator, reflete, em grande parte, o impacto dos pagamentos da União no âmbito dos
+Acórdãos do TCU nº 825/2015 e nº 3.297/2015, que tratam do pagamento de passivos
+com bancos federais oficiais, com a Finame e com o FGTS.
+
+Os juros nominais, apropriados por competência, totalizaram R$501,8 bilhões no ano,
+representando 8,50% do PIB. O crescimento anual de 3 p.p. do PIB foi condicionado,
+Quadro 4.2 – Resultado primário do Governo Central
+R$ milhões
+Discriminação                                                         2013               2014           2015              Variação %
+                                                                          (a)             (b)            (c)            (b)/(a)       (c)/(b)
+
+Receita total                                                        1 181 095        1 224 041        1 250 183            3,6           2,1
+
+ Tesouro Nacional                                                     871 154            883 285        896 811             1,4           1,5
+     Receita bruta                                                    895 619            906 083        929 024             1,2           2,5
+     Restituições (-)                                                     24 465          22 798         32 212             -6,8         41,3
+ Previdência Social                                                   307 147            337 503        350 272             9,9           3,8
+ Banco Central                                                             2 795           3 252          3 100            16,4           -4,7
+Transferências a estados e municípios                                 189 986            210 165        215 759            10,6           2,7
+Receita líquida total                                                 991 109         1013 875         1 034 425            2,3           2,0
+
+Despesa total                                                         914 115         1031 086         1 150 265           12,8          11,6
+
+ Tesouro Nacional                                                     552 999            633 518        710 376            14,6          12,1
+ Previdência Social                                                   357 003            394 201        436 090            10,4          10,6
+ Banco Central                                                             4 113           3 367          3 799           -18,1          12,8
+                                   1/
+Fundo Soberano do Brasil                                                         0                0            855                -             -
+
+                                         2/
+Resultado do Governo Central                                              76 994         -17 211        -114 986         -122,4         568,1
+ Tesouro Nacional                                                     128 168             39 602         -29 323          -69,1        -174,0
+ Previdência Social                                                    -49 856           -56 698         -85 818           13,7          51,4
+ Banco Central                                                             -1318           - 115              -699        -91,3         508,8
+
+Resultado primário/PIB – %                                                      1,4             -0,3           -1,9               -             -
+
+Fonte: Ministério da Fazenda/Secretaria do Tesouro Nacional
+1/ Para efeito do cálculo do superávit primário, essa rubrica é considerada receita do Tesouro Nacional.
+2/ (+) = superavit ; (-) = deficit .
+
+
+
+
+62     Boletim do Banco Central do Brasil – Relatório Anual 2015
+Quadro 4.3 – Receita bruta do Tesouro Nacional
+R$ milhões
+Discriminação                                                         2013           2014       2015            Variação %
+                                                                        (a)           (b)            (c)     (b)/(a)    (c)/(b)
+
+Receita total                                                        895 619 906 083 929 024                      1,2        2,5
+
+ Impostos e contribuições                                            753 642 764 724 798 826                      1,5        4,5
+ Demais receitas                                                     141 977 141 359 130 197                     -0,4       -7,9
+                                     1/
+      Compensações financeiras                                        36 451         39 373     28 201            8,0     -28,4
+      Diretamente arrecadadas                                         43 022         42 800     46 537           -0,5        8,7
+      Dividendos da União                                             17 142         18 940     12 073          10,5      -36,3
+      Concessões                                                      22 073          7 921          5 891     -64,1      -25,6
+      Contribuição para o plano da seguridade social (CPSS)           12 342         13 260     14 578            7,4        9,9
+      Outras                                                          10 947         19 065     22 917          74,1       20,2
+
+Fonte: Ministério da Fazenda/Secretaria do Tesouro Nacional
+1/ Receitas sobre a produção de petróleo e gás natural.
+
+Quadro 4.4 – Despesas do Tesouro Nacional
+R$ milhões
+Discriminação                                                 2013            2014            2015             Variação %
+                                                               (a)             (b)             (c)           (b)/(a)    (c)/(b)
+
+Despesas total                                                552 999         633 518         710 376           14,6       12,1
+
+  Pessoal e encargos sociais                                  202 744         219 834         235 764            8,4         7,2
+  Custeio e capital                                           348 144         411 117         472 218           18,1       14,9
+    Fundo de Amparo ao Trabalhador                             44 688          54 381          47 973           21,7      -11,8
+    Subsídios e subvenções econômicas                          10 212           8 985          58 930          -12,0      555,9
+    Benefícios assistenciais (Loas/RMV)                        33 944          38 558          42 538           13,6       10,3
+    Auxílio à CDE                                               7 868           9 208           1 261           17,0      -86,3
+    Outras despesas de custeio e capital                      251 432         299 986         321 515           19,3         7,2
+      Outras despesas de custeio                              188 208         222 450         265 983           18,2       19,6
+      Investimento                                             63 224          77 536          55 532           22,6      -28,4
+  Transferências do Tesouro ao Bacen                            2 112           2 566           2 394           21,5        -6,7
+
+Fonte: Ministério da Fazenda/Secretaria do Tesouro Nacional
+
+
+fundamentalmente, pelas elevações da taxa Selic e da variação do IPCA no ano,
+indexadores de parcelas significativas do endividamento líquido, e pelo resultado das
+operações de swap cambial no período.
+
+O resultado nominal do setor público, que agrega o resultado primário e os juros
+nominais apropriados, foi deficitário em R$613 bilhões em 2015 (10,38% do PIB,
+ante 6,08% do PIB em 2014). Seu financiamento ocorreu mediante expansões da
+dívida mobiliária e da dívida bancária líquida, neutralizadas, em parte, pelas reduções
+do financiamento externo líquido e das demais fontes de financiamento interno, que
+incluem a base monetária.
+
+
+
+
+                                                                                                      IV Finanças Públicas    63
+Quadro 4.5 – Usos e fontes – Setor público consolidado
+
+
+Discriminação                                 2013                       2014                  2015
+                                     R$ milhões % do PIB           R$ milhões % do PIB   R$ milhões % do PIB
+
+Usos                                     157 550          3,0         343 916      6,0      613 035     10,4
+  Primário                               -91 306         -1,7          32 536      0,6      111 249      1,9
+  Juros internos                         248 704          4,7         310 550      5,5      499 619      8,5
+     Juros reais                         133 139          2,5         220 705      3,9      210 926      3,6
+     Atualização monetária               115 566          2,2          89 845      1,6      288 694      4,9
+  Juros externos                             151          0,0            831       0,0        2 167      0,0
+
+Fontes                                   157 550          3,0         343 916      6,0      613 035     10,4
+ Financiamento interno                   179 126          3,4         334 882      5,9      631 515     10,7
+     Dívida mobiliária                   113 800          2,1         434 291      7,6      559 132      9,5
+     Dívida bancária                      45 736          0,9        -118 707     -2,1       74 358      1,3
+     Renegociações                               -          -               -        -            -        -
+      Estados                                    -          -               -        -            -        -
+      Municípios                                 -          -               -        -            -        -
+      Estatais                                   -          -               -        -            -        -
+     Demais                               19 043          0,4          19 298      0,3       -1 974     -0,0
+     Relacionamento TN/Bacen                 547          0,0               -        -            -        -
+  Financiamento externo                  -21 577         -0,4           9 034      0,2      -18 480     -0,3
+
+                    1/
+PIB em 12 meses                        5 316 455                    5 687 309             5 904 331
+
+1/ PIB a preços correntes.
+
+
+
+
+Dívida mobiliária federal
+
+A dívida mobiliária federal fora do Banco Central, avaliada pela posição de carteira,
+atingiu R$2.650,2 bilhões (44,9% do PIB) ao final de 2015, ante R$2.183,6 bilhões
+(38,4% do PIB) em 2014. O aumento repercutiu emissões líquidas de R$138,2 bilhões;
+incorporação de juros de R$322,4 bilhões; e o impacto de R$5,9 bilhões decorrente da
+depreciação do real frente ao dólar.
+
+Os títulos de responsabilidade do Tesouro Nacional totalizaram R$3.936,7 bilhões em
+dezembro de 2015, dos quais R$1.286,5 bilhões em poder do Banco Central e R$2.650,2
+bilhões em poder do mercado.
+
+A participação dos títulos prefixados no total da dívida recuou de 43,1%, ao final de
+2014, para 41,0%, ao final de 2015. No mesmo período, a representatividade dos títulos
+atrelados à taxa Selic passou de 19,2% para 23,6%; a dos vinculados à taxa de câmbio,
+de 0,6% para 0,7%; a dos indexados à Taxa Referencial (TR), de 0,5% para 0,4%; e a
+dos atrelados a índices de preços, de 36,7% para 34,3%.
+
+As operações primárias do Tesouro Nacional com títulos públicos federais registraram
+emissões líquidas de R$123,5 bilhões em 2015, com resgates de R$705,6 bilhões e
+
+
+
+64     Boletim do Banco Central do Brasil – Relatório Anual 2015
+Quadro 4.6 – Títulos públicos federais – Posição de carteira
+Saldos em R$ milhões
+Discriminação                       2009          2010            2011              2012             2013              2014               2015
+
+Responsabilidade do TN          2 036 230 2 307 143 2 534 897 2 823 336 2 986 224 3 301 051 3 936 680
+
+ Carteira do Bacen                  637 815       703 203         751 837           906 627           958 098 1 117 440 1 286 515
+  LTN                               132 191       112 341         148 877           262 538           325 004          406 237            427 315
+  LFT                               242 856       271 074         226 960           187 753           175 065          166 878            213 835
+  NTN                               262 768       319 788         376 000           456 336           458 030          544 325            645 365
+
+ Fora do Bacen                  1 398 415 1 603 940 1 783 060 1 916 709 2 028 126 2 183 611 2 650 165
+  LTN                               247 270       354 731         402 376           552 030           645 145          686 033            764 479
+  LFT                               500 224       521 705         548 664           424 949           395 065          418 587            626 192
+  BTN                                       18             13                10                5                 0             0                  0
+  NTN                               621 479       701 128         805 849           915 327           962 540 1 052 637 1 229 620
+  CTN/CFT-A/CFT-B/
+  CFT-C/CFT-D/CFT-E                  12 851          13 141        12 435            12 725            14 595           16 437             19 711
+  Créditos securitizados             12 058           9 096            9 719             8 217          7 642            7 054              7 693
+  TDA                                 4 516           4 125            4 008             3 456          3 140            2 862              2 472
+
+Em % do PIB                                42,0        41,3             40,8              39,9             38,1              38,4            44,9
+
+
+                                                           Gráfico 4.2
+                                             Títulos públicos federais
+                                             Participação por indexador
+100
+
+
+ 80
+
+
+ 60
+
+
+ 40
+
+
+ 20
+
+
+  0
+        2000   2001   2002   2003    2004     2005    2006      2007    2008       2009    2010      2011    2012       2013       2014    2015
+
+            Câmbio             Índices de preço                   Over/Selic                   Prefixado                  Outros
+
+
+Quadro 4.7 – Títulos públicos federais
+Participação percentual por indexador – Posição de carteira
+Índice de correção            2009            2010              2011              2012              2013              2014            2015
+
+Total – R$ milhões           1 398 415       1 603 940       1 783 061        1 916 709            2 028 126         2 183 611       2 650 165
+
+Câmbio                               0,7             0,6               0,6               0,6               0,6               0,6             0,7
+TR                                   1,2             0,8               0,8               0,6               0,5               0,5             0,4
+IGP-M                                4,6             4,5               4,0               4,0               4,0               3,9             3,7
+Over /Selic                         35,8           32,5            30,8              22,2               19,5              19,2              23,6
+Prefixado                           33,7           37,9            38,3              41,2               43,3              43,1              41,0
+IGP-DI                               0,4             0,3               0,2               0,1               0,1               0,1             0,1
+INPC                                 0,0             0,0               0,0               0,0               0,0               0,0             0,0
+IPCA                                23,6           23,3            25,4              31,4               32,0              32,7              30,6
+
+Total                           100,0             100,0           100,0             100,0             100,0             100,0              100,0
+
+
+
+
+                                                                                                                 IV Finanças Públicas            65
+colocações de R$829,1 bilhões. As operações de trocas, realizadas para alongar o
+prazo da dívida vincenda, totalizaram R$13,4 bilhões, com resgates antecipados de
+R$4,5 bilhões.
+
+O saldo médio diário das operações compromissadas no mercado aberto situou-se em
+R$920,9 bilhões em dezembro de 2015, elevando-se 7,3% no ano. A representatividade
+das operações de duas semanas a três meses recuou de 65,0%, em 2014, para 50,0%,
+em 2015, contrastando com os aumentos nas participações das operações com prazo
+superior a três meses, de 20,0% para 22,0%, e de curtíssimo prazo, de 15,0% para
+28,0%. No ano, as operações compromissadas registraram compras líquidas de títulos
+de R$6 bilhões e incorporação de juros de R$109 bilhões.
+
+                                              Gráfico 4.3
+                       Posição líquida de financiamento dos títulos
+                             públicos federais – Média diária
+ R$ bilhões
+  950
+  900
+  850
+  800
+  750
+  700
+  650
+  600
+  550
+  500
+        Mar      Jun      Set     Dez         Mar          Jun         Set     Dez    Mar       Jun     Set    Dez
+        2013                                  2014                                    2015
+
+
+                                                     Gráfico 4.4
+                        Operações compromissadas do Banco Central –
+                         Volume por prazo – Média dos saldos diários
+ R$ bilhões
+        600
+        550
+        500
+        450
+        400
+        350
+        300
+        250
+        200
+        150
+        100
+         50
+          0
+                Jan     Fev     Mar     Abr          Mai         Jun     Jul    Ago    Set      Out    Nov    Dez
+               2015
+
+               Até 2 semanas                  De 2 semanas a 3 meses                         De 3 a 7 meses
+
+A exposição total líquida nas operações de swap cambial atingiu R$426,8 bilhões em
+dezembro de 2015. O resultado dessas operações no ano (diferença entre a rentabilidade
+do Depósito Interfinanceiro (DI) e a variação cambial mais cupom) foi desfavorável ao
+Banco Central em R$89,7 bilhões, no conceito caixa, resultado considerado na apuração
+das necessidades de financiamento do setor público.
+
+A dívida mobiliária em mercado, exceto operações compromissadas, apresentava o
+seguinte cronograma de amortização em dezembro de 2015: vencimentos de 19,1%
+
+
+
+66   Boletim do Banco Central do Brasil – Relatório Anual 2015
+do total em 2016; de 12,0%, em 2017; e de 68,8% a partir de janeiro de 2018. O prazo
+médio de vencimento da dívida em dezembro atingiu 53,3 meses.
+
+
+
+
+Dívida Líquida do Setor Público
+
+A Dívida Líquida do Setor Público (DLSP) atingiu R$2.136,9 bilhões ao final de 2015,
+representando 36,2% do PIB, ante 33,1% do PIB ao final de 2014. O aumento anual de
+3,1 p.p. do PIB na relação DLSP/PIB refletiu as contribuições do déficit primário (1,9
+p.p.), da apropriação de juros nominais (8,5 p.p.), do ajuste de paridade da cesta de
+moedas que compõem a dívida externa líquida (0,4 p.p.), do reconhecimento de passivos
+(0,1 p.p.), da depreciação cambial de 47,0% no período (-6,5 p.p) e do crescimento do
+PIB corrente (-1,2 p.p.).
+
+Em relação à composição da DLSP, destacaram-se, em 2015, as elevações da parcela
+credora vinculada ao câmbio e das parcelas devedoras vinculadas à taxa Selic e à TJLP.
+
+A Dívida Bruta do Governo Geral (Governo Federal, Instituto Nacional do Seguro Social
+(INSS), governos estaduais e governos municipais) atingiu R$3.927,5 bilhões (65,5%
+do PIB) em dezembro de 2015, elevando-se 9,3 p.p. do PIB no ano. Destacaram-se as
+contribuições dos juros nominais apropriados sobre os passivos (7,6 p.p.), das emissões
+líquidas (2,3 p.p.) e do crescimento do PIB nominal (-2,1 p.p.).
+
+
+
+
+Quadro 4.8 – Evolução da Dívida Líquida do Setor Público
+
+Discriminação                                        2011               2012               2013
+                                                R$ milhões % PIB R$ milhões % PIB R$ milhões % PIB
+
+Dívida líquida total – Saldo                    1 508 547   34,5   1 550 083   32,3   1 626 335       30,6
+
+Dívida líquida – Variação acumulada no ano                           41 536    -2,2     76 252        -1,7
+                                         1/
+Fatores condicionantes (fluxos acum. ano):                           41 536     0,9     76 252         1,4
+Necessidade de financiamento do setor público                        108 912    2,3    157 550         3,0
+ Primário                                                           -104 951   -2,2    -91 306        -1,7
+ Juros nominais                                                      213 863    4,4    248 856         4,7
+                2/
+Ajuste cambial                                                       -56 560   -1,2     -95 923       -1,8
+ Dívida mobiliária interna indexada ao câmbio                         -3 171   -0,1      -4 643       -0,1
+ Dívida externa                                                      -53 389   -1,1     -91 280       -1,7
+                               3/
+Dívida externa – Outros ajustes                                       -5 011   -0,1     17 600         0,3
+Reconhecimento de dívidas                                             -5805    -0,1      -2427        -0,0
+Privatizações                                                             0     0,0       -547        -0,0
+                                  4/
+Efeito crescimento PIB – Dívida                                                -3,1                   -3,1
+
+PIB em R$ milhões                               4 373 658          4 805 913          5 316 455
+
+                                                                                              (continua)
+
+
+
+
+                                                                               IV Finanças Públicas    67
+Quadro 4.8 – Evolução da Dívida Líquida do Setor Público (continuação)
+
+
+Discriminação                                                                          2014                      2015
+                                                                               R$ milhões % PIB R$ milhões % PIB
+
+Dívida líquida total – Saldo                                                    1 883 147      33,1         2 136 888   36,2
+
+Dívida líquida – Variação acumulada no ano                                        256 812          2,5       253 741     3,1
+                                               1/
+Fatores condicionantes (fluxos acum. ano)                                         256 812          4,5       253 741     4,3
+Necessidade de financiamento do setor público                                     343 916          6,0       613 035    10,4
+ Primário                                                                          32 536          0,6       111 249     1,9
+ Juros nominais                                                                   311 380          5,5       501 786     8,5
+                2/
+Ajuste cambial                                                                     -96 075         -1,7      -385 743    -6,5
+  Dívida mobiliária interna indexada ao câmbio                                      -2 835         -0,0       -16 568    -0,3
+  Dívida externa                                                                   -93 239         -1,6      -369 175    -6,3
+                                   3/
+Dívida externa – Outros ajustes                                                    12 481          0,2         21 830    0,4
+Reconhecimento de dívidas                                                            -3511         -0,1         4619     0,1
+Privatizações                                                                            0          0,0            0     0,0
+                                   4/
+Efeito crescimento PIB – Dívida                                                                    -2,0                  -1,2
+
+PIB em R$ milhões                                                               5 687 309                   5 904 331
+
+1/ Os fatores condicionantes da dívida líquida como percentual do PIB consideram o total dos fatores dividido
+   pelo PIB acumulado nos últimos doze meses valorizado, segundo a fórmula:
+   (∑FatoresCondicionantes/PIB12MesesValorizado)*100. Não reflete a variação da dívida em percentagem do PIB.
+2/ Considera a soma dos efeitos mensais até o mês de referência.
+3/ Inclui ajuste de paridade da cesta de moedas que integram as reservas internacionais e a dívida externa e demais
+   ajustes da área externa.
+4/ Considera a variação da relação dívida/PIB devida ao crescimento verificado no PIB, calculada pela fórmula:
+   Dt-1/(PIBMêsAtual/PIBMêsBase) – Dt-1.
+
+Quadro 4.9 – Dívida Líquida do Setor Público
+
+Discriminação                                        2013                       2014                            2015
+                                            R$ milhões % do PIB        R$ milhões % do PIB            R$ milhões % do PIB
+Dívida fiscal líquida (G=E-F)                1 598 692         30,1     1 942 608         34,2            2 555 643     43,3
+Ajuste metodológico s/dívida
+interna (F)                                     106 878          2,0       104 042           1,8            87 474       1,5
+Dívida fiscal líquida com câmbio
+(E=A-B-C-D)                                  1 705 570         32,1     2 046 651         36,0            2 643 118     44,8
+Ajuste metodológico s/dívida
+externa (D)                                    -106 975         -2,0      -187 733         -3,3            -535 077      -9,1
+Ajuste patrimonial (C)                          103 763          2,0       100 252          1,8             104 871       1,8
+Ajuste de privatização (B)                      -76 024         -1,4       -76 024         -1,3             -76 024      -1,3
+Dívida líquida total (A)                     1 626 335         30,6     1 883 147         33,1            2 136 888     36,2
+ Governo federal                             1 090 393         20,5     1 272 707         22,4            1 500 582     25,4
+ Banco Central do Brasil                       -65 035         -1,2       -72 028         -1,3             -187 621     -3,2
+ Governos estaduais                            483 257          9,1       551 199          9,7              660 099     11,2
+ Governos municipais                            86 536          1,6        91 866          1,6              111 535      1,9
+ Empresas estatais                              31 183          0,6        39 402          0,7               52 292      0,9
+Dívida interna líquida                       2 341 011         44,0     2 669 547         46,9            3 289 112     55,7
+ Governo federal                             1 000 843         18,8     1 166 120         20,5            1 364 148     23,1
+ Banco Central do Brasil                       804 454         15,1       909 952         16,0             1236 016     20,9
+ Governos estaduais                            430 635          8,1       477 025          8,4              546 350      9,3
+ Governos municipais                            79 558          1,5        83 711          1,5               99 414      1,7
+ Empresas estatais                              25 521          0,5        32 739          0,6               43 184      0,7
+Dívida externa líquida                         -714 676        -13,4      -786 400        -13,8           -1152 224     -19,5
+ Governo federal                                 89 550          1,7       106 587          1,9             136 434       2,3
+ Banco Central do Brasil                       -869 490        -16,4      -981 979        -17,3           -1423 637     -24,1
+ Governos estaduais                              52 623          1,0        74 174          1,3             113 749       1,9
+ Governos municipais                              6 978          0,1         8 156          0,1              12 122       0,2
+ Empresas estatais                                5 663          0,1         6 663          0,1               9 107       0,2
+PIB em R$ milhões                            5 316 455                  5 687 309                         5 904 331
+
+
+
+68   Boletim do Banco Central do Brasil – Relatório Anual 2015
+Quadro 4.10 – Dívida líquida e bruta do Governo Geral1/
+
+
+Discriminação                                         2013                      2014                        2015
+                                             R$ milhões % do PIB R$ milhões % do PIB R$ milhões % do PIB
+
+Dívida Líquida do Setor Público
+(A=B+K+L)                                      1 626 335        30,6    1 883 147         33,1        2 136 888          36,2
+Dívida líquida do governo geral
+(B=C+F+I+J)                                    1 660 187        31,2    1 915 773         33,7        2 272 217          38,5
+  Dívida bruta do governo geral
+  (C=D+E)                                      2 747 997        51,7    3 252 449         57,2        3 927 523          66,5
+   Dívida interna (D)                          2 603 992        49,0    3 068 822         54,0        3 670 785          62,2
+   Dívida externa (E)                            149 659         2,8      189 294          3,3         262 411            4,4
+     Governo federal                              90 058         1,7      106 965          1,9         136 540            2,3
+     Governos estaduais                           52 623         1,0        74 174         1,3         113 749            1,9
+     Governos municipais                           6 978         0,1         8 156         0,1           12 122           0,2
+
+  Créditos do governo geral (F=G+H)           -1 512 226       -28,4    -1 579 880       -27,8       -1 917 603      -32,5
+   Créditos internos (G)                      -1 511 717       -28,4    -1 579 502       -27,8       -1 917 498      -32,5
+    Disponibilidades do Governo
+    Geral                                       -727 586       -13,7      -674 269       -11,9         -944 828      -16,0
+     Aplic.da Previdência Social                     -206       -0,0          -216        -0,0             -245          -0,0
+     Arrecadação a recolher                        -3 802       -0,1        -2 384        -0,0           -5 416          -0,1
+     Depósitos a vista (inclui agências
+     descentrallizada)                             -8 145       -0,2       -10 869        -0,2           -9 853          -0,2
+     Disponib. do gov. federal no Bacen         -655 965       -12,3      -605 921       -10,7         -881 932      -14,9
+     Aplicações na rede bancária
+     (estadual)                                  -59 468        -1,1       -54 880        -1,0          -47 383          -0,8
+    Créditos concedidos a inst. financeiras
+    Oficiais                                    -466 925        -8,8      -545 610        -9,6         -567 434          -9,6
+     Instrumentos híbridos de capital
+     e dívida                                    -53 912        -1,0       -57 748        -1,0          -52 920          -0,9
+     Créditos junto ao BNDES                    -413 012        -7,8      -487 862        -8,6         -514 515          -8,7
+    Aplicações de fundos e programas            -116 190        -2,2      -136 312        -2,4         -154 216          -2,6
+    Créditos junto às estatais                     -8 121       -0,2        -7 454        -0,1           -7 769          -0,1
+    Demais créditos do governo
+    federal                                        -9 230       -0,2       -13 679        -0,2          -16 573          -0,3
+    Recursos do FAT na rede bancária            -183 665        -3,5      -202 178        -3,6         -226 677          -3,8
+   Créditos externos (H)                             -508       -0,0          -377        -0,0             -106          -0,0
+    Governo federal                                  -508       -0,0          -377        -0,0             -106          -0,0
+    Governos estaduais                                    -         -              -          -                -            -
+    Governos municipais                                   -         -              -          -                -            -
+
+  Títulos livres na carteira do Bacen (I)        429 365         8,1      308 378          5,4         373 236            6,3
+
+  Equalização Cambial (J)                          -4 949       -0,1       -65 173        -1,1         -110 938          -1,9
+
+Dívida líquida do Banco Central (K)              -65 035        -1,2       -72 028        -1,3         -187 621          -3,2
+
+Dívida líquida das empresas estatais (L)          31 183         0,6        39 402         0,7           52 292           0,9
+
+PIB em R$ milhões                              5 316 455                5 687 309                     5 904 331
+
+1/ Inclui as dívidas do governo federal e dos governos estaduais e municipais com os demais agentes
+  econômicos, inclusive as dívidas com o Banco Central.
+
+
+
+
+                                                                                                  IV Finanças Públicas    69
+Arrecadação de impostos e contribuições federais
+
+A arrecadação de tributos e contribuições federais, inclusive do Regime Geral da
+Previdência Social (RGPS) e de receitas diretamente arrecadadas pelos órgãos e entidades
+da administração direta e indireta, atingiu R$1.221,5 bilhões em 2015, com redução
+real de 5,6% no ano, considerando o IPCA como deflator. Esta retração repercutiu,
+fundamentalmente, as reduções da atividade econômica e das importações, esta
+sensibilizando a arrecadação do Imposto de Importação e do IPI-vinculado à importação,
+e o aumento, de R$99,4 bilhões para R$103,3 bilhões, nas desonerações tributárias.
+
+A análise por tributo mostra que a arrecadação real do IPI diminuiu 10,8% em 2015,
+evolução compatível com o recuo de 7,7% registrado na produção industrial, no
+período. Adicionalmente, ressaltem-se as retrações nos recolhimentos do PIS/Programa
+de Formação de Patrimônio do Servidor Público (Pasep) (5,0%), Cofins (4,9%) e do
+Imposto de Importação (2,8%), determinados, basicamente, pelas reduções de 7,7%
+na produção industrial e de 27,2% no valor em dólar das importações.
+
+Em sentido oposto, ocorreram aumentos reais nas arrecadações da CIDE-combustível, que teve
+as alíquotas restabelecidas a partir do mês de maio, do Imposto sobre Operações Financeiras
+-IOF (6,9%) e do Imposto de Renda Retido na Fonte (6,3%). A evolução do IOF repercutiu
+o aumento na alíquota incidente sobre operações de crédito das pessoas físicas, a partir de
+janeiro, e a do Imposto de Renda, os recolhimentos provenientes dos ganhos de capital.
+Quadro 4.11 – Arrecadação bruta de receitas federais
+R$ milhões
+Discriminação                                              2013          2014          2015          Variação %
+                                                            (a)           (b)           (c)       (b)/(a)       (c)/(b)
+
+Imposto de Renda (IR)                                      292 810       304 437       322 101         4,0            5,8
+Imposto sobre Produtos Industrializados (IPI)               47 101        50 711        49 266         7,7           -2,8
+Imposto sobre a Importação (II)                             37 197        36 839        39 015         -1,0           5,9
+Imposto sobre Operações Financeiras (IOF)                   29 415        29 770        34 693         1,2          16,5
+Contribuição para o Financiamento da
+ Seguridade Social (Cofins)                                201 527       194 549       201 673         -3,5           3,7
+Contribuição Social sobre Lucro Líquido (CSLL)              65 732        65 547        61 382         -0,3          -6,4
+Contribuição para o PIS/Pasep                               51 899        51 955        53 781         0,1            3,5
+Contribuição Provisória sobre
+ Movimentação Financeira (CPMF)                                   0             0             0             -             -
+Contribuição de Intervenção no Domínio
+ Econômico (Cide)                                                 35            14       3 312              -             -
+Outros tributos                                             80 675        96 277        91 927        19,3           -4,5
+Subtotal                                                   806 389       830 099       857 150         2,9            3,3
+
+Receita previdenciária                                     331 937       357 851       364 396         7,8            1,8
+
+
+Total                                                    1 138 326     1 187 950     1 221 546         4,4            2,8
+
+Fonte: Ministério da Fazenda/Receita Federal do Brasil
+
+
+
+
+70      Boletim do Banco Central do Brasil – Relatório Anual 2015
+Quadro 4.12 – Arrecadação do Imposto de Renda e do IPI por setores
+R$ milhões
+Discriminação                                            2013      2014      2015            Variação %
+                                                          (a)       (b)       (c)         (b)/(a)      (c)/(b)
+
+Imposto de Renda (IR)                                    292 810   304 437   322 101            4,0            5,8
+ Pessoas físicas                                          26 452    27 779    28 450            5,0            2,4
+ Pessoas jurídicas                                       126 149   121 189   113 397           -3,9           -6,4
+  Entidades financeiras                                   21 894    19 235    17 713         -12,1            -7,9
+  Demais empresas                                        104 254   101 954    95 684           -2,2           -6,1
+Retido na fonte                                          140 209   155 470   180 255          10,9            15,9
+  Rendimentos do trabalho                                 79 004    87 021    93 222          10,1             7,1
+  Rendimentos do capital                                  34 284    39 816    52 469          16,1            31,8
+  Remessas para o exterior                                16 971    18 658    24 204            9,9           29,7
+  Outros rendimentos                                       9 949     9 975    10 360            0,3            3,9
+Imposto sobre Produtos Industrializados (IPI)             47 101    50 711    49 266            7,7           -2,8
+ Fumo                                                      5 097     5 654     5 682          10,9             0,5
+ Bebidas                                                   3 427     3 344     2 548           -2,4       -23,8
+ Automóveis                                                3 505     4 559     4 050          30,1        -11,2
+ Vinculado à importação                                   15 210    15 187    16 821           -0,2           10,8
+ Outros                                                   19 862    21 968    20 165          10,6            -8,2
+
+Fonte: Ministério da Fazenda/Receita Federal do Brasil
+
+
+
+
+Regime Geral da Previdência Social
+
+O deficit do RGPS passou de R$56,7 bilhões, em 2014 (1,0% do PIB), para R$85,8
+bilhões, em 2015 (1,4% do PIB). As receitas somaram R$350,2 bilhões, reduzindo-se
+4,8% em termos reais, considerado o IPCA como deflator, evolução influenciada pela
+redução real da massa salarial no período.
+
+As despesas com pagamento de benefícios atingiram R$436,1 bilhões, aumento
+anual real de 1,4%, resultado da combinação de variações de 2,6% no número médio
+de benefícios emitidos e de -1,0% no valor médio dos benefícios, que passaram de
+R$1.185,84 para R$1.174,15.
+
+
+
+
+Finanças estaduais e municipais
+
+A arrecadação do Imposto sobre a Circulação de Mercadorias e Serviços (ICMS)
+totalizou R$402,0 bilhões em 2015, elevando-se 3,4% no ano. Os aumentos mais
+expressivos ocorreram no Paraná (9,3%) e na Bahia (6,5%), contrastando com o recuo
+de 0,9% registrado em Minas Gerais. A arrecadação em São Paulo (31,3% do total)
+cresceu 2,6% no ano.
+
+
+
+                                                                                       IV Finanças Públicas    71
+Quadro 4.13 – Resultado da Previdência Social
+R$ milhões
+Discriminação                                                   2013          2014          2015                Variação %
+                                                                     (a)       (b)           (c)           (b)/(a)      (c)/(b)
+
+Arrecadação líquida                                             307 147       337 503       350 272               9,9        3,8
+ Arrecadação bruta                                              341 837       375 815       388 477               9,9        3,4
+  Contribuição previdenciária                                   299 916       319 275       326 413               6,5        2,2
+                          1/
+  Compensação RGPS                                                   9 020     18 052        25 407             100,1      40,7
+  Outras receitas                                                32 901        38 488        36 657              17,0        -4,8
+ Restituição (-)                                                      1833      1798               339           -1,9     -81,1
+ Transferências a terceiros (-)                                  32 857        36 514        37 866              11,1        3,7
+
+Benefícios previdenciários                                      357 003       394 201       436 090              10,4      10,6
+
+Resultado primário                                              -49 856       -56 698       -85 818              13,7      51,4
+
+
+Fonte: Ministério da Fazenda/Secretaria do Tesouro Nacional
+1/ Compensação do Tesouro Nacional por perda de arrecadação previdenciária devido desoneração da folha de pagamentos.
+
+
+                                                       Gráfico 4.5
+                                                 Previdência Social
+                           Participação dos fluxos primários no PIB (a preços correntes)
+ %
+ 8
+
+
+ 7
+
+
+ 6
+
+
+ 5
+
+
+ 4
+  2000   2001   2002    2003   2004    2005   2006   2007     2008     2009   2010   2011    2012        2013    2014   2015
+                                       Receitas                            Benefícios
+
+
+
+As transferências por repartição de receita da União atingiram R$215,8 bilhões em 2015,
+com redução real de 6,0%, considerado o IPCA como deflator. Destacaram-se o aumento
+real de 5,4% nos repasses de recursos efetuados com base na Contribuição do Salário
+Educação e a retração real de 3,0% nos dos fundos de participação de estados e municípios.
+
+
+
+
+72   Boletim do Banco Central do Brasil – Relatório Anual 2015
+Quadro 4.14 – Arrecadação do ICMS
+R$ milhões
+Discriminação                            2013                 2014                  2015                 Variação %
+                                          (a)                  (b)                   (c)             (b)/(a)          (c)/(b)
+
+São Paulo                                   121 912             122 836               125 990              0,8              2,6
+Rio de Janeiro                                  31 646           31 887                   33 034           0,8              3,6
+Minas Gerais                                    35 953           38 288                   37 947           6,5             -0,9
+Rio Grande do Sul                               24 061           25 854                   27 126           7,5              4,9
+Paraná                                          20 758           22 816                   24 942           9,9              9,3
+Bahia                                           16 832           18 117                   19 290           7,6              6,5
+Santa Catarina                                  14 011           15 770                   16 071          12,6              1,9
+Goiás                                           12 138           13 253                   13 745           9,2              3,7
+Pernambuco                                      11 709           12 660                   12 840           8,1              1,4
+Espírito Santo                                   8 787               9 026                 9 473           2,7              5,0
+Demais estados                                  71 464           78 162                   81 562           9,4              4,4
+
+Total                                       369 269             388 667               402 020              5,3              3,4
+
+Fonte: Ministério da Fazenda/Confaz
+
+
+
+Quadro 4.15 – Transferências da União para os estados e municípios
+R$ milhões
+Discriminação                                                 2013           2014           2015            Variação %
+                                                               (a)            (b)            (c)         (b)/(a)       (c)/(b)
+
+Fundos de Participação e IPI-exportação                       143 921        156 823        165 695             9,0         5,7
+Fundo de Comp. das Exportações (LC nº 87/1996)                  1 950          3 900          3 900        100,0            0,0
+Transferências da Cide                                               57             116            448     102,4          286,2
+Demais                                                         44 058         49 326         45 715            12,0         -7,3
+ Auxilio financeiro aos estados e municípios                    1 500          1 500                0           0,0      -100,0
+ ITR/IOF                                                             544            697            862         28,1        23,7
+ Royalties (Lei nº 9.478/1997)                                 23 441         25 151         18 837             7,3       -25,1
+ Salário-educação                                               9 044         10 801         12 355            19,4        14,4
+ Fundeb                                                         9 272         10 860         13 288            17,1        22,4
+ Outras                                                              256            317            373         23,7        17,7
+
+
+Total                                                         189 986        210 165        215 758            10,6         2,7
+
+Fonte: Ministério da Fazenda/Secretaria do Tesouro Nacional
+
+
+
+
+                                                                                                    IV Finanças Públicas        73
+
