@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Gera index.html a partir de timeline.json. Sem dependências externas."""
+"""Gera v1/index.html (versão 1) e timeline.js (dados do site v3) a partir de timeline.json. Sem dependências externas."""
 
 from __future__ import annotations
 
@@ -11,7 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 JSON_PATH = ROOT / "timeline.json"
-HTML_PATH = ROOT / "index.html"
+HTML_PATH = ROOT / "v1" / "index.html"
+JS_DATA_PATH = ROOT / "timeline.js"  # lido pelo site v3 (index.html da raiz)
 CSS_FALLBACK = ROOT / "styles.css"
 # CSS e JS ficam embutidos abaixo (e também podem ser lidos de arquivos
 # irmãos, se existirem, para facilitar o ajuste visual).
@@ -1160,8 +1161,14 @@ def main() -> int:
     data = load_data()
     css, js = resolve_assets()
     html = build_html(data, css, js)
+    HTML_PATH.parent.mkdir(parents=True, exist_ok=True)
     HTML_PATH.write_text(html, encoding="utf-8")
     print(f"Gerado {HTML_PATH} ({HTML_PATH.stat().st_size} bytes)")
+    JS_DATA_PATH.write_text(
+        "window.TIMELINE = " + json.dumps(data, ensure_ascii=False) + ";\n",
+        encoding="utf-8",
+    )
+    print(f"Gerado {JS_DATA_PATH} ({JS_DATA_PATH.stat().st_size} bytes)")
     return 0
 
 
