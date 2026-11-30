@@ -318,7 +318,7 @@ h4 { font-family: var(--f-head); font-weight: 400; text-transform: uppercase; le
 .n-lines li { margin-bottom: .35em; }
 .ncard.is-unconf { border-style: dashed; }
 .price-tag {
-  background: #ffe45c; border-radius: 6px 30px 30px 6px; border-left-width: 6px; padding-left: 20px;
+  background: #ffe45c; border-radius: 6px 30px 30px 6px; border-left-width: 6px; padding-left: 32px; /* espaço para o furo da etiqueta (::before), que não pode encostar no texto */
   box-shadow: 6px 6px 0 var(--red-d);
 }
 .price-tag::before {
@@ -352,7 +352,7 @@ h4 { font-family: var(--f-head); font-weight: 400; text-transform: uppercase; le
   background: var(--ink); transform-origin: 50% 100%; transform: scaleY(0); z-index: 2;
 }
 .ev-dot {
-  position: absolute; left: 50%; bottom: 30%; width: 20px; height: 20px; z-index: 4;
+  position: absolute; left: 50%; bottom: 30%; width: 20px; height: 20px; z-index: 2; /* abaixo do card (.ev-rise, z 3): enquanto o card sobe, o pino não fica por cima do texto */
   border-radius: 50%; background: var(--red); border: 3px solid var(--ink);
   transform: translate(-50%, 50%) scale(.5);
 }

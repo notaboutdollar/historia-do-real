@@ -1095,6 +1095,7 @@ def build_html(data: dict, css: str, js: str) -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{e(title)}</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <meta name="description" content="{e(description)}">
   <meta name="color-scheme" content="light">
   <meta property="og:title" content="{e(og_title)}">
